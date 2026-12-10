@@ -1,0 +1,205 @@
+{
+  "total_cloudru_spent_rub": 0.0038746,
+  "runs": [
+    {
+      "contour": "mico",
+      "method": "tfidf",
+      "num_items": 45,
+      "dimension": 2303,
+      "elapsed_sec": 0.114,
+      "prompt_tokens": 0,
+      "cost_rub": 0.0,
+      "cached": false,
+      "params": {
+        "vectorizer": "TfidfVectorizer",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "sublinear_tf": true,
+        "min_df": 1,
+        "lowercase": true,
+        "norm": "l2",
+        "vocab_size": 2303
+      },
+      "distribution": {
+        "pairs_count": 990,
+        "min": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "median": 0.005870589753612876,
+        "mean": 0.010588269888404568,
+        "std": 0.014884340886969313,
+        "p75": 0.015330685768276453,
+        "p90": 0.02725806348025799,
+        "max": 0.15328319370746613
+      },
+      "embeddings_file": "/Users/nikuvolen/Desktop/mnb/mico-network/outputs/embeddings/mico/tfidf.npy",
+      "similarity_csv": "/Users/nikuvolen/Desktop/mnb/mico-network/outputs/metrics/similarity/mico_tfidf_similarity.csv"
+    },
+    {
+      "contour": "mico",
+      "method": "e5_small",
+      "num_items": 45,
+      "dimension": 384,
+      "elapsed_sec": 1.8085,
+      "prompt_tokens": 3668,
+      "cost_rub": 0.0,
+      "cached": false,
+      "params": {
+        "model_id": "intfloat/multilingual-e5-small",
+        "prefix": "query: ",
+        "normalize_embeddings": true,
+        "dimension": 384,
+        "batch_size": 32
+      },
+      "distribution": {
+        "pairs_count": 990,
+        "min": 0.8270728588104248,
+        "p10": 0.8440370261669159,
+        "p25": 0.8515746593475342,
+        "median": 0.8612402975559235,
+        "mean": 0.8623922338991454,
+        "std": 0.015371323927953772,
+        "p75": 0.871212363243103,
+        "p90": 0.8816954016685485,
+        "max": 0.9341541528701782
+      },
+      "embeddings_file": "/Users/nikuvolen/Desktop/mnb/mico-network/outputs/embeddings/mico/e5_small.npy",
+      "similarity_csv": "/Users/nikuvolen/Desktop/mnb/mico-network/outputs/metrics/similarity/mico_e5_small_similarity.csv"
+    },
+    {
+      "contour": "mico",
+      "method": "qwen3_embedding",
+      "num_items": 45,
+      "dimension": 1024,
+      "elapsed_sec": 2.3614,
+      "prompt_tokens": 4030,
+      "cost_rub": 0.00344162,
+      "cached": false,
+      "params": {
+        "model_id": "Qwen/Qwen3-Embedding-0.6B",
+        "provider": "Cloud.ru Evolution Foundation Models",
+        "prefix": null,
+        "encoding_format": "float",
+        "normalize_embeddings": true,
+        "dimension": 1024,
+        "batch_size": 32
+      },
+      "distribution": {
+        "pairs_count": 990,
+        "min": 0.12770254909992218,
+        "p10": 0.21022682934999468,
+        "p25": 0.24700187519192696,
+        "median": 0.29602696001529694,
+        "mean": 0.30927757414603474,
+        "std": 0.08645659331750466,
+        "p75": 0.35701102763414383,
+        "p90": 0.42264930307865145,
+        "max": 0.7004250288009644
+      },
+      "embeddings_file": "/Users/nikuvolen/Desktop/mnb/mico-network/outputs/embeddings/mico/qwen3_embedding.npy",
+      "similarity_csv": "/Users/nikuvolen/Desktop/mnb/mico-network/outputs/metrics/similarity/mico_qwen3_embedding_similarity.csv"
+    },
+    {
+      "contour": "alcpl_dm",
+      "method": "tfidf",
+      "num_items": 120,
+      "dimension": 329,
+      "elapsed_sec": 0.0055,
+      "prompt_tokens": 0,
+      "cost_rub": 0.0,
+      "cached": false,
+      "params": {
+        "vectorizer": "TfidfVectorizer",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "sublinear_tf": true,
+        "min_df": 1,
+        "lowercase": true,
+        "norm": "l2",
+        "vocab_size": 329
+      },
+      "distribution": {
+        "pairs_count": 7140,
+        "min": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 0.006301679381845044,
+        "std": 0.04201273445045273,
+        "p75": 0.0,
+        "p90": 0.0,
+        "max": 0.7655326128005981
+      },
+      "embeddings_file": "/Users/nikuvolen/Desktop/mnb/mico-network/outputs/embeddings/alcpl_dm/tfidf.npy",
+      "similarity_csv": "/Users/nikuvolen/Desktop/mnb/mico-network/outputs/metrics/similarity/alcpl_dm_tfidf_similarity.csv"
+    },
+    {
+      "contour": "alcpl_dm",
+      "method": "e5_small",
+      "num_items": 120,
+      "dimension": 384,
+      "elapsed_sec": 0.3558,
+      "prompt_tokens": 1124,
+      "cost_rub": 0.0,
+      "cached": false,
+      "params": {
+        "model_id": "intfloat/multilingual-e5-small",
+        "prefix": "query: ",
+        "normalize_embeddings": true,
+        "dimension": 384,
+        "batch_size": 32
+      },
+      "distribution": {
+        "pairs_count": 7140,
+        "min": 0.7373838424682617,
+        "p10": 0.7961370885372162,
+        "p25": 0.8097756505012512,
+        "median": 0.8244464695453644,
+        "mean": 0.8252915407763142,
+        "std": 0.025279237048393837,
+        "p75": 0.8390351831912994,
+        "p90": 0.8535102725028992,
+        "max": 0.9711344242095947
+      },
+      "embeddings_file": "/Users/nikuvolen/Desktop/mnb/mico-network/outputs/embeddings/alcpl_dm/e5_small.npy",
+      "similarity_csv": "/Users/nikuvolen/Desktop/mnb/mico-network/outputs/metrics/similarity/alcpl_dm_e5_small_similarity.csv"
+    },
+    {
+      "contour": "alcpl_dm",
+      "method": "qwen3_embedding",
+      "num_items": 120,
+      "dimension": 1024,
+      "elapsed_sec": 6.6324,
+      "prompt_tokens": 502,
+      "cost_rub": 0.00042871,
+      "cached": false,
+      "params": {
+        "model_id": "Qwen/Qwen3-Embedding-0.6B",
+        "provider": "Cloud.ru Evolution Foundation Models",
+        "prefix": null,
+        "encoding_format": "float",
+        "normalize_embeddings": true,
+        "dimension": 1024,
+        "batch_size": 32
+      },
+      "distribution": {
+        "pairs_count": 7140,
+        "min": 0.36526796221733093,
+        "p10": 0.4954016238451004,
+        "p25": 0.5297870188951492,
+        "median": 0.571393221616745,
+        "mean": 0.5819005743879564,
+        "std": 0.07623938845478315,
+        "p75": 0.6234968304634094,
+        "p90": 0.6816087186336518,
+        "max": 0.9337823987007141
+      },
+      "embeddings_file": "/Users/nikuvolen/Desktop/mnb/mico-network/outputs/embeddings/alcpl_dm/qwen3_embedding.npy",
+      "similarity_csv": "/Users/nikuvolen/Desktop/mnb/mico-network/outputs/metrics/similarity/alcpl_dm_qwen3_embedding_similarity.csv"
+    }
+  ]
+}

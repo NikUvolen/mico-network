@@ -1,0 +1,10 @@
+{
+  "data/raw/cards.csv": "47cd7c5a2c1be7d6ec1da4114b7b89cba7b8e9ef0b54fbb74cd1086553d2161f",
+  "data/reference/topics.csv": "6c09e8baee79a70c386106c1204426be16e8e072a79b5e4727c313c5d44fe0fa",
+  "data/reference/semantic_relations.csv": "9549f37ed3408553727e7d0403cdad3ebbf7fecfcb7c964f4c654ca560f8b861",
+  "data/reference/prerequisites.csv": "4f3312accbbc49c99c735c666788377a70c8d155931add18ee0ffcece82a9dc9",
+  "data/external/al-cpl/data/data_mining.pairs": "9b0d42ac047f7e4b09f77210afcce5b4639f026c608d31f1d49e71c6b718e5da",
+  "data/external/al-cpl/data/data_mining.preqs": "8dda7ec59e7199531baad22545d938acb840a20306ed79ae767e82dfb27d62de",
+  "data/processed/al_cpl/concepts.csv": "126a6266bb4855593e6f1987496fa61394a2966a6977c4b5036082976d24f25d",
+  "data/processed/al_cpl/prerequisites.csv": "5911ec716f44a2f8a4a41b85c2bd5a8605bf9861920516a3438b642e7e59be6d"
+}

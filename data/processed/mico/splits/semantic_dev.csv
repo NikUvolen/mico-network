@@ -1,0 +1,22 @@
+card_a,card_b,label,relation_scope,strength,has_prerequisite,rationale,review_status
+PY-02,PY-05,positive,within_topic,moderate,yes,Неизменяемость типов напрямую связана с требованием хешируемости ключей словаря.,preliminary_agent
+PY-11,PY-12,positive,within_topic,strong,yes,Замыкания и декораторы используют вложенные функции и удержание контекста вызова.,preliminary_agent
+SQL-02,SQL-09,positive,within_topic,moderate,no,Обе карточки затрагивают упорядочивание и сортировку/дедупликацию выходного набора строк без строгой предпосылки.,preliminary_agent
+SQL-03,SQL-07,positive,within_topic,moderate,yes,Ключи таблиц и внутреннее соединение связывают таблицы в реляционной модели.,preliminary_agent
+SQL-04,SQL-08,positive,within_topic,moderate,yes,LEFT JOIN порождает NULL в столбцах правой таблицы для несовпавших строк.,preliminary_agent
+SQL-05,SQL-06,positive,within_topic,strong,yes,Агрегатные функции и GROUP BY/HAVING совместно используются для группового анализа данных.,preliminary_agent
+SQL-10,SQL-11,positive,within_topic,strong,yes,Подзапросы и обобщённые табличные выражения (CTE) решают задачу пошаговой композиции SQL-запросов.,preliminary_agent
+ALG-01,ALG-02,positive,within_topic,moderate,yes,Обе карточки оценивают эффективность операций над базовыми структурами данных через нотацию Big-O.,preliminary_agent
+ALG-05,ALG-10,positive,within_topic,strong,yes,Бинарный поиск и BST реализуют логарифмический поиск в упорядоченных структурах данных.,preliminary_agent
+ALG-07,ALG-08,positive,within_topic,strong,no,Merge Sort и Quick Sort — два классических алгоритма сортировки сложности O(n log n) на основе деления массива без зависимости друг от друга.,preliminary_agent
+ALG-09,ALG-10,positive,within_topic,strong,no,"Двоичная куча и двоичное дерево поиска — родственные древовидные структуры с логарифмическими операциями, но без учебной предпосылки.",preliminary_agent
+ALG-11,ALG-14,positive,within_topic,strong,yes,Оба алгоритма решают задачу поиска кратчайших путей в графе от одной вершины.,preliminary_agent
+ALG-02,PY-03,positive,cross_topic,moderate,no,Обе карточки касаются индексации и копирования подпоследовательностей в массивах/последовательностях.,preliminary_agent
+PY-06,SQL-01,positive,cross_topic,moderate,no,Обе карточки описывают декларативную фильтрацию элементов набора по условию без учебной предпосылки.,preliminary_agent
+PY-14,SQL-14,positive,cross_topic,moderate,no,Обе карточки рассматривают конкурентное выполнение и синхронизацию/изоляцию параллельных операций без учебной предпосылки.,preliminary_agent
+PY-07,PY-13,negative,within_topic,none,no,Упаковка аргументов *args/**kwargs и менеджеры контекста with решают разные задачи.,preliminary_agent
+SQL-02,SQL-14,negative,within_topic,none,no,Сортировка выборки ORDER BY/LIMIT и изоляция транзакций ACID относятся к разным подсистемам СУБД.,preliminary_agent
+ALG-06,ALG-13,negative,within_topic,none,no,Хеш-таблицы и топологическая сортировка DAG не связаны по предметному содержанию.,preliminary_agent
+ALG-05,PY-08,negative,cross_topic,none,no,Бинарный поиск и обработка исключений try/except относятся к несвязанным понятиям.,preliminary_agent
+ALG-08,PY-13,negative,cross_topic,none,no,Быстрая сортировка и менеджеры контекста with не связаны смыслово.,preliminary_agent
+ALG-14,SQL-04,negative,cross_topic,none,no,Алгоритм Дейкстры и трёхзначная логика NULL не имеют смыслового пересечения.,preliminary_agent
