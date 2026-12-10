@@ -1,0 +1,121 @@
+domain,source_concept_id,target_concept_id,source_key,target_key,source_name,target_name,label,dependency_type,negative_type,source_dataset
+data_mining,AL-DM-003,AL-DM-036,AdaBoost,Decision_tree,AdaBoost,Decision tree,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-003,AL-DM-061,AdaBoost,Joint_probability_distribution,AdaBoost,Joint probability distribution,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-005,AL-DM-019,Anomaly_detection,Cluster_analysis,Anomaly detection,Cluster analysis,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-007,AL-DM-020,Arithmetic_mean,Clustering_high-dimensional_data,Arithmetic mean,Clustering high-dimensional data,positive,transitive,none,al-cpl
+data_mining,AL-DM-007,AL-DM-065,Arithmetic_mean,Least_squares,Arithmetic mean,Least squares,positive,transitive,none,al-cpl
+data_mining,AL-DM-007,AL-DM-066,Arithmetic_mean,Level_of_measurement,Arithmetic mean,Level of measurement,positive,transitive,none,al-cpl
+data_mining,AL-DM-007,AL-DM-089,Arithmetic_mean,Poisson_regression,Arithmetic mean,Poisson regression,positive,transitive,none,al-cpl
+data_mining,AL-DM-008,AL-DM-010,Artificial_neural_network,Backpropagation,Artificial neural network,Backpropagation,positive,direct,none,al-cpl
+data_mining,AL-DM-008,AL-DM-048,Artificial_neural_network,Feedforward_neural_network,Artificial neural network,Feedforward neural network,positive,direct,none,al-cpl
+data_mining,AL-DM-008,AL-DM-053,Artificial_neural_network,Gradient_descent,Artificial neural network,Gradient descent,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-008,AL-DM-096,Artificial_neural_network,Pruning_(decision_trees),Artificial neural network,Pruning (decision trees),negative,none,independent_negative,al-cpl
+data_mining,AL-DM-010,AL-DM-008,Backpropagation,Artificial_neural_network,Backpropagation,Artificial neural network,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-010,AL-DM-096,Backpropagation,Pruning_(decision_trees),Backpropagation,Pruning (decision trees),negative,none,independent_negative,al-cpl
+data_mining,AL-DM-011,AL-DM-023,Bayes'_theorem,Conditional_probability_distribution,Bayes' theorem,Conditional probability distribution,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-011,AL-DM-083,Bayes'_theorem,Naive_Bayes_classifier,Bayes' theorem,Naive Bayes classifier,positive,direct,none,al-cpl
+data_mining,AL-DM-013,AL-DM-029,Biclustering,Data_analysis,Biclustering,Data analysis,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-016,AL-DM-099,Bootstrapping_(statistics),Random_forest,Bootstrapping (statistics),Random forest,positive,direct,none,al-cpl
+data_mining,AL-DM-019,AL-DM-005,Cluster_analysis,Anomaly_detection,Cluster analysis,Anomaly detection,positive,direct,none,al-cpl
+data_mining,AL-DM-019,AL-DM-020,Cluster_analysis,Clustering_high-dimensional_data,Cluster analysis,Clustering high-dimensional data,positive,direct,none,al-cpl
+data_mining,AL-DM-019,AL-DM-028,Cluster_analysis,DBSCAN,Cluster analysis,DBSCAN,positive,direct,none,al-cpl
+data_mining,AL-DM-019,AL-DM-108,Cluster_analysis,Spectral_clustering,Cluster analysis,Spectral clustering,positive,direct,none,al-cpl
+data_mining,AL-DM-020,AL-DM-007,Clustering_high-dimensional_data,Arithmetic_mean,Clustering high-dimensional data,Arithmetic mean,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-020,AL-DM-019,Clustering_high-dimensional_data,Cluster_analysis,Clustering high-dimensional data,Cluster analysis,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-021,AL-DM-022,Conditional_independence,Conditional_probability,Conditional independence,Conditional probability,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-022,AL-DM-021,Conditional_probability,Conditional_independence,Conditional probability,Conditional independence,positive,transitive,none,al-cpl
+data_mining,AL-DM-022,AL-DM-067,Conditional_probability,Likelihood_function,Conditional probability,Likelihood function,positive,transitive,none,al-cpl
+data_mining,AL-DM-023,AL-DM-011,Conditional_probability_distribution,Bayes'_theorem,Conditional probability distribution,Bayes' theorem,positive,direct,none,al-cpl
+data_mining,AL-DM-023,AL-DM-061,Conditional_probability_distribution,Joint_probability_distribution,Conditional probability distribution,Joint probability distribution,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-023,AL-DM-067,Conditional_probability_distribution,Likelihood_function,Conditional probability distribution,Likelihood function,positive,direct,none,al-cpl
+data_mining,AL-DM-023,AL-DM-095,Conditional_probability_distribution,Probability_density_function,Conditional probability distribution,Probability density function,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-024,AL-DM-112,Confidence_interval,Statistical_hypothesis_testing,Confidence interval,Statistical hypothesis testing,positive,direct,none,al-cpl
+data_mining,AL-DM-024,AL-DM-116,Confidence_interval,Stepwise_regression,Confidence interval,Stepwise regression,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-026,AL-DM-062,Correlation_and_dependence,K-means_clustering,Correlation and dependence,K-means clustering,positive,transitive,none,al-cpl
+data_mining,AL-DM-026,AL-DM-078,Correlation_and_dependence,Mixture_model,Correlation and dependence,Mixture model,positive,transitive,none,al-cpl
+data_mining,AL-DM-026,AL-DM-107,Correlation_and_dependence,Single-linkage_clustering,Correlation and dependence,Single-linkage clustering,positive,transitive,none,al-cpl
+data_mining,AL-DM-028,AL-DM-019,DBSCAN,Cluster_analysis,DBSCAN,Cluster analysis,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-028,AL-DM-087,DBSCAN,OPTICS_algorithm,DBSCAN,OPTICS algorithm,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-029,AL-DM-013,Data_analysis,Biclustering,Data analysis,Biclustering,positive,transitive,none,al-cpl
+data_mining,AL-DM-029,AL-DM-031,Data_analysis,Data_mining,Data analysis,Data mining,positive,transitive,none,al-cpl
+data_mining,AL-DM-029,AL-DM-050,Data_analysis,Fuzzy_clustering,Data analysis,Fuzzy clustering,positive,transitive,none,al-cpl
+data_mining,AL-DM-029,AL-DM-087,Data_analysis,OPTICS_algorithm,Data analysis,OPTICS algorithm,positive,transitive,none,al-cpl
+data_mining,AL-DM-030,AL-DM-093,Data_matrix_(multivariate_statistics),Principal_component_analysis,Data matrix (multivariate statistics),Principal component analysis,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-031,AL-DM-013,Data_mining,Biclustering,Data mining,Biclustering,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-031,AL-DM-028,Data_mining,DBSCAN,Data mining,DBSCAN,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-031,AL-DM-029,Data_mining,Data_analysis,Data mining,Data analysis,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-031,AL-DM-101,Data_mining,Regression_analysis,Data mining,Regression analysis,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-031,AL-DM-116,Data_mining,Stepwise_regression,Data mining,Stepwise regression,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-036,AL-DM-099,Decision_tree,Random_forest,Decision tree,Random forest,positive,transitive,none,al-cpl
+data_mining,AL-DM-037,AL-DM-038,Decision_tree_learning,Decision_tree_model,Decision tree learning,Decision tree model,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-038,AL-DM-037,Decision_tree_model,Decision_tree_learning,Decision tree model,Decision tree learning,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-048,AL-DM-008,Feedforward_neural_network,Artificial_neural_network,Feedforward neural network,Artificial neural network,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-050,AL-DM-029,Fuzzy_clustering,Data_analysis,Fuzzy clustering,Data analysis,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-050,AL-DM-109,Fuzzy_clustering,Standard_deviation,Fuzzy clustering,Standard deviation,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-051,AL-DM-090,Gain_(information_retrieval),Positive_and_negative_predictive_values,Gain (information retrieval),Positive and negative predictive values,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-052,AL-DM-008,Genetic_algorithm,Artificial_neural_network,Genetic algorithm,Artificial neural network,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-053,AL-DM-014,Gradient_descent,Boosting_(machine_learning),Gradient descent,Boosting (machine learning),negative,none,independent_negative,al-cpl
+data_mining,AL-DM-053,AL-DM-048,Gradient_descent,Feedforward_neural_network,Gradient descent,Feedforward neural network,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-053,AL-DM-072,Gradient_descent,Maxima_and_minima,Gradient descent,Maxima and minima,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-059,AL-DM-092,Information_retrieval,Precision_and_recall,Information retrieval,Precision and recall,positive,direct,none,al-cpl
+data_mining,AL-DM-061,AL-DM-003,Joint_probability_distribution,AdaBoost,Joint probability distribution,AdaBoost,positive,transitive,none,al-cpl
+data_mining,AL-DM-061,AL-DM-024,Joint_probability_distribution,Confidence_interval,Joint probability distribution,Confidence interval,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-061,AL-DM-071,Joint_probability_distribution,Machine_learning,Joint probability distribution,Machine learning,positive,direct,none,al-cpl
+data_mining,AL-DM-062,AL-DM-026,K-means_clustering,Correlation_and_dependence,K-means clustering,Correlation and dependence,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-062,AL-DM-071,K-means_clustering,Machine_learning,K-means clustering,Machine learning,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-065,AL-DM-007,Least_squares,Arithmetic_mean,Least squares,Arithmetic mean,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-066,AL-DM-007,Level_of_measurement,Arithmetic_mean,Level of measurement,Arithmetic mean,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-066,AL-DM-111,Level_of_measurement,Statistical_dispersion,Level of measurement,Statistical dispersion,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-067,AL-DM-022,Likelihood_function,Conditional_probability,Likelihood function,Conditional probability,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-067,AL-DM-023,Likelihood_function,Conditional_probability_distribution,Likelihood function,Conditional probability distribution,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-067,AL-DM-073,Likelihood_function,Maximum_likelihood,Likelihood function,Maximum likelihood,positive,direct,none,al-cpl
+data_mining,AL-DM-067,AL-DM-083,Likelihood_function,Naive_Bayes_classifier,Likelihood function,Naive Bayes classifier,positive,transitive,none,al-cpl
+data_mining,AL-DM-068,AL-DM-030,Linear_regression,Data_matrix_(multivariate_statistics),Linear regression,Data matrix (multivariate statistics),negative,none,independent_negative,al-cpl
+data_mining,AL-DM-068,AL-DM-118,Linear_regression,Support_vector_machine,Linear regression,Support vector machine,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-069,AL-DM-010,Linear_separability,Backpropagation,Linear separability,Backpropagation,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-071,AL-DM-061,Machine_learning,Joint_probability_distribution,Machine learning,Joint probability distribution,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-071,AL-DM-062,Machine_learning,K-means_clustering,Machine learning,K-means clustering,positive,direct,none,al-cpl
+data_mining,AL-DM-071,AL-DM-082,Machine_learning,Mutation_(genetic_algorithm),Machine learning,Mutation (genetic algorithm),negative,none,independent_negative,al-cpl
+data_mining,AL-DM-072,AL-DM-053,Maxima_and_minima,Gradient_descent,Maxima and minima,Gradient descent,positive,direct,none,al-cpl
+data_mining,AL-DM-073,AL-DM-067,Maximum_likelihood,Likelihood_function,Maximum likelihood,Likelihood function,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-078,AL-DM-026,Mixture_model,Correlation_and_dependence,Mixture model,Correlation and dependence,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-081,AL-DM-118,Multiclass_classification,Support_vector_machine,Multiclass classification,Support vector machine,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-083,AL-DM-011,Naive_Bayes_classifier,Bayes'_theorem,Naive Bayes classifier,Bayes' theorem,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-083,AL-DM-012,Naive_Bayes_classifier,Bayesian_network,Naive Bayes classifier,Bayesian network,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-083,AL-DM-067,Naive_Bayes_classifier,Likelihood_function,Naive Bayes classifier,Likelihood function,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-085,AL-DM-010,Nonlinear_system,Backpropagation,Nonlinear system,Backpropagation,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-087,AL-DM-028,OPTICS_algorithm,DBSCAN,OPTICS algorithm,DBSCAN,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-087,AL-DM-029,OPTICS_algorithm,Data_analysis,OPTICS algorithm,Data analysis,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-088,AL-DM-026,Outlier,Correlation_and_dependence,Outlier,Correlation and dependence,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-088,AL-DM-028,Outlier,DBSCAN,Outlier,DBSCAN,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-088,AL-DM-101,Outlier,Regression_analysis,Outlier,Regression analysis,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-089,AL-DM-007,Poisson_regression,Arithmetic_mean,Poisson regression,Arithmetic mean,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-089,AL-DM-095,Poisson_regression,Probability_density_function,Poisson regression,Probability density function,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-092,AL-DM-059,Precision_and_recall,Information_retrieval,Precision and recall,Information retrieval,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-092,AL-DM-110,Precision_and_recall,Statistical_classification,Precision and recall,Statistical classification,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-093,AL-DM-109,Principal_component_analysis,Standard_deviation,Principal component analysis,Standard deviation,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-094,AL-DM-011,Prior_probability,Bayes'_theorem,Prior probability,Bayes' theorem,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-094,AL-DM-083,Prior_probability,Naive_Bayes_classifier,Prior probability,Naive Bayes classifier,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-095,AL-DM-023,Probability_density_function,Conditional_probability_distribution,Probability density function,Conditional probability distribution,positive,direct,none,al-cpl
+data_mining,AL-DM-095,AL-DM-089,Probability_density_function,Poisson_regression,Probability density function,Poisson regression,positive,transitive,none,al-cpl
+data_mining,AL-DM-096,AL-DM-004,Pruning_(decision_trees),Alpha–beta_pruning,Pruning (decision trees),Alpha–beta pruning,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-099,AL-DM-016,Random_forest,Bootstrapping_(statistics),Random forest,Bootstrapping (statistics),negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-099,AL-DM-036,Random_forest,Decision_tree,Random forest,Decision tree,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-101,AL-DM-031,Regression_analysis,Data_mining,Regression analysis,Data mining,positive,direct,none,al-cpl
+data_mining,AL-DM-101,AL-DM-118,Regression_analysis,Support_vector_machine,Regression analysis,Support vector machine,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-102,AL-DM-112,Sample_(statistics),Statistical_hypothesis_testing,Sample (statistics),Statistical hypothesis testing,positive,transitive,none,al-cpl
+data_mining,AL-DM-103,AL-DM-011,Sampling_(statistics),Bayes'_theorem,Sampling (statistics),Bayes' theorem,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-105,AL-DM-024,Sensitivity_and_specificity,Confidence_interval,Sensitivity and specificity,Confidence interval,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-107,AL-DM-026,Single-linkage_clustering,Correlation_and_dependence,Single-linkage clustering,Correlation and dependence,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-108,AL-DM-019,Spectral_clustering,Cluster_analysis,Spectral clustering,Cluster analysis,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-109,AL-DM-050,Standard_deviation,Fuzzy_clustering,Standard deviation,Fuzzy clustering,positive,transitive,none,al-cpl
+data_mining,AL-DM-109,AL-DM-060,Standard_deviation,Interquartile_range,Standard deviation,Interquartile range,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-109,AL-DM-067,Standard_deviation,Likelihood_function,Standard deviation,Likelihood function,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-109,AL-DM-093,Standard_deviation,Principal_component_analysis,Standard deviation,Principal component analysis,positive,transitive,none,al-cpl
+data_mining,AL-DM-109,AL-DM-099,Standard_deviation,Random_forest,Standard deviation,Random forest,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-110,AL-DM-092,Statistical_classification,Precision_and_recall,Statistical classification,Precision and recall,positive,direct,none,al-cpl
+data_mining,AL-DM-111,AL-DM-066,Statistical_dispersion,Level_of_measurement,Statistical dispersion,Level of measurement,positive,direct,none,al-cpl
+data_mining,AL-DM-112,AL-DM-024,Statistical_hypothesis_testing,Confidence_interval,Statistical hypothesis testing,Confidence interval,negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-112,AL-DM-102,Statistical_hypothesis_testing,Sample_(statistics),Statistical hypothesis testing,Sample (statistics),negative,none,reversed_positive,al-cpl
+data_mining,AL-DM-113,AL-DM-048,Statistical_model,Feedforward_neural_network,Statistical model,Feedforward neural network,negative,none,independent_negative,al-cpl
+data_mining,AL-DM-113,AL-DM-112,Statistical_model,Statistical_hypothesis_testing,Statistical model,Statistical hypothesis testing,negative,none,independent_negative,al-cpl

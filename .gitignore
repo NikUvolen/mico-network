@@ -15,8 +15,14 @@ wheels/
 .vscode/
 .idea/
 
+# Secrets and local env files
+.env
+.env.*
+!.env.example
+
 # Large model weights / caches
 .cache/
+outputs/cache/
 *.pt
 *.pth
 *.bin

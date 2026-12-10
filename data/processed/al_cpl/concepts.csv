@@ -1,0 +1,587 @@
+concept_id,domain,concept_key,concept_name,pos_in_degree,pos_out_degree,is_isolate_in_pos_dag
+AL-DM-001,data_mining,Accuracy_and_precision,Accuracy and precision,0,0,True
+AL-DM-002,data_mining,Active_learning_(machine_learning),Active learning (machine learning),0,0,True
+AL-DM-003,data_mining,AdaBoost,AdaBoost,5,0,False
+AL-DM-004,data_mining,Alpha–beta_pruning,Alpha–beta pruning,0,0,True
+AL-DM-005,data_mining,Anomaly_detection,Anomaly detection,6,1,False
+AL-DM-006,data_mining,Apriori_algorithm,Apriori algorithm,2,0,False
+AL-DM-007,data_mining,Arithmetic_mean,Arithmetic mean,0,24,False
+AL-DM-008,data_mining,Artificial_neural_network,Artificial neural network,4,2,False
+AL-DM-009,data_mining,Association_rule_learning,Association rule learning,1,2,False
+AL-DM-010,data_mining,Backpropagation,Backpropagation,5,0,False
+AL-DM-011,data_mining,Bayes'_theorem,Bayes' theorem,3,2,False
+AL-DM-012,data_mining,Bayesian_network,Bayesian network,12,0,False
+AL-DM-013,data_mining,Biclustering,Biclustering,5,0,False
+AL-DM-014,data_mining,Boosting_(machine_learning),Boosting (machine learning),4,1,False
+AL-DM-015,data_mining,Bootstrap_aggregating,Bootstrap aggregating,0,1,False
+AL-DM-016,data_mining,Bootstrapping_(statistics),Bootstrapping (statistics),0,1,False
+AL-DM-017,data_mining,Central_tendency,Central tendency,3,1,False
+AL-DM-018,data_mining,Classification_rule,Classification rule,0,0,True
+AL-DM-019,data_mining,Cluster_analysis,Cluster analysis,4,13,False
+AL-DM-020,data_mining,Clustering_high-dimensional_data,Clustering high-dimensional data,5,0,False
+AL-DM-021,data_mining,Conditional_independence,Conditional independence,3,2,False
+AL-DM-022,data_mining,Conditional_probability,Conditional probability,0,19,False
+AL-DM-023,data_mining,Conditional_probability_distribution,Conditional probability distribution,2,9,False
+AL-DM-024,data_mining,Confidence_interval,Confidence interval,3,7,False
+AL-DM-025,data_mining,Confusion_matrix,Confusion matrix,0,0,True
+AL-DM-026,data_mining,Correlation_and_dependence,Correlation and dependence,2,16,False
+AL-DM-027,data_mining,Cross-validation_(statistics),Cross-validation (statistics),0,0,True
+AL-DM-028,data_mining,DBSCAN,DBSCAN,5,0,False
+AL-DM-029,data_mining,Data_analysis,Data analysis,0,14,False
+AL-DM-030,data_mining,Data_matrix_(multivariate_statistics),Data matrix (multivariate statistics),0,0,True
+AL-DM-031,data_mining,Data_mining,Data mining,16,0,False
+AL-DM-032,data_mining,Data_modeling,Data modeling,0,0,True
+AL-DM-033,data_mining,Data_processing,Data processing,0,0,True
+AL-DM-034,data_mining,Data_reduction,Data reduction,0,0,True
+AL-DM-035,data_mining,Data_type,Data type,0,0,True
+AL-DM-036,data_mining,Decision_tree,Decision tree,2,4,False
+AL-DM-037,data_mining,Decision_tree_learning,Decision tree learning,6,2,False
+AL-DM-038,data_mining,Decision_tree_model,Decision tree model,3,0,False
+AL-DM-039,data_mining,Descriptive_statistics,Descriptive statistics,0,1,False
+AL-DM-040,data_mining,Dimensionality_reduction,Dimensionality reduction,0,2,False
+AL-DM-041,data_mining,Discretization,Discretization,0,0,True
+AL-DM-042,data_mining,Ensemble_learning,Ensemble learning,0,3,False
+AL-DM-043,data_mining,Expectation–maximization_algorithm,Expectation–maximization algorithm,5,1,False
+AL-DM-044,data_mining,Expert_system,Expert system,0,0,True
+AL-DM-045,data_mining,F-test,F-test,0,0,True
+AL-DM-046,data_mining,F1_score,F1 score,10,0,False
+AL-DM-047,data_mining,False_positives_and_false_negatives,False positives and false negatives,0,2,False
+AL-DM-048,data_mining,Feedforward_neural_network,Feedforward neural network,5,0,False
+AL-DM-049,data_mining,Fitness_function,Fitness function,2,0,False
+AL-DM-050,data_mining,Fuzzy_clustering,Fuzzy clustering,5,0,False
+AL-DM-051,data_mining,Gain_(information_retrieval),Gain (information retrieval),0,0,True
+AL-DM-052,data_mining,Genetic_algorithm,Genetic algorithm,1,2,False
+AL-DM-053,data_mining,Gradient_descent,Gradient descent,1,0,False
+AL-DM-054,data_mining,Hierarchical_clustering,Hierarchical clustering,5,0,False
+AL-DM-055,data_mining,Hill_climbing,Hill climbing,0,0,True
+AL-DM-056,data_mining,Histogram,Histogram,0,0,True
+AL-DM-057,data_mining,Hyperplane,Hyperplane,0,2,False
+AL-DM-058,data_mining,Hyperplane_separation_theorem,Hyperplane separation theorem,0,0,True
+AL-DM-059,data_mining,Information_retrieval,Information retrieval,0,2,False
+AL-DM-060,data_mining,Interquartile_range,Interquartile range,4,0,False
+AL-DM-061,data_mining,Joint_probability_distribution,Joint probability distribution,1,14,False
+AL-DM-062,data_mining,K-means_clustering,K-means clustering,8,0,False
+AL-DM-063,data_mining,K-medoids,K-medoids,5,0,False
+AL-DM-064,data_mining,Knowledge_base,Knowledge base,0,0,True
+AL-DM-065,data_mining,Least_squares,Least squares,2,0,False
+AL-DM-066,data_mining,Level_of_measurement,Level of measurement,6,0,False
+AL-DM-067,data_mining,Likelihood_function,Likelihood function,3,5,False
+AL-DM-068,data_mining,Linear_regression,Linear regression,2,0,False
+AL-DM-069,data_mining,Linear_separability,Linear separability,1,1,False
+AL-DM-070,data_mining,Local_optimum,Local optimum,0,0,True
+AL-DM-071,data_mining,Machine_learning,Machine learning,2,13,False
+AL-DM-072,data_mining,Maxima_and_minima,Maxima and minima,0,1,False
+AL-DM-073,data_mining,Maximum_likelihood,Maximum likelihood,4,3,False
+AL-DM-074,data_mining,Median,Median,0,3,False
+AL-DM-075,data_mining,Minimum_description_length,Minimum description length,0,0,True
+AL-DM-076,data_mining,Minkowski_distance,Minkowski distance,0,0,True
+AL-DM-077,data_mining,Missing_data,Missing data,0,0,True
+AL-DM-078,data_mining,Mixture_model,Mixture model,7,0,False
+AL-DM-079,data_mining,Mode_(statistics),Mode (statistics),0,2,False
+AL-DM-080,data_mining,Model_selection,Model selection,0,0,True
+AL-DM-081,data_mining,Multiclass_classification,Multiclass classification,4,0,False
+AL-DM-082,data_mining,Mutation_(genetic_algorithm),Mutation (genetic algorithm),2,0,False
+AL-DM-083,data_mining,Naive_Bayes_classifier,Naive Bayes classifier,13,0,False
+AL-DM-084,data_mining,Natural_selection,Natural selection,0,3,False
+AL-DM-085,data_mining,Nonlinear_system,Nonlinear system,0,0,True
+AL-DM-086,data_mining,Null_hypothesis,Null hypothesis,0,7,False
+AL-DM-087,data_mining,OPTICS_algorithm,OPTICS algorithm,5,0,False
+AL-DM-088,data_mining,Outlier,Outlier,0,2,False
+AL-DM-089,data_mining,Poisson_regression,Poisson regression,6,0,False
+AL-DM-090,data_mining,Positive_and_negative_predictive_values,Positive and negative predictive values,1,0,False
+AL-DM-091,data_mining,Posterior_probability,Posterior probability,3,1,False
+AL-DM-092,data_mining,Precision_and_recall,Precision and recall,9,1,False
+AL-DM-093,data_mining,Principal_component_analysis,Principal component analysis,4,0,False
+AL-DM-094,data_mining,Prior_probability,Prior probability,0,1,False
+AL-DM-095,data_mining,Probability_density_function,Probability density function,0,24,False
+AL-DM-096,data_mining,Pruning_(decision_trees),Pruning (decision trees),7,0,False
+AL-DM-097,data_mining,Quartile,Quartile,0,1,False
+AL-DM-098,data_mining,Query_language,Query language,0,0,True
+AL-DM-099,data_mining,Random_forest,Random forest,10,0,False
+AL-DM-100,data_mining,Receiver_operating_characteristic,Receiver operating characteristic,1,0,False
+AL-DM-101,data_mining,Regression_analysis,Regression analysis,1,5,False
+AL-DM-102,data_mining,Sample_(statistics),Sample (statistics),1,8,False
+AL-DM-103,data_mining,Sampling_(statistics),Sampling (statistics),1,0,False
+AL-DM-104,data_mining,Semi-supervised_learning,Semi-supervised learning,0,0,True
+AL-DM-105,data_mining,Sensitivity_and_specificity,Sensitivity and specificity,2,0,False
+AL-DM-106,data_mining,Signal-to-noise_ratio,Signal-to-noise ratio,0,0,True
+AL-DM-107,data_mining,Single-linkage_clustering,Single-linkage clustering,5,0,False
+AL-DM-108,data_mining,Spectral_clustering,Spectral clustering,6,0,False
+AL-DM-109,data_mining,Standard_deviation,Standard deviation,0,25,False
+AL-DM-110,data_mining,Statistical_classification,Statistical classification,0,16,False
+AL-DM-111,data_mining,Statistical_dispersion,Statistical dispersion,0,2,False
+AL-DM-112,data_mining,Statistical_hypothesis_testing,Statistical hypothesis testing,5,6,False
+AL-DM-113,data_mining,Statistical_model,Statistical model,0,0,True
+AL-DM-114,data_mining,Statistical_population,Statistical population,0,10,False
+AL-DM-115,data_mining,Statistical_significance,Statistical significance,6,0,False
+AL-DM-116,data_mining,Stepwise_regression,Stepwise regression,2,0,False
+AL-DM-117,data_mining,Student's_t-test,Student's t-test,6,0,False
+AL-DM-118,data_mining,Support_vector_machine,Support vector machine,6,0,False
+AL-DM-119,data_mining,Type_I_and_type_II_errors,Type I and type II errors,6,2,False
+AL-DM-120,data_mining,Web_search_engine,Web search engine,0,0,True
+AL-GEO-001,geometry,Acute_and_obtuse_triangles,Acute and obtuse triangles,9,0,False
+AL-GEO-002,geometry,Altitude_(triangle),Altitude (triangle),11,0,False
+AL-GEO-003,geometry,Angle,Angle,3,51,False
+AL-GEO-004,geometry,Angle_bisector_theorem,Angle bisector theorem,12,0,False
+AL-GEO-005,geometry,Arc_(geometry),Arc (geometry),2,1,False
+AL-GEO-006,geometry,Arc_length,Arc length,4,0,False
+AL-GEO-007,geometry,Bisection,Bisection,7,1,False
+AL-GEO-008,geometry,Cartesian_coordinate_system,Cartesian coordinate system,9,0,False
+AL-GEO-009,geometry,Chord_(geometry),Chord (geometry),5,1,False
+AL-GEO-010,geometry,Circle,Circle,1,9,False
+AL-GEO-011,geometry,Circumference,Circumference,2,0,False
+AL-GEO-012,geometry,Collinearity,Collinearity,3,0,False
+AL-GEO-013,geometry,Concentric,Concentric,1,0,False
+AL-GEO-014,geometry,Cone,Cone,2,0,False
+AL-GEO-015,geometry,Congruence_(geometry),Congruence (geometry),8,0,False
+AL-GEO-016,geometry,Convex_polygon,Convex polygon,8,0,False
+AL-GEO-017,geometry,Coordinate_system,Coordinate system,4,1,False
+AL-GEO-018,geometry,Cross_section_(geometry),Cross section (geometry),2,0,False
+AL-GEO-019,geometry,Cylinder_(geometry),Cylinder (geometry),2,0,False
+AL-GEO-020,geometry,Decagon,Decagon,8,0,False
+AL-GEO-021,geometry,Diagonal,Diagonal,8,0,False
+AL-GEO-022,geometry,Diameter,Diameter,7,0,False
+AL-GEO-023,geometry,Distance,Distance,0,3,False
+AL-GEO-024,geometry,Dodecagon,Dodecagon,8,0,False
+AL-GEO-025,geometry,Edge_(geometry),Edge (geometry),5,39,False
+AL-GEO-026,geometry,Equilateral_triangle,Equilateral triangle,9,0,False
+AL-GEO-027,geometry,Exterior_angle_theorem,Exterior angle theorem,10,0,False
+AL-GEO-028,geometry,Face_(geometry),Face (geometry),1,2,False
+AL-GEO-029,geometry,Geometry,Geometry,0,84,False
+AL-GEO-030,geometry,Grade_(slope),Grade (slope),5,0,False
+AL-GEO-031,geometry,Hendecagon,Hendecagon,8,0,False
+AL-GEO-032,geometry,Heptagon,Heptagon,8,0,False
+AL-GEO-033,geometry,Hexagon,Hexagon,8,0,False
+AL-GEO-034,geometry,Internal_and_external_angle,Internal and external angle,8,1,False
+AL-GEO-035,geometry,Inverse_trigonometric_functions,Inverse trigonometric functions,11,0,False
+AL-GEO-036,geometry,Isosceles_triangle,Isosceles triangle,9,0,False
+AL-GEO-037,geometry,Kite_(geometry),Kite (geometry),9,0,False
+AL-GEO-038,geometry,Line_(geometry),Line (geometry),2,63,False
+AL-GEO-039,geometry,Line_segment,Line segment,3,45,False
+AL-GEO-040,geometry,Midpoint,Midpoint,4,2,False
+AL-GEO-041,geometry,Nonagon,Nonagon,8,0,False
+AL-GEO-042,geometry,Octagon,Octagon,8,0,False
+AL-GEO-043,geometry,Parallel_(geometry),Parallel (geometry),3,6,False
+AL-GEO-044,geometry,Parallelogram,Parallelogram,10,3,False
+AL-GEO-045,geometry,Pentagon,Pentagon,8,0,False
+AL-GEO-046,geometry,Perpendicular,Perpendicular,4,4,False
+AL-GEO-047,geometry,Plane_(geometry),Plane (geometry),1,7,False
+AL-GEO-048,geometry,Point_(geometry),Point (geometry),1,67,False
+AL-GEO-049,geometry,Polygon,Polygon,7,38,False
+AL-GEO-050,geometry,Polyhedron,Polyhedron,9,1,False
+AL-GEO-051,geometry,Prism_(geometry),Prism (geometry),11,0,False
+AL-GEO-052,geometry,Pyramid_(geometry),Pyramid (geometry),8,0,False
+AL-GEO-053,geometry,Pythagorean_theorem,Pythagorean theorem,11,1,False
+AL-GEO-054,geometry,Pythagorean_triple,Pythagorean triple,12,0,False
+AL-GEO-055,geometry,Quadrilateral,Quadrilateral,8,5,False
+AL-GEO-056,geometry,Radius,Radius,5,1,False
+AL-GEO-057,geometry,Rectangle,Rectangle,12,1,False
+AL-GEO-058,geometry,Reflection_(mathematics),Reflection (mathematics),6,2,False
+AL-GEO-059,geometry,Reflection_symmetry,Reflection symmetry,7,0,False
+AL-GEO-060,geometry,Rhombus,Rhombus,11,0,False
+AL-GEO-061,geometry,Right_angle,Right angle,4,6,False
+AL-GEO-062,geometry,Right_triangle,Right triangle,10,3,False
+AL-GEO-063,geometry,Rigid_transformation,Rigid transformation,8,0,False
+AL-GEO-064,geometry,Rotation_(mathematics),Rotation (mathematics),5,4,False
+AL-GEO-065,geometry,Rotational_symmetry,Rotational symmetry,6,0,False
+AL-GEO-066,geometry,Scale_factor,Scale factor,0,1,False
+AL-GEO-067,geometry,Scaling_(geometry),Scaling (geometry),1,0,False
+AL-GEO-068,geometry,Secant_line,Secant line,3,0,False
+AL-GEO-069,geometry,Self-similarity,Self-similarity,3,0,False
+AL-GEO-070,geometry,Similarity_(geometry),Similarity (geometry),1,1,False
+AL-GEO-071,geometry,Sine,Sine,10,1,False
+AL-GEO-072,geometry,Skew_lines,Skew lines,5,0,False
+AL-GEO-073,geometry,Slope,Slope,3,1,False
+AL-GEO-074,geometry,Space_(mathematics),Space (mathematics),0,0,True
+AL-GEO-075,geometry,Special_right_triangles,Special right triangles,11,0,False
+AL-GEO-076,geometry,Sphere,Sphere,2,0,False
+AL-GEO-077,geometry,Square,Square,13,0,False
+AL-GEO-078,geometry,Star_polygon,Star polygon,8,0,False
+AL-GEO-079,geometry,Symmetry,Symmetry,1,7,False
+AL-GEO-080,geometry,Tangent,Tangent,10,0,False
+AL-GEO-081,geometry,Tessellation,Tessellation,2,0,False
+AL-GEO-082,geometry,Translation_(geometry),Translation (geometry),2,1,False
+AL-GEO-083,geometry,Transversal_(geometry),Transversal (geometry),5,0,False
+AL-GEO-084,geometry,Trapezoid,Trapezoid,4,0,False
+AL-GEO-085,geometry,Triangle,Triangle,8,15,False
+AL-GEO-086,geometry,Triangle_inequality,Triangle inequality,9,0,False
+AL-GEO-087,geometry,Trigonometric_functions,Trigonometric functions,9,3,False
+AL-GEO-088,geometry,Two-dimensional_space,Two-dimensional space,3,2,False
+AL-GEO-089,geometry,Vertex_(geometry),Vertex (geometry),2,40,False
+AL-PHY-001,physics,Absorption_spectroscopy,Absorption spectroscopy,5,1,False
+AL-PHY-002,physics,Acceleration,Acceleration,9,5,False
+AL-PHY-003,physics,Ammeter,Ammeter,0,0,True
+AL-PHY-004,physics,Amplitude,Amplitude,0,3,False
+AL-PHY-005,physics,Angle_of_incidence,Angle of incidence,0,4,False
+AL-PHY-006,physics,Capacitance,Capacitance,2,0,False
+AL-PHY-007,physics,Capacitor,Capacitor,0,0,True
+AL-PHY-008,physics,Collision,Collision,2,2,False
+AL-PHY-009,physics,Color,Color,0,2,False
+AL-PHY-010,physics,Compass,Compass,0,0,True
+AL-PHY-011,physics,Compression_(physics),Compression (physics),0,0,True
+AL-PHY-012,physics,Contact_force,Contact force,2,2,False
+AL-PHY-013,physics,Coulomb,Coulomb,0,0,True
+AL-PHY-014,physics,Coulomb's_law,Coulomb's law,0,9,False
+AL-PHY-015,physics,Creep_(deformation),Creep (deformation),3,0,False
+AL-PHY-016,physics,Crest_(physics),Crest (physics),2,0,False
+AL-PHY-017,physics,Crystallinity,Crystallinity,0,0,True
+AL-PHY-018,physics,Curved_mirror,Curved mirror,0,0,True
+AL-PHY-019,physics,Deformation_(engineering),Deformation (engineering),2,7,False
+AL-PHY-020,physics,Dielectric,Dielectric,7,0,False
+AL-PHY-021,physics,Diffraction,Diffraction,2,0,False
+AL-PHY-022,physics,Direction_(geometry),Direction (geometry),0,0,True
+AL-PHY-023,physics,Dispersion_(optics),Dispersion (optics),5,0,False
+AL-PHY-024,physics,Displacement_(vector),Displacement (vector),5,13,False
+AL-PHY-025,physics,Distance,Distance,0,27,False
+AL-PHY-026,physics,Doppler_effect,Doppler effect,9,0,False
+AL-PHY-027,physics,Elastic_collision,Elastic collision,11,0,False
+AL-PHY-028,physics,Elasticity_(physics),Elasticity (physics),3,4,False
+AL-PHY-029,physics,Electric_charge,Electric charge,0,1,False
+AL-PHY-030,physics,Electric_current,Electric current,0,10,False
+AL-PHY-031,physics,Electric_field,Electric field,4,8,False
+AL-PHY-032,physics,Electric_potential,Electric potential,14,0,False
+AL-PHY-033,physics,Electric_potential_energy,Electric potential energy,13,2,False
+AL-PHY-034,physics,Electrical_conductor,Electrical conductor,2,0,False
+AL-PHY-035,physics,Electrical_polarity,Electrical polarity,0,0,True
+AL-PHY-036,physics,Electrical_resistance_and_conductance,Electrical resistance and conductance,3,1,False
+AL-PHY-037,physics,Electromagnetic_radiation,Electromagnetic radiation,10,2,False
+AL-PHY-038,physics,Electromagnetic_spectrum,Electromagnetic spectrum,16,0,False
+AL-PHY-039,physics,Electromotive_force,Electromotive force,10,0,False
+AL-PHY-040,physics,Electron,Electron,0,4,False
+AL-PHY-041,physics,Electroscope,Electroscope,0,0,True
+AL-PHY-042,physics,Electrostatics,Electrostatics,14,0,False
+AL-PHY-043,physics,Emission_spectrum,Emission spectrum,15,0,False
+AL-PHY-044,physics,Energy,Energy,1,22,False
+AL-PHY-045,physics,Energy_level,Energy level,2,1,False
+AL-PHY-046,physics,Equations_of_motion,Equations of motion,10,0,False
+AL-PHY-047,physics,Euclidean_vector,Euclidean vector,0,15,False
+AL-PHY-048,physics,Fatigue_(material),Fatigue (material),4,0,False
+AL-PHY-049,physics,Field_(physics),Field (physics),0,11,False
+AL-PHY-050,physics,Field_line,Field line,0,0,True
+AL-PHY-051,physics,Force,Force,1,45,False
+AL-PHY-052,physics,Fracture,Fracture,0,2,False
+AL-PHY-053,physics,Frame_of_reference,Frame of reference,2,1,False
+AL-PHY-054,physics,Free_body_diagram,Free body diagram,0,0,True
+AL-PHY-055,physics,Free_fall,Free fall,13,0,False
+AL-PHY-056,physics,Frequency,Frequency,0,7,False
+AL-PHY-057,physics,Friction,Friction,3,0,False
+AL-PHY-058,physics,Geometrical_optics,Geometrical optics,2,0,False
+AL-PHY-059,physics,Gravitational_acceleration,Gravitational acceleration,12,1,False
+AL-PHY-060,physics,Gravitational_constant,Gravitational constant,5,0,False
+AL-PHY-061,physics,Gravitational_field,Gravitational field,7,0,False
+AL-PHY-062,physics,Gravity,Gravity,2,7,False
+AL-PHY-063,physics,Gravity_of_Earth,Gravity of Earth,11,0,False
+AL-PHY-064,physics,Hardness,Hardness,7,0,False
+AL-PHY-065,physics,Hertz,Hertz,1,0,False
+AL-PHY-066,physics,Hooke's_law,Hooke's law,5,0,False
+AL-PHY-067,physics,Huygens–Fresnel_principle,Huygens–Fresnel principle,1,0,False
+AL-PHY-068,physics,Inelastic_collision,Inelastic collision,6,0,False
+AL-PHY-069,physics,Inertial_frame_of_reference,Inertial frame of reference,4,0,False
+AL-PHY-070,physics,Insulator_(electricity),Insulator (electricity),1,1,False
+AL-PHY-071,physics,Intensity_(physics),Intensity (physics),4,1,False
+AL-PHY-072,physics,Interference_(wave_propagation),Interference (wave propagation),5,1,False
+AL-PHY-073,physics,Joule,Joule,0,0,True
+AL-PHY-074,physics,Kilogram,Kilogram,0,0,True
+AL-PHY-075,physics,Kinetic_energy,Kinetic energy,3,3,False
+AL-PHY-076,physics,Laser,Laser,1,0,False
+AL-PHY-077,physics,Le_Sage's_theory_of_gravitation,Le Sage's theory of gravitation,7,0,False
+AL-PHY-078,physics,Length,Length,0,1,False
+AL-PHY-079,physics,Lever,Lever,2,1,False
+AL-PHY-080,physics,Light,Light,0,13,False
+AL-PHY-081,physics,Magnet,Magnet,0,6,False
+AL-PHY-082,physics,Magnetic_field,Magnetic field,5,4,False
+AL-PHY-083,physics,Magnetism,Magnetism,3,0,False
+AL-PHY-084,physics,Magnification,Magnification,0,0,True
+AL-PHY-085,physics,Mass,Mass,1,9,False
+AL-PHY-086,physics,Mechanical_energy,Mechanical energy,13,0,False
+AL-PHY-087,physics,Metre,Metre,0,0,True
+AL-PHY-088,physics,Mirror_image,Mirror image,5,0,False
+AL-PHY-089,physics,Motion,Motion,0,0,True
+AL-PHY-090,physics,Motion_(physics),Motion (physics),1,27,False
+AL-PHY-091,physics,Motion_graphs_and_derivatives,Motion graphs and derivatives,7,0,False
+AL-PHY-092,physics,Musical_tone,Musical tone,0,0,True
+AL-PHY-093,physics,Newton's_law_of_universal_gravitation,Newton's law of universal gravitation,4,2,False
+AL-PHY-094,physics,Newton's_laws_of_motion,Newton's laws of motion,3,0,False
+AL-PHY-095,physics,Non-inertial_reference_frame,Non-inertial reference frame,3,0,False
+AL-PHY-096,physics,Normal_force,Normal force,3,0,False
+AL-PHY-097,physics,Ohm,Ohm,0,0,True
+AL-PHY-098,physics,Ohm's_law,Ohm's law,1,2,False
+AL-PHY-099,physics,Ohmmeter,Ohmmeter,0,0,True
+AL-PHY-100,physics,Optical_microscope,Optical microscope,1,0,False
+AL-PHY-101,physics,Phase_velocity,Phase velocity,0,1,False
+AL-PHY-102,physics,Photoelectric_effect,Photoelectric effect,4,0,False
+AL-PHY-103,physics,Physical_quantity,Physical quantity,0,0,True
+AL-PHY-104,physics,Physics,Physics,0,86,False
+AL-PHY-105,physics,Pigment,Pigment,1,0,False
+AL-PHY-106,physics,Pitch_(music),Pitch (music),0,0,True
+AL-PHY-107,physics,Plane_mirror,Plane mirror,0,1,False
+AL-PHY-108,physics,Planet,Planet,0,0,True
+AL-PHY-109,physics,Plasticity_(physics),Plasticity (physics),3,2,False
+AL-PHY-110,physics,Position_(vector),Position (vector),1,14,False
+AL-PHY-111,physics,Potential_energy,Potential energy,9,4,False
+AL-PHY-112,physics,Power_(physics),Power (physics),3,2,False
+AL-PHY-113,physics,Projectile_motion,Projectile motion,11,0,False
+AL-PHY-114,physics,Rarefaction,Rarefaction,2,0,False
+AL-PHY-115,physics,Ray_(optics),Ray (optics),1,4,False
+AL-PHY-116,physics,Real_image,Real image,0,0,True
+AL-PHY-117,physics,Reflection_(physics),Reflection (physics),3,3,False
+AL-PHY-118,physics,Refracting_telescope,Refracting telescope,4,0,False
+AL-PHY-119,physics,Refraction,Refraction,2,4,False
+AL-PHY-120,physics,Refractive_index,Refractive index,7,1,False
+AL-PHY-121,physics,Relative_velocity,Relative velocity,5,2,False
+AL-PHY-122,physics,Resonance_(particle_physics),Resonance (particle physics),0,0,True
+AL-PHY-123,physics,Resultant_force,Resultant force,0,0,True
+AL-PHY-124,physics,Scalar_(mathematics),Scalar (mathematics),0,1,False
+AL-PHY-125,physics,Scalar_multiplication,Scalar multiplication,1,0,False
+AL-PHY-126,physics,Scattering,Scattering,3,0,False
+AL-PHY-127,physics,Series_and_parallel_circuits,Series and parallel circuits,4,0,False
+AL-PHY-128,physics,Shock_wave,Shock wave,6,0,False
+AL-PHY-129,physics,Snell's_law,Snell's law,11,0,False
+AL-PHY-130,physics,Sonic_boom,Sonic boom,3,0,False
+AL-PHY-131,physics,Sound,Sound,0,2,False
+AL-PHY-132,physics,Sound_intensity,Sound intensity,6,0,False
+AL-PHY-133,physics,Specular_reflection,Specular reflection,6,0,False
+AL-PHY-134,physics,Speed,Speed,3,14,False
+AL-PHY-135,physics,Standing_wave,Standing wave,6,0,False
+AL-PHY-136,physics,Stiffness,Stiffness,2,0,False
+AL-PHY-137,physics,Strength_of_materials,Strength of materials,6,1,False
+AL-PHY-138,physics,Subtractive_color,Subtractive color,0,0,True
+AL-PHY-139,physics,Tangential_and_normal_components,Tangential and normal components,0,0,True
+AL-PHY-140,physics,Telescope,Telescope,0,1,False
+AL-PHY-141,physics,Temperature,Temperature,0,0,True
+AL-PHY-142,physics,Tension_(physics),Tension (physics),2,0,False
+AL-PHY-143,physics,Torque,Torque,3,0,False
+AL-PHY-144,physics,Total_internal_reflection,Total internal reflection,6,0,False
+AL-PHY-145,physics,Transmission_medium,Transmission medium,2,0,False
+AL-PHY-146,physics,Transverse_wave,Transverse wave,2,0,False
+AL-PHY-147,physics,Velocity,Velocity,3,11,False
+AL-PHY-148,physics,Virtual_image,Virtual image,2,0,False
+AL-PHY-149,physics,Voltage,Voltage,0,6,False
+AL-PHY-150,physics,Voltmeter,Voltmeter,1,0,False
+AL-PHY-151,physics,Wave,Wave,1,24,False
+AL-PHY-152,physics,Wavelength,Wavelength,2,8,False
+AL-PHY-153,physics,Work_(physics),Work (physics),8,5,False
+AL-PRE-001,precalculus,Absolute_value,Absolute value,3,0,False
+AL-PRE-002,precalculus,Addition,Addition,3,18,False
+AL-PRE-003,precalculus,Algebra,Algebra,2,8,False
+AL-PRE-004,precalculus,Algebraic_equation,Algebraic equation,4,0,False
+AL-PRE-005,precalculus,Algebraic_expression,Algebraic expression,11,0,False
+AL-PRE-006,precalculus,Algebraic_operation,Algebraic operation,3,0,False
+AL-PRE-007,precalculus,Amplitude,Amplitude,0,0,True
+AL-PRE-008,precalculus,Analytic_geometry,Analytic geometry,12,0,False
+AL-PRE-009,precalculus,Angle,Angle,2,10,False
+AL-PRE-010,precalculus,Area,Area,0,0,True
+AL-PRE-011,precalculus,Arithmetic,Arithmetic,1,40,False
+AL-PRE-012,precalculus,Arithmetic_mean,Arithmetic mean,2,0,False
+AL-PRE-013,precalculus,Associative_property,Associative property,0,0,True
+AL-PRE-014,precalculus,Asymptote,Asymptote,4,0,False
+AL-PRE-015,precalculus,Base_(exponentiation),Base (exponentiation),5,4,False
+AL-PRE-016,precalculus,Basis_(linear_algebra),Basis (linear algebra),3,0,False
+AL-PRE-017,precalculus,Binary_logarithm,Binary logarithm,8,0,False
+AL-PRE-018,precalculus,Binary_number,Binary number,1,0,False
+AL-PRE-019,precalculus,Binomial,Binomial,7,2,False
+AL-PRE-020,precalculus,Binomial_coefficient,Binomial coefficient,9,0,False
+AL-PRE-021,precalculus,Binomial_theorem,Binomial theorem,8,1,False
+AL-PRE-022,precalculus,Calculus,Calculus,1,6,False
+AL-PRE-023,precalculus,Cartesian_coordinate_system,Cartesian coordinate system,9,1,False
+AL-PRE-024,precalculus,Change_of_variables,Change of variables,0,0,True
+AL-PRE-025,precalculus,Chord_(geometry),Chord (geometry),7,0,False
+AL-PRE-026,precalculus,Circle,Circle,4,7,False
+AL-PRE-027,precalculus,Circular_motion,Circular motion,5,0,False
+AL-PRE-028,precalculus,Circular_sector,Circular sector,5,0,False
+AL-PRE-029,precalculus,Closed_set,Closed set,1,0,False
+AL-PRE-030,precalculus,Common_logarithm,Common logarithm,7,0,False
+AL-PRE-031,precalculus,Commutative_property,Commutative property,0,0,True
+AL-PRE-032,precalculus,Complex_conjugate,Complex conjugate,3,0,False
+AL-PRE-033,precalculus,Complex_number,Complex number,2,4,False
+AL-PRE-034,precalculus,Complex_plane,Complex plane,3,0,False
+AL-PRE-035,precalculus,Cone,Cone,5,2,False
+AL-PRE-036,precalculus,Conic_section,Conic section,6,1,False
+AL-PRE-037,precalculus,Constant_function,Constant function,2,0,False
+AL-PRE-038,precalculus,Continuous_function,Continuous function,2,0,False
+AL-PRE-039,precalculus,Coordinate_system,Coordinate system,3,5,False
+AL-PRE-040,precalculus,Cross_product,Cross product,5,0,False
+AL-PRE-041,precalculus,Cubic_function,Cubic function,2,0,False
+AL-PRE-042,precalculus,Curve,Curve,3,13,False
+AL-PRE-043,precalculus,Cylinder_(geometry),Cylinder (geometry),2,0,False
+AL-PRE-044,precalculus,Degree_(angle),Degree (angle),3,0,False
+AL-PRE-045,precalculus,Degree_of_a_polynomial,Degree of a polynomial,7,2,False
+AL-PRE-046,precalculus,Dependent_and_independent_variables,Dependent and independent variables,2,0,False
+AL-PRE-047,precalculus,Derivative,Derivative,0,0,True
+AL-PRE-048,precalculus,Descartes'_rule_of_signs,Descartes' rule of signs,7,0,False
+AL-PRE-049,precalculus,Determinant,Determinant,2,1,False
+AL-PRE-050,precalculus,Differential_equation,Differential equation,4,0,False
+AL-PRE-051,precalculus,Displacement_(vector),Displacement (vector),0,0,True
+AL-PRE-052,precalculus,Distance,Distance,0,2,False
+AL-PRE-053,precalculus,Distributive_property,Distributive property,0,0,True
+AL-PRE-054,precalculus,Division_(mathematics),Division (mathematics),3,5,False
+AL-PRE-055,precalculus,Division_by_zero,Division by zero,4,0,False
+AL-PRE-056,precalculus,Domain_of_a_function,Domain of a function,2,1,False
+AL-PRE-057,precalculus,Dot_product,Dot product,5,0,False
+AL-PRE-058,precalculus,E_(mathematical_constant),E (mathematical constant),1,1,False
+AL-PRE-059,precalculus,Eccentricity_(mathematics),Eccentricity (mathematics),7,0,False
+AL-PRE-060,precalculus,Edge,Edge,5,0,False
+AL-PRE-061,precalculus,Elementary_matrix,Elementary matrix,4,0,False
+AL-PRE-062,precalculus,Ellipse,Ellipse,4,0,False
+AL-PRE-063,precalculus,Empty_set,Empty set,1,0,False
+AL-PRE-064,precalculus,Empty_sum,Empty sum,5,0,False
+AL-PRE-065,precalculus,Equality,Equality,0,0,True
+AL-PRE-066,precalculus,Equality_(mathematics),Equality (mathematics),1,16,False
+AL-PRE-067,precalculus,Equation,Equation,3,14,False
+AL-PRE-068,precalculus,Equation_solving,Equation solving,4,1,False
+AL-PRE-069,precalculus,Euclidean_vector,Euclidean vector,1,1,False
+AL-PRE-070,precalculus,Even_and_odd_functions,Even and odd functions,2,0,False
+AL-PRE-071,precalculus,Existential_quantification,Existential quantification,0,0,True
+AL-PRE-072,precalculus,Exponential_function,Exponential function,6,1,False
+AL-PRE-073,precalculus,Exponential_growth,Exponential growth,7,0,False
+AL-PRE-074,precalculus,Exponentiation,Exponentiation,4,8,False
+AL-PRE-075,precalculus,Expression_(mathematics),Expression (mathematics),1,0,False
+AL-PRE-076,precalculus,Extended_real_number_line,Extended real number line,3,0,False
+AL-PRE-077,precalculus,Factorization,Factorization,4,1,False
+AL-PRE-078,precalculus,Floor_and_ceiling_functions,Floor and ceiling functions,2,0,False
+AL-PRE-079,precalculus,Focus_(geometry),Focus (geometry),2,0,False
+AL-PRE-080,precalculus,Force,Force,0,2,False
+AL-PRE-081,precalculus,Formula,Formula,1,0,False
+AL-PRE-082,precalculus,Function_(mathematics),Function (mathematics),1,27,False
+AL-PRE-083,precalculus,Function_composition,Function composition,2,0,False
+AL-PRE-084,precalculus,Fundamental_theorem_of_algebra,Fundamental theorem of algebra,12,0,False
+AL-PRE-085,precalculus,Geometric_progression,Geometric progression,0,0,True
+AL-PRE-086,precalculus,Geometric_series,Geometric series,3,0,False
+AL-PRE-087,precalculus,Geometry,Geometry,1,58,False
+AL-PRE-088,precalculus,Graph_(mathematics),Graph (mathematics),0,0,True
+AL-PRE-089,precalculus,Graph_of_a_function,Graph of a function,2,1,False
+AL-PRE-090,precalculus,Homogeneous_polynomial,Homogeneous polynomial,7,0,False
+AL-PRE-091,precalculus,Hyperbola,Hyperbola,0,0,True
+AL-PRE-092,precalculus,Identity_(mathematics),Identity (mathematics),2,0,False
+AL-PRE-093,precalculus,Identity_matrix,Identity matrix,3,1,False
+AL-PRE-094,precalculus,Image_(mathematics),Image (mathematics),2,0,False
+AL-PRE-095,precalculus,Imaginary_number,Imaginary number,3,0,False
+AL-PRE-096,precalculus,Inequality_(mathematics),Inequality (mathematics),5,1,False
+AL-PRE-097,precalculus,Infinity,Infinity,0,0,True
+AL-PRE-098,precalculus,Injective_function,Injective function,2,0,False
+AL-PRE-099,precalculus,Integer,Integer,1,14,False
+AL-PRE-100,precalculus,Interval_(mathematics),Interval (mathematics),1,0,False
+AL-PRE-101,precalculus,Inverse_element,Inverse element,1,0,False
+AL-PRE-102,precalculus,Inverse_function,Inverse function,2,1,False
+AL-PRE-103,precalculus,Inverse_trigonometric_functions,Inverse trigonometric functions,7,0,False
+AL-PRE-104,precalculus,Invertible_matrix,Invertible matrix,1,0,False
+AL-PRE-105,precalculus,Law_of_sines,Law of sines,10,0,False
+AL-PRE-106,precalculus,Length,Length,0,0,True
+AL-PRE-107,precalculus,Limit_(mathematics),Limit (mathematics),2,1,False
+AL-PRE-108,precalculus,Limit_of_a_function,Limit of a function,4,0,False
+AL-PRE-109,precalculus,Limit_of_a_sequence,Limit of a sequence,1,0,False
+AL-PRE-110,precalculus,Line_(geometry),Line (geometry),2,31,False
+AL-PRE-111,precalculus,Line_segment,Line segment,4,8,False
+AL-PRE-112,precalculus,Linear_equation,Linear equation,6,1,False
+AL-PRE-113,precalculus,Linear_function,Linear function,3,1,False
+AL-PRE-114,precalculus,Linear_inequality,Linear inequality,9,0,False
+AL-PRE-115,precalculus,Line–line_intersection,Line–line intersection,3,0,False
+AL-PRE-116,precalculus,List_of_mathematical_symbols,List of mathematical symbols,1,0,False
+AL-PRE-117,precalculus,Logarithm,Logarithm,6,3,False
+AL-PRE-118,precalculus,Logistic_function,Logistic function,0,0,True
+AL-PRE-119,precalculus,Main_diagonal,Main diagonal,1,2,False
+AL-PRE-120,precalculus,Mathematical_analysis,Mathematical analysis,1,0,False
+AL-PRE-121,precalculus,Mathematical_induction,Mathematical induction,2,0,False
+AL-PRE-122,precalculus,Mathematical_proof,Mathematical proof,1,1,False
+AL-PRE-123,precalculus,Mathematics,Mathematics,0,156,False
+AL-PRE-124,precalculus,Matrix_(mathematics),Matrix (mathematics),0,10,False
+AL-PRE-125,precalculus,Matrix_multiplication,Matrix multiplication,5,0,False
+AL-PRE-126,precalculus,Matrix_ring,Matrix ring,5,0,False
+AL-PRE-127,precalculus,Maxima_and_minima,Maxima and minima,0,0,True
+AL-PRE-128,precalculus,Mereology,Mereology,1,0,False
+AL-PRE-129,precalculus,Minor_(linear_algebra),Minor (linear algebra),3,0,False
+AL-PRE-130,precalculus,Minute_and_second_of_arc,Minute and second of arc,0,0,True
+AL-PRE-131,precalculus,Monomial,Monomial,0,0,True
+AL-PRE-132,precalculus,Monotonic_function,Monotonic function,2,0,False
+AL-PRE-133,precalculus,Multiplication,Multiplication,3,30,False
+AL-PRE-134,precalculus,Multiplicative_inverse,Multiplicative inverse,5,0,False
+AL-PRE-135,precalculus,Natural_logarithm,Natural logarithm,8,0,False
+AL-PRE-136,precalculus,Natural_number,Natural number,1,0,False
+AL-PRE-137,precalculus,Negative_number,Negative number,1,0,False
+AL-PRE-138,precalculus,Norm_(mathematics),Norm (mathematics),1,0,False
+AL-PRE-139,precalculus,Nth_root,Nth root,0,0,True
+AL-PRE-140,precalculus,Number,Number,0,76,False
+AL-PRE-141,precalculus,Open_set,Open set,1,0,False
+AL-PRE-142,precalculus,Operation_(mathematics),Operation (mathematics),1,0,False
+AL-PRE-143,precalculus,Orientation_(geometry),Orientation (geometry),3,0,False
+AL-PRE-144,precalculus,Origin_(mathematics),Origin (mathematics),3,0,False
+AL-PRE-145,precalculus,Parallel_(geometry),Parallel (geometry),3,0,False
+AL-PRE-146,precalculus,Parametric_equation,Parametric equation,4,0,False
+AL-PRE-147,precalculus,Parity_(mathematics),Parity (mathematics),1,0,False
+AL-PRE-148,precalculus,Partial_fraction_decomposition,Partial fraction decomposition,9,0,False
+AL-PRE-149,precalculus,Periodic_function,Periodic function,2,0,False
+AL-PRE-150,precalculus,Perpendicular,Perpendicular,4,2,False
+AL-PRE-151,precalculus,Piecewise,Piecewise,2,0,False
+AL-PRE-152,precalculus,Plane_(geometry),Plane (geometry),2,6,False
+AL-PRE-153,precalculus,Plane_curve,Plane curve,5,0,False
+AL-PRE-154,precalculus,Point_(geometry),Point (geometry),2,11,False
+AL-PRE-155,precalculus,Polar_coordinate_system,Polar coordinate system,5,0,False
+AL-PRE-156,precalculus,Polygon,Polygon,5,4,False
+AL-PRE-157,precalculus,Polynomial,Polynomial,6,13,False
+AL-PRE-158,precalculus,Polynomial_long_division,Polynomial long division,9,1,False
+AL-PRE-159,precalculus,Position_(vector),Position (vector),2,0,False
+AL-PRE-160,precalculus,Prime_number,Prime number,0,0,True
+AL-PRE-161,precalculus,Product_(mathematics),Product (mathematics),4,3,False
+AL-PRE-162,precalculus,Product_topology,Product topology,5,0,False
+AL-PRE-163,precalculus,Pythagorean_theorem,Pythagorean theorem,2,1,False
+AL-PRE-164,precalculus,Pythagorean_trigonometric_identity,Pythagorean trigonometric identity,5,0,False
+AL-PRE-165,precalculus,Quadrant_(plane_geometry),Quadrant (plane geometry),4,0,False
+AL-PRE-166,precalculus,Quadratic_equation,Quadratic equation,4,1,False
+AL-PRE-167,precalculus,Quadratic_formula,Quadratic formula,10,0,False
+AL-PRE-168,precalculus,Quadratic_function,Quadratic function,2,0,False
+AL-PRE-169,precalculus,Radius,Radius,5,0,False
+AL-PRE-170,precalculus,Range_(mathematics),Range (mathematics),2,0,False
+AL-PRE-171,precalculus,Rational_function,Rational function,2,0,False
+AL-PRE-172,precalculus,Rational_number,Rational number,1,2,False
+AL-PRE-173,precalculus,Rational_root_theorem,Rational root theorem,11,0,False
+AL-PRE-174,precalculus,Rationalisation_(mathematics),Rationalisation (mathematics),0,0,True
+AL-PRE-175,precalculus,Real_line,Real line,6,0,False
+AL-PRE-176,precalculus,Real_number,Real number,1,8,False
+AL-PRE-177,precalculus,Rectangle,Rectangle,3,0,False
+AL-PRE-178,precalculus,Right_angle,Right angle,3,1,False
+AL-PRE-179,precalculus,Right_triangle,Right triangle,9,0,False
+AL-PRE-180,precalculus,Rotation_(mathematics),Rotation (mathematics),2,0,False
+AL-PRE-181,precalculus,Rotation_of_axes,Rotation of axes,4,0,False
+AL-PRE-182,precalculus,Scalar_(mathematics),Scalar (mathematics),2,1,False
+AL-PRE-183,precalculus,Scalar_multiplication,Scalar multiplication,7,0,False
+AL-PRE-184,precalculus,Scientific_notation,Scientific notation,0,0,True
+AL-PRE-185,precalculus,Secant_line,Secant line,4,0,False
+AL-PRE-186,precalculus,Semi-major_axis,Semi-major axis,0,0,True
+AL-PRE-187,precalculus,Semi-minor_axis,Semi-minor axis,0,0,True
+AL-PRE-188,precalculus,Series_(mathematics),Series (mathematics),2,1,False
+AL-PRE-189,precalculus,Set-builder_notation,Set-builder notation,1,0,False
+AL-PRE-190,precalculus,Set_(mathematics),Set (mathematics),0,4,False
+AL-PRE-191,precalculus,Sign_(mathematics),Sign (mathematics),0,2,False
+AL-PRE-192,precalculus,Simple_harmonic_motion,Simple harmonic motion,1,0,False
+AL-PRE-193,precalculus,Simultaneous_equations,Simultaneous equations,4,0,False
+AL-PRE-194,precalculus,Sine,Sine,3,3,False
+AL-PRE-195,precalculus,Sine_wave,Sine wave,6,0,False
+AL-PRE-196,precalculus,Slope,Slope,3,0,False
+AL-PRE-197,precalculus,Solution_of_triangles,Solution of triangles,9,0,False
+AL-PRE-198,precalculus,Spherical_law_of_cosines,Spherical law of cosines,4,0,False
+AL-PRE-199,precalculus,Square_(algebra),Square (algebra),3,2,False
+AL-PRE-200,precalculus,Square_matrix,Square matrix,1,4,False
+AL-PRE-201,precalculus,Square_root,Square root,4,1,False
+AL-PRE-202,precalculus,Subtraction,Subtraction,3,0,False
+AL-PRE-203,precalculus,Sum,Sum,4,0,False
+AL-PRE-204,precalculus,Summation,Summation,4,1,False
+AL-PRE-205,precalculus,Symmetry,Symmetry,0,0,True
+AL-PRE-206,precalculus,Synthetic_division,Synthetic division,10,0,False
+AL-PRE-207,precalculus,System_of_linear_equations,System of linear equations,7,0,False
+AL-PRE-208,precalculus,Transformation_(function),Transformation (function),2,0,False
+AL-PRE-209,precalculus,Triangle,Triangle,7,3,False
+AL-PRE-210,precalculus,Triangular_matrix,Triangular matrix,2,0,False
+AL-PRE-211,precalculus,Trigonometric_functions,Trigonometric functions,3,4,False
+AL-PRE-212,precalculus,Trigonometric_substitution,Trigonometric substitution,4,0,False
+AL-PRE-213,precalculus,Trigonometric_tables,Trigonometric tables,3,0,False
+AL-PRE-214,precalculus,Trigonometry,Trigonometry,2,10,False
+AL-PRE-215,precalculus,Union_(set_theory),Union (set theory),0,0,True
+AL-PRE-216,precalculus,Unit_circle,Unit circle,5,0,False
+AL-PRE-217,precalculus,Universal_quantification,Universal quantification,0,0,True
+AL-PRE-218,precalculus,Vector_(mathematics_and_physics),Vector (mathematics and physics),0,7,False
+AL-PRE-219,precalculus,Vector_field,Vector field,1,0,False
+AL-PRE-220,precalculus,Vector_space,Vector space,1,2,False
+AL-PRE-221,precalculus,Vertical_line_test,Vertical line test,5,0,False
+AL-PRE-222,precalculus,Work_(physics),Work (physics),1,0,False
+AL-PRE-223,precalculus,Zero_(complex_analysis),Zero (complex analysis),3,0,False
+AL-PRE-224,precalculus,Zero_of_a_function,Zero of a function,3,0,False

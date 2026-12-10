@@ -1,0 +1,34 @@
+{
+  "dataset_name": "AL-CPL Dataset",
+  "source_repository": "https://github.com/harrylclc/AL-CPL-dataset",
+  "repository_commit": "11397eaa3ea01c5e06fefcfc1c02a84f21164081",
+  "paper_reference": "Liang, C., Ye, J., Wang, S., Pursel, B., & Giles, C. L. (2018). Investigating Active Learning for Concept Prerequisite Learning. Proc. EAAI / AAAI 2018.",
+  "paper_url": "https://aaai.org/papers/11396-investigating-active-learning-for-concept-prerequisite-learning/",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "commercial_use_allowed": false,
+  "downloaded_at": "2026-12-10T15:48:00+08:00",
+  "direction_convention": "In *.pairs and *.preqs, each row is (col1, col2) where col2 is a prerequisite of col1 (col2 -> col1).",
+  "files_sha256": {
+    "README.md": "4134756ab88207198fa392b22d77af4c665c50a82825eef28326de82e452eb07",
+    "data/data_mining.pairs": "9b0d42ac047f7e4b09f77210afcce5b4639f026c608d31f1d49e71c6b718e5da",
+    "data/geometry.pairs": "883d6fa4622de6c2fc4581b835e3e1d3ab7d1ad7df00728c070897a0d09ec12c",
+    "data/physics.pairs": "639070062f36c80e9393367f20f97e22b98ad3a36edbe36a5999ac30ddd13c4",
+    "data/precalculus.pairs": "20de87fbb394410c400871904d50cb723e5c88d31e12bdcc5919933478ba97cd",
+    "data/data_mining.preqs": "8dda7ec59e7199531baad22545d938acb840a20306ed769ae767e82dfb27d62de",
+    "data/geometry.preqs": "e45787dfe417035c72a2a9cfa984ee7b5193d7b1f27e43a6023b363c9c69c40",
+    "data/physics.preqs": "e1ce25603a7f3388ca2d7da034f7de223eb40e62591415525687718fc059643",
+    "data/precalculus.preqs": "80f8034f323d7853cd1036108292572115ebfdb52de78beeee493a5ca15b3015"
+  },
+  "alternative_evaluated_and_rejected": {
+    "name": "LectureBank (LB-Paper / LectureBank 1.0 & 2.0)",
+    "source_repository": "https://github.com/Yale-LILY/LectureBank",
+    "repository_commit": "b237565ded5b112295fd5bc39035f53b0dd4286b",
+    "reasons": [
+      "No explicit LICENSE file in repository",
+      "LectureBank 1.0 prerequisite_annotation.csv contains 6 cycles / 12 bidirectional pairs, 410 duplicates, 4 contradictory labels, 2 self-loops, and 829 rows referencing non-existent topic IDs 210-211",
+      "208topics.csv has a malformed CSV row at line 204",
+      "Extreme negative imbalance (41,829 zeros vs 921 ones) without distinguishing confirmed negatives from unreviewed pairs"
+    ]
+  }
+}
