@@ -1,0 +1,76 @@
+source_card_id,target_card_id,label,dependency_type,relation_scope,semantic_similarity_expected,rationale,review_status
+PY-01,PY-02,positive,direct,within_topic,medium,"Понимание связывания переменной с объектом в памяти необходимо для различения изменения объекта на месте и пересоздания неизменяемого объекта.",preliminary_agent
+PY-02,PY-05,positive,direct,within_topic,medium,"Хешируемость ключей словаря напрямую опирается на понятие неизменяемости объектов в Python.",preliminary_agent
+PY-02,PY-15,positive,direct,within_topic,high,"Разница между copy.copy и copy.deepcopy возникает именно при наличии изменяемых вложенных объектов и ссылок на них.",preliminary_agent
+PY-04,PY-07,positive,direct,within_topic,medium,"Освоение правил работы функций и областей видимости предшествует разбору упаковки параметров *args и **kwargs.",preliminary_agent
+PY-04,PY-11,positive,direct,within_topic,low,"Замыкания и оператор nonlocal напрямую опираются на правило поиска имён LEGB (область Enclosing), хотя формулировки карточек лексически различаются.",preliminary_agent
+PY-07,PY-12,positive,direct,within_topic,medium,"Написание универсального декоратора требует понимания передачи произвольных аргументов *args и **kwargs во внутреннюю обёртку.",preliminary_agent
+PY-11,PY-12,positive,direct,within_topic,high,"Декоратор в Python реализуется как замыкание, удерживающее ссылку на оборачиваемую функцию.",preliminary_agent
+PY-08,PY-09,positive,direct,within_topic,low,"Протокол итератора использует исключение StopIteration для сигнализации об окончании перебора, поэтому базовое понимание исключений является предпосылкой.",preliminary_agent
+PY-09,PY-10,positive,direct,within_topic,high,"Генератор представляет собой частный ленивый способ реализации протокола итератора через yield.",preliminary_agent
+PY-08,PY-13,positive,direct,within_topic,medium,"Гарантированное освобождение ресурсов в методе __exit__ менеджера контекста связано с моделью перехвата и распространения исключений.",preliminary_agent
+PY-02,PY-06,positive,direct,within_topic,medium,"Списковые включения конструируют новый список list и опираются на базовое понимание коллекций и их изменяемости.",preliminary_agent
+SQL-01,SQL-06,positive,direct,within_topic,high,"Различие между WHERE и HAVING невозможно освоить без предварительного понимания фильтрации отдельных строк в WHERE.",preliminary_agent
+SQL-04,SQL-05,positive,direct,within_topic,medium,"Понимание различия между COUNT(*) и COUNT(column) требует знания поведения NULL в SQL.",preliminary_agent
+SQL-05,SQL-06,positive,direct,within_topic,high,"Условие HAVING обычно формулируется над агрегатными функциями, поэтому сначала нужно освоить базовые агрегаты.",preliminary_agent
+SQL-03,SQL-07,positive,direct,within_topic,medium,"Соединение таблиц через INNER JOIN на практике опирается на связи между первичным и внешним ключами.",preliminary_agent
+SQL-03,SQL-08,positive,direct,within_topic,medium,"Как и INNER JOIN, внешнее соединение LEFT JOIN соединяет таблицы по ключевым столбцам PRIMARY/FOREIGN KEY.",preliminary_agent
+SQL-04,SQL-08,positive,direct,within_topic,medium,"Интерпретация результата LEFT JOIN для несовпавших строк требует понимания значения NULL в SQL.",preliminary_agent
+SQL-01,SQL-10,positive,direct,within_topic,medium,"Подзапросы часто встраиваются в условия фильтрации WHERE, поэтому базовый SELECT ... WHERE является предпосылкой.",preliminary_agent
+SQL-06,SQL-12,positive,direct,within_topic,high,"Преимущество оконных функций OVER (PARTITION BY ...) объясняется в сравнении со схлопыванием строк при GROUP BY.",preliminary_agent
+SQL-10,SQL-11,positive,direct,within_topic,high,"CTE (WITH) выступают структурированной альтернативой вложенным подзапросам.",preliminary_agent
+SQL-01,SQL-13,positive,direct,within_topic,low,"Эффективность B-tree индекса определяется предикатами фильтрации в WHERE, хотя лексика базового синтаксиса WHERE и структуры индекса различна.",preliminary_agent
+SQL-13,SQL-15,positive,direct,within_topic,high,"Различение Seq Scan и Index Scan в плане EXPLAIN опирается на понимание принципа работы индексов.",preliminary_agent
+ALG-01,ALG-02,positive,direct,within_topic,medium,"Сравнение динамического массива и связного списка формулируется в терминах асимптотической сложности Big-O.",preliminary_agent
+ALG-01,ALG-05,positive,direct,within_topic,medium,"Преимущество бинарного поиска O(log n) перед линейным O(n) выражается через нотацию Big-O.",preliminary_agent
+ALG-01,ALG-06,positive,direct,within_topic,medium,"Оценка среднего времени поиска O(1) в хеш-таблице требует понимания асимптотической нотации.",preliminary_agent
+ALG-02,ALG-03,positive,direct,within_topic,medium,"Стек и очередь обычно реализуются поверх массивов или связных списков.",preliminary_agent
+ALG-01,ALG-07,positive,direct,within_topic,medium,"Оценки времени O(n log n) и памяти O(n) для Merge Sort требуют знания нотации Big-O.",preliminary_agent
+ALG-04,ALG-07,positive,direct,within_topic,medium,"Классическая сортировка слиянием реализуется рекурсивно с базовым случаем массива длины 1.",preliminary_agent
+ALG-01,ALG-08,positive,direct,within_topic,medium,"Сравнение среднего O(n log n) и худшего O(n^2) случаев Quick Sort требует владения Big-O.",preliminary_agent
+ALG-04,ALG-08,positive,direct,within_topic,medium,"Quick Sort опирается на рекурсивное разделение массива относительно опорного элемента.",preliminary_agent
+ALG-05,ALG-10,positive,direct,within_topic,high,"Двоичное дерево поиска обобщает идею бинарного поиска для динамически изменяемого набора ключей.",preliminary_agent
+ALG-04,ALG-10,positive,direct,within_topic,low,"Стандартные операции поиска и вставки в BST формулируются рекурсивно, несмотря на различие тем базовой рекурсии и деревьев поиска.",preliminary_agent
+ALG-03,ALG-11,positive,direct,within_topic,low,"Алгоритм BFS напрямую использует очередь FIFO для послойного обхода графа, причём базовое описание очереди не содержит графовой терминологии.",preliminary_agent
+ALG-04,ALG-12,positive,direct,within_topic,medium,"Классический обход DFS с тремя цветами вершин использует рекурсию и стек вызовов.",preliminary_agent
+ALG-12,ALG-13,positive,direct,within_topic,high,"Корректность топологической сортировки DAG связана с проверкой отсутствия циклов через DFS.",preliminary_agent
+ALG-09,ALG-14,positive,direct,within_topic,low,"Эффективная реализация алгоритма Дейкстры за O((V+E) log V) использует двоичную кучу как приоритетную очередь, хотя сами карточки описывают разные домены.",preliminary_agent
+ALG-11,ALG-14,positive,direct,within_topic,high,"Алгоритм Дейкстры обобщает идею поиска кратчайших путей от BFS (невзвешенные графы) на графы с неотрицательными весами.",preliminary_agent
+ALG-04,ALG-15,positive,direct,within_topic,medium,"Нисходящее динамическое программирование (мемоизация) строится поверх рекурсивной декомпозиции с базовым случаем.",preliminary_agent
+ALG-04,SQL-11,positive,direct,cross_topic,low,"Рекурсивный CTE в SQL требует понимания принципа рекурсии и базового случая (якорной части), хотя тексты Python/алгоритмов и SQL существенно отличаются.",preliminary_agent
+ALG-10,SQL-13,positive,direct,cross_topic,medium,"Принцип поиска в упорядоченном дереве (BST) служит концептуальной основой для понимания древовидных B-tree индексов в СУБД.",preliminary_agent
+PY-01,PY-05,positive,transitive,within_topic,low,"Транзитивная зависимость через PY-01 -> PY-02 -> PY-05.",preliminary_agent
+PY-01,PY-15,positive,transitive,within_topic,low,"Транзитивная зависимость через PY-01 -> PY-02 -> PY-15.",preliminary_agent
+PY-04,PY-12,positive,transitive,within_topic,medium,"Транзитивная зависимость через PY-04 -> PY-11 -> PY-12 (и PY-04 -> PY-07 -> PY-12).",preliminary_agent
+PY-08,PY-10,positive,transitive,within_topic,low,"Транзитивная зависимость через PY-08 -> PY-09 -> PY-10.",preliminary_agent
+SQL-04,SQL-06,positive,transitive,within_topic,low,"Транзитивная зависимость через SQL-04 -> SQL-05 -> SQL-06.",preliminary_agent
+SQL-01,SQL-12,positive,transitive,within_topic,medium,"Транзитивная зависимость через SQL-01 -> SQL-06 -> SQL-12.",preliminary_agent
+SQL-01,SQL-15,positive,transitive,within_topic,medium,"Транзитивная зависимость через SQL-01 -> SQL-13 -> SQL-15.",preliminary_agent
+ALG-01,ALG-03,positive,transitive,within_topic,low,"Транзитивная зависимость через ALG-01 -> ALG-02 -> ALG-03.",preliminary_agent
+ALG-01,ALG-10,positive,transitive,within_topic,medium,"Транзитивная зависимость через ALG-01 -> ALG-05 -> ALG-10.",preliminary_agent
+ALG-02,ALG-11,positive,transitive,within_topic,low,"Транзитивная зависимость через ALG-02 -> ALG-03 -> ALG-11.",preliminary_agent
+ALG-04,ALG-13,positive,transitive,within_topic,medium,"Транзитивная зависимость через ALG-04 -> ALG-12 -> ALG-13.",preliminary_agent
+ALG-03,ALG-14,positive,transitive,within_topic,low,"Транзитивная зависимость через ALG-03 -> ALG-11 -> ALG-14.",preliminary_agent
+ALG-05,SQL-13,positive,transitive,cross_topic,low,"Транзитивная межтемная зависимость через ALG-05 -> ALG-10 -> SQL-13.",preliminary_agent
+PY-05,PY-02,negative,none,within_topic,medium,"Обратное направление: понимание изменяемости типов предшествует хешируемости ключей dict, а не наоборот.",preliminary_agent
+PY-12,PY-11,negative,none,within_topic,high,"Обратное направление: замыкания являются предпосылкой декораторов, но декораторы не нужны для понимания замыканий.",preliminary_agent
+SQL-06,SQL-01,negative,none,within_topic,high,"Обратное направление: фильтрация WHERE изучается раньше группировки GROUP BY/HAVING.",preliminary_agent
+SQL-15,SQL-13,negative,none,within_topic,high,"Обратное направление: знание индексов нужно для чтения EXPLAIN, но EXPLAIN не является предпосылкой устройства B-tree.",preliminary_agent
+ALG-13,ALG-12,negative,none,within_topic,high,"Обратное направление: DFS и поиск циклов предшествуют топологической сортировке DAG.",preliminary_agent
+ALG-14,ALG-09,negative,none,within_topic,low,"Обратное направление: двоичная куча предшествует алгоритму Дейкстры, а не наоборот.",preliminary_agent
+SQL-11,ALG-04,negative,none,cross_topic,low,"Обратное направление: базовая рекурсия предшествует рекурсивным CTE в SQL.",preliminary_agent
+ALG-07,ALG-08,negative,none,within_topic,high,"Семантически близкие алгоритмы сортировки O(n log n), не являющиеся предпосылками друг друга.",preliminary_agent
+ALG-08,ALG-07,negative,none,within_topic,high,"Семантически близкие алгоритмы сортировки без направленной учебной зависимости.",preliminary_agent
+ALG-11,ALG-12,negative,none,within_topic,high,"Смежные алгоритмы обхода графов (BFS и DFS) без строгой зависимости между ними.",preliminary_agent
+ALG-12,ALG-11,negative,none,within_topic,high,"Смежные алгоритмы обхода графов (DFS и BFS) без строгой зависимости между ними.",preliminary_agent
+SQL-07,SQL-08,negative,none,within_topic,high,"Родственные виды соединений (INNER JOIN и LEFT JOIN), опирающиеся на ключи, но не зависящие строго друг от друга.",preliminary_agent
+SQL-08,SQL-07,negative,none,within_topic,high,"Родственные виды соединений (LEFT JOIN и INNER JOIN) без строгой предпосылки.",preliminary_agent
+ALG-09,ALG-10,negative,none,within_topic,high,"Обе структуры являются двоичными деревьями, но двоичная куча и BST изучаются независимо.",preliminary_agent
+ALG-10,ALG-09,negative,none,within_topic,high,"BST и двоичная куча семантически близки, но не требуют друг друга как предпосылки.",preliminary_agent
+PY-06,PY-10,negative,none,within_topic,medium,"Списковые включения и генераторы синтаксически и смыслово близки, но генераторы опираются на протокол итератора, а не на list comprehension.",preliminary_agent
+PY-10,PY-06,negative,none,within_topic,medium,"Изучение списковых включений не требует предварительного освоения yield-генераторов.",preliminary_agent
+PY-14,SQL-14,negative,none,cross_topic,medium,"Обе карточки затрагивают параллелизм (GIL и изоляцию транзакций), но учебной зависимости между ними нет.",preliminary_agent
+SQL-14,PY-14,negative,none,cross_topic,medium,"Изоляция транзакций в SQL и GIL в Python относятся к разным стекам и не являются предпосылками друг друга.",preliminary_agent
+PY-03,SQL-03,negative,none,cross_topic,low,"Срезы последовательностей в Python и ключи реляционных таблиц не связаны учебной зависимостью.",preliminary_agent
+SQL-02,ALG-15,negative,none,cross_topic,low,"Сортировка выборки ORDER BY/LIMIT не является предпосылкой динамического программирования.",preliminary_agent
+PY-13,ALG-08,negative,none,cross_topic,low,"Менеджеры контекста with и быстрая сортировка не связаны учебной зависимостью.",preliminary_agent

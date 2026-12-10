@@ -1,0 +1,52 @@
+card_a,card_b,label,relation_scope,strength,has_prerequisite,rationale,review_status
+PY-01,PY-02,positive,within_topic,moderate,yes,"Обе карточки описывают модель объектов и поведения значений переменных в памяти Python.",preliminary_agent
+PY-02,PY-05,positive,within_topic,moderate,yes,"Неизменяемость типов напрямую связана с требованием хешируемости ключей словаря.",preliminary_agent
+PY-02,PY-15,positive,within_topic,strong,yes,"Обе карточки касаются мутабельности объектов, ссылок в памяти и модификации коллекций.",preliminary_agent
+PY-04,PY-07,positive,within_topic,moderate,yes,"Обе карточки относятся к устройству функций, параметров и связывания имён в Python.",preliminary_agent
+PY-04,PY-11,positive,within_topic,moderate,yes,"Правило LEGB (Enclosing) и замыкания с nonlocal описывают доступ к внешним локальным переменным.",preliminary_agent
+PY-06,PY-10,positive,within_topic,moderate,no,"Обе карточки описывают декларативное формирование и перебор последовательностей в Python без строгой учебной предпосылки между ними.",preliminary_agent
+PY-07,PY-12,positive,within_topic,moderate,yes,"Универсальные декораторы используют *args и **kwargs для проброса аргументов.",preliminary_agent
+PY-08,PY-13,positive,within_topic,moderate,yes,"Обработка исключений и освобождение ресурсов в __exit__ блока with решают задачу безопасного выполнения кода.",preliminary_agent
+PY-09,PY-10,positive,within_topic,strong,yes,"Обе карточки описывают механизм итерации, __iter__/__next__ и ленивую генерацию элементов.",preliminary_agent
+PY-11,PY-12,positive,within_topic,strong,yes,"Замыкания и декораторы используют вложенные функции и удержание контекста вызова.",preliminary_agent
+SQL-01,SQL-06,positive,within_topic,strong,yes,"Обе карточки сравнивают фильтрацию строк в WHERE и фильтрацию групп в HAVING.",preliminary_agent
+SQL-02,SQL-09,positive,within_topic,moderate,no,"Обе карточки затрагивают упорядочивание и сортировку/дедупликацию выходного набора строк без строгой предпосылки.",preliminary_agent
+SQL-03,SQL-07,positive,within_topic,moderate,yes,"Ключи таблиц и внутреннее соединение связывают таблицы в реляционной модели.",preliminary_agent
+SQL-03,SQL-08,positive,within_topic,moderate,yes,"Внешнее соединение LEFT JOIN использует связи между ключевыми столбцами таблиц.",preliminary_agent
+SQL-04,SQL-05,positive,within_topic,moderate,yes,"Обе карточки рассматривают влияние NULL-значений на результаты SQL-выражений и агрегатов.",preliminary_agent
+SQL-04,SQL-08,positive,within_topic,moderate,yes,"LEFT JOIN порождает NULL в столбцах правой таблицы для несовпавших строк.",preliminary_agent
+SQL-05,SQL-06,positive,within_topic,strong,yes,"Агрегатные функции и GROUP BY/HAVING совместно используются для группового анализа данных.",preliminary_agent
+SQL-06,SQL-12,positive,within_topic,strong,yes,"Обе карточки сопоставляют групповые расчёты через GROUP BY и оконные функции OVER (PARTITION BY ...).",preliminary_agent
+SQL-07,SQL-08,positive,within_topic,strong,no,"Оба понятия описывают операции JOIN между таблицами без строгой предпосылки между ними.",preliminary_agent
+SQL-10,SQL-11,positive,within_topic,strong,yes,"Подзапросы и обобщённые табличные выражения (CTE) решают задачу пошаговой композиции SQL-запросов.",preliminary_agent
+SQL-13,SQL-15,positive,within_topic,strong,yes,"B-tree индексы и чтение плана EXPLAIN (Index Scan vs Seq Scan) напрямую относятся к оптимизации запросов.",preliminary_agent
+ALG-01,ALG-02,positive,within_topic,moderate,yes,"Обе карточки оценивают эффективность операций над базовыми структурами данных через нотацию Big-O.",preliminary_agent
+ALG-02,ALG-03,positive,within_topic,moderate,yes,"Массивы, связные списки, стек и очередь относятся к базовым линейным структурам данных.",preliminary_agent
+ALG-04,ALG-15,positive,within_topic,moderate,yes,"Рекурсия с базовым случаем и мемоизация в динамическом программировании опираются на разбиение на подзадачи.",preliminary_agent
+ALG-05,ALG-10,positive,within_topic,strong,yes,"Бинарный поиск и BST реализуют логарифмический поиск в упорядоченных структурах данных.",preliminary_agent
+ALG-07,ALG-08,positive,within_topic,strong,no,"Merge Sort и Quick Sort — два классических алгоритма сортировки сложности O(n log n) на основе деления массива без зависимости друг от друга.",preliminary_agent
+ALG-09,ALG-10,positive,within_topic,strong,no,"Двоичная куча и двоичное дерево поиска — родственные древовидные структуры с логарифмическими операциями, но без учебной предпосылки.",preliminary_agent
+ALG-11,ALG-12,positive,within_topic,strong,no,"BFS и DFS — парные базовые алгоритмы обхода графов без строгой учебной зависимости между собой.",preliminary_agent
+ALG-11,ALG-14,positive,within_topic,strong,yes,"Оба алгоритма решают задачу поиска кратчайших путей в графе от одной вершины.",preliminary_agent
+ALG-12,ALG-13,positive,within_topic,strong,yes,"Оба понятия относятся к ориентированным графам, обнаружению циклов и обходу DAG.",preliminary_agent
+ALG-06,PY-05,positive,cross_topic,strong,no,"Обе карточки объясняют хеширование ключей для быстрого поиска в ассоциативных структурах (хеш-таблица и dict).",preliminary_agent
+ALG-10,SQL-13,positive,cross_topic,moderate,yes,"Обе карточки описывают древовидный поиск по упорядоченным ключам (BST и B-tree индекс).",preliminary_agent
+ALG-02,PY-03,positive,cross_topic,moderate,no,"Обе карточки касаются индексации и копирования подпоследовательностей в массивах/последовательностях.",preliminary_agent
+PY-06,SQL-01,positive,cross_topic,moderate,no,"Обе карточки описывают декларативную фильтрацию элементов набора по условию без учебной предпосылки.",preliminary_agent
+PY-14,SQL-14,positive,cross_topic,moderate,no,"Обе карточки рассматривают конкурентное выполнение и синхронизацию/изоляцию параллельных операций без учебной предпосылки.",preliminary_agent
+ALG-04,SQL-11,positive,cross_topic,moderate,yes,"Обе карточки используют концепцию рекурсивного определения с базовым случаем (обычная рекурсия и рекурсивный CTE).",preliminary_agent
+ALG-01,SQL-15,positive,cross_topic,moderate,no,"Обе карточки сопоставляют линейный проход и логарифмический доступ (Big-O и Seq Scan vs Index Scan).",preliminary_agent
+PY-03,PY-14,negative,within_topic,none,no,"Срезы последовательностей и многопоточность/GIL относятся к несвязанным аспектам языка Python.",preliminary_agent
+PY-05,PY-08,negative,within_topic,none,no,"Хешируемость ключей словаря и синтаксис try/except/else/finally семантически не связаны.",preliminary_agent
+PY-07,PY-13,negative,within_topic,none,no,"Упаковка аргументов *args/**kwargs и менеджеры контекста with решают разные задачи.",preliminary_agent
+SQL-02,SQL-14,negative,within_topic,none,no,"Сортировка выборки ORDER BY/LIMIT и изоляция транзакций ACID относятся к разным подсистемам СУБД.",preliminary_agent
+SQL-03,SQL-09,negative,within_topic,none,no,"Ограничения целостности ключей и операторы объединения множеств UNION/UNION ALL не имеют близкой смысловой связи.",preliminary_agent
+ALG-03,ALG-15,negative,within_topic,none,no,"Базовые структуры стек/очередь и метод динамического программирования семантически далеки.",preliminary_agent
+ALG-06,ALG-13,negative,within_topic,none,no,"Хеш-таблицы и топологическая сортировка DAG не связаны по предметному содержанию.",preliminary_agent
+PY-01,SQL-03,negative,cross_topic,none,no,"Динамическая типизация в Python и ключи реляционной базы данных не имеют содержательной близости.",preliminary_agent
+ALG-05,PY-08,negative,cross_topic,none,no,"Бинарный поиск и обработка исключений try/except относятся к несвязанным понятиям.",preliminary_agent
+PY-12,SQL-07,negative,cross_topic,none,no,"Декораторы функций и INNER JOIN таблиц не имеют общей семантики.",preliminary_agent
+ALG-08,PY-13,negative,cross_topic,none,no,"Быстрая сортировка и менеджеры контекста with не связаны смыслово.",preliminary_agent
+ALG-14,SQL-04,negative,cross_topic,none,no,"Алгоритм Дейкстры и трёхзначная логика NULL не имеют смыслового пересечения.",preliminary_agent
+ALG-09,SQL-08,negative,cross_topic,none,no,"Двоичная куча и внешнее соединение LEFT JOIN относятся к разным понятиям.",preliminary_agent
+PY-11,SQL-12,negative,cross_topic,none,no,"Замыкания с nonlocal и оконные функции SQL не связаны семантически.",preliminary_agent
