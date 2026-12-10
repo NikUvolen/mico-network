@@ -1,0 +1,16 @@
+method,category,count,min,p25,median,mean,std,p75,max
+tfidf,direct_prerequisite,112,0.0,0.0,0.0,0.0736,0.1728,0.0,0.7655
+tfidf,transitive_prerequisite,180,0.0,0.0,0.0,0.0105,0.0468,0.0,0.3063
+tfidf,all_positive_prerequisite,292,0.0,0.0,0.0,0.0347,0.1172,0.0,0.7655
+tfidf,independent_negative,233,0.0,0.0,0.0,0.021,0.0753,0.0,0.5751
+tfidf,unlabeled_pairs,6615,0.0,0.0,0.0,0.0045,0.0324,0.0,0.7481
+e5_small,direct_prerequisite,112,0.7969,0.8304,0.854,0.8607,0.0376,0.8839,0.9694
+e5_small,transitive_prerequisite,180,0.7574,0.8124,0.8308,0.8314,0.0282,0.8436,0.9287
+e5_small,all_positive_prerequisite,292,0.7574,0.8195,0.8358,0.8426,0.0352,0.86,0.9694
+e5_small,independent_negative,233,0.7566,0.8259,0.8393,0.8437,0.0291,0.8574,0.9554
+e5_small,unlabeled_pairs,6615,0.7374,0.8091,0.8235,0.8239,0.024,0.8378,0.9711
+qwen3_embedding,direct_prerequisite,112,0.5285,0.6853,0.7459,0.7452,0.0925,0.8086,0.9338
+qwen3_embedding,transitive_prerequisite,180,0.4659,0.5405,0.6008,0.6084,0.0853,0.6653,0.8629
+qwen3_embedding,all_positive_prerequisite,292,0.4659,0.5674,0.6547,0.6609,0.1104,0.7394,0.9338
+qwen3_embedding,independent_negative,233,0.4531,0.5894,0.6648,0.6635,0.0925,0.7289,0.9086
+qwen3_embedding,unlabeled_pairs,6615,0.3653,0.5279,0.5679,0.5755,0.0699,0.6165,0.9193

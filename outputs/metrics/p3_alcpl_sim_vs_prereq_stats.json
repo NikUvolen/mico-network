@@ -1,0 +1,23 @@
+{
+  "tfidf": {
+    "roc_auc_pos_vs_indep_neg": 0.5138,
+    "mannwhitney_u": 34958.5,
+    "mannwhitney_p_value": 0.3134779338230944,
+    "mean_diff_pos_minus_neg": 0.0137,
+    "mean_diff_direct_minus_transitive": 0.0631
+  },
+  "e5_small": {
+    "roc_auc_pos_vs_indep_neg": 0.4685,
+    "mannwhitney_u": 31874.0,
+    "mannwhitney_p_value": 0.21452122933587736,
+    "mean_diff_pos_minus_neg": -0.0011,
+    "mean_diff_direct_minus_transitive": 0.0292
+  },
+  "qwen3_embedding": {
+    "roc_auc_pos_vs_indep_neg": 0.4824,
+    "mannwhitney_u": 32823.0,
+    "mannwhitney_p_value": 0.4891290052166385,
+    "mean_diff_pos_minus_neg": -0.0026,
+    "mean_diff_direct_minus_transitive": 0.1368
+  }
+}

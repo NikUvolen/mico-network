@@ -1,0 +1,455 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-10">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="concept" type="string" />
+      <attribute id="1" title="topic" type="string" />
+      <attribute id="2" title="difficulty" type="string" />
+    </attributes>
+    <nodes>
+      <node id="PY-01" label="PY-01: Динамическая типизация">
+        <attvalues>
+          <attvalue for="0" value="Динамическая типизация" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="PY-02" label="PY-02: Изменяемые и неизменяемые типы">
+        <attvalues>
+          <attvalue for="0" value="Изменяемые и неизменяемые типы" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="PY-03" label="PY-03: Срезы последовательностей">
+        <attvalues>
+          <attvalue for="0" value="Срезы последовательностей" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="PY-04" label="PY-04: Область видимости LEGB">
+        <attvalues>
+          <attvalue for="0" value="Область видимости LEGB" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="PY-05" label="PY-05: Хешируемость ключей словаря">
+        <attvalues>
+          <attvalue for="0" value="Хешируемость ключей словаря" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="PY-06" label="PY-06: Списковые включения">
+        <attvalues>
+          <attvalue for="0" value="Списковые включения" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="PY-07" label="PY-07: Упаковка аргументов *args и **kwargs">
+        <attvalues>
+          <attvalue for="0" value="Упаковка аргументов *args и **kwargs" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="PY-08" label="PY-08: Блоки try/except/else/finally">
+        <attvalues>
+          <attvalue for="0" value="Блоки try/except/else/finally" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="PY-09" label="PY-09: Протокол итератора">
+        <attvalues>
+          <attvalue for="0" value="Протокол итератора" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="PY-10" label="PY-10: Генераторы и yield">
+        <attvalues>
+          <attvalue for="0" value="Генераторы и yield" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="PY-11" label="PY-11: Замыкания и nonlocal">
+        <attvalues>
+          <attvalue for="0" value="Замыкания и nonlocal" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="PY-12" label="PY-12: Декораторы и functools.wraps">
+        <attvalues>
+          <attvalue for="0" value="Декораторы и functools.wraps" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="PY-13" label="PY-13: Менеджеры контекста with">
+        <attvalues>
+          <attvalue for="0" value="Менеджеры контекста with" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="PY-14" label="PY-14: Глобальная блокировка интерпретатора GIL">
+        <attvalues>
+          <attvalue for="0" value="Глобальная блокировка интерпретатора GIL" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="PY-15" label="PY-15: Поверхностное и глубокое копирование">
+        <attvalues>
+          <attvalue for="0" value="Поверхностное и глубокое копирование" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="SQL-01" label="SQL-01: Фильтрация строк WHERE">
+        <attvalues>
+          <attvalue for="0" value="Фильтрация строк WHERE" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="SQL-02" label="SQL-02: Сортировка и ограничение ORDER BY и LIMIT">
+        <attvalues>
+          <attvalue for="0" value="Сортировка и ограничение ORDER BY и LIMIT" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="SQL-03" label="SQL-03: Первичный и внешний ключи">
+        <attvalues>
+          <attvalue for="0" value="Первичный и внешний ключи" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="SQL-04" label="SQL-04: Трёхзначная логика и NULL">
+        <attvalues>
+          <attvalue for="0" value="Трёхзначная логика и NULL" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="SQL-05" label="SQL-05: Агрегатные функции и COUNT">
+        <attvalues>
+          <attvalue for="0" value="Агрегатные функции и COUNT" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="SQL-06" label="SQL-06: Группировка GROUP BY и HAVING">
+        <attvalues>
+          <attvalue for="0" value="Группировка GROUP BY и HAVING" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="SQL-07" label="SQL-07: Внутреннее соединение INNER JOIN">
+        <attvalues>
+          <attvalue for="0" value="Внутреннее соединение INNER JOIN" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="SQL-08" label="SQL-08: Внешнее соединение LEFT JOIN">
+        <attvalues>
+          <attvalue for="0" value="Внешнее соединение LEFT JOIN" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="SQL-09" label="SQL-09: Объединение UNION и UNION ALL">
+        <attvalues>
+          <attvalue for="0" value="Объединение UNION и UNION ALL" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="SQL-10" label="SQL-10: Коррелированные подзапросы">
+        <attvalues>
+          <attvalue for="0" value="Коррелированные подзапросы" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="SQL-11" label="SQL-11: Обобщённые табличные выражения CTE">
+        <attvalues>
+          <attvalue for="0" value="Обобщённые табличные выражения CTE" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="SQL-12" label="SQL-12: Оконные функции OVER и PARTITION BY">
+        <attvalues>
+          <attvalue for="0" value="Оконные функции OVER и PARTITION BY" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="SQL-13" label="SQL-13: B-tree индексы и порядок столбцов">
+        <attvalues>
+          <attvalue for="0" value="B-tree индексы и порядок столбцов" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="SQL-14" label="SQL-14: Изоляция транзакций в ACID">
+        <attvalues>
+          <attvalue for="0" value="Изоляция транзакций в ACID" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="SQL-15" label="SQL-15: Анализ плана выполнения EXPLAIN">
+        <attvalues>
+          <attvalue for="0" value="Анализ плана выполнения EXPLAIN" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="ALG-01" label="ALG-01: Асимптотическая сложность Big-O">
+        <attvalues>
+          <attvalue for="0" value="Асимптотическая сложность Big-O" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="ALG-02" label="ALG-02: Массив и связный список">
+        <attvalues>
+          <attvalue for="0" value="Массив и связный список" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="ALG-03" label="ALG-03: Стек и очередь">
+        <attvalues>
+          <attvalue for="0" value="Стек и очередь" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="ALG-04" label="ALG-04: Рекурсия и базовый случай">
+        <attvalues>
+          <attvalue for="0" value="Рекурсия и базовый случай" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="ALG-05" label="ALG-05: Бинарный поиск">
+        <attvalues>
+          <attvalue for="0" value="Бинарный поиск" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="ALG-06" label="ALG-06: Хеш-таблица и разрешение коллизий">
+        <attvalues>
+          <attvalue for="0" value="Хеш-таблица и разрешение коллизий" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="ALG-07" label="ALG-07: Сортировка слиянием Merge Sort">
+        <attvalues>
+          <attvalue for="0" value="Сортировка слиянием Merge Sort" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="ALG-08" label="ALG-08: Быстрая сортировка Quick Sort">
+        <attvalues>
+          <attvalue for="0" value="Быстрая сортировка Quick Sort" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="ALG-09" label="ALG-09: Двоичная куча Binary Heap">
+        <attvalues>
+          <attvalue for="0" value="Двоичная куча Binary Heap" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="ALG-10" label="ALG-10: Двоичное дерево поиска BST">
+        <attvalues>
+          <attvalue for="0" value="Двоичное дерево поиска BST" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="ALG-11" label="ALG-11: Поиск в ширину BFS">
+        <attvalues>
+          <attvalue for="0" value="Поиск в ширину BFS" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="ALG-12" label="ALG-12: Поиск в глубину DFS и циклы">
+        <attvalues>
+          <attvalue for="0" value="Поиск в глубину DFS и циклы" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="ALG-13" label="ALG-13: Топологическая сортировка DAG">
+        <attvalues>
+          <attvalue for="0" value="Топологическая сортировка DAG" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="ALG-14" label="ALG-14: Алгоритм Дейкстры">
+        <attvalues>
+          <attvalue for="0" value="Алгоритм Дейкстры" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="ALG-15" label="ALG-15: Динамическое программирование">
+        <attvalues>
+          <attvalue for="0" value="Динамическое программирование" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="PY-01" target="PY-02" id="0" weight="0.8985613584518433" />
+      <edge source="PY-01" target="PY-03" id="1" weight="0.8783100247383118" />
+      <edge source="PY-01" target="PY-04" id="2" weight="0.8958085775375366" />
+      <edge source="PY-01" target="PY-10" id="3" weight="0.8842344284057617" />
+      <edge source="PY-01" target="ALG-15" id="4" weight="0.8852599859237671" />
+      <edge source="PY-02" target="PY-05" id="5" weight="0.9145087599754333" />
+      <edge source="PY-02" target="PY-15" id="6" weight="0.8937984108924866" />
+      <edge source="PY-02" target="ALG-02" id="7" weight="0.8829442262649536" />
+      <edge source="PY-03" target="PY-04" id="8" weight="0.8845875859260559" />
+      <edge source="PY-03" target="PY-09" id="9" weight="0.8868643045425415" />
+      <edge source="PY-03" target="PY-10" id="10" weight="0.8785601258277893" />
+      <edge source="PY-03" target="PY-13" id="11" weight="0.8700910210609436" />
+      <edge source="PY-04" target="PY-07" id="12" weight="0.8765692710876465" />
+      <edge source="PY-04" target="PY-10" id="13" weight="0.885163426399231" />
+      <edge source="PY-04" target="PY-11" id="14" weight="0.8835883140563965" />
+      <edge source="PY-04" target="PY-13" id="15" weight="0.8713643550872803" />
+      <edge source="PY-04" target="PY-14" id="16" weight="0.8830435872077942" />
+      <edge source="PY-05" target="PY-07" id="17" weight="0.8834430575370789" />
+      <edge source="PY-05" target="ALG-02" id="18" weight="0.8868614435195923" />
+      <edge source="PY-05" target="ALG-06" id="19" weight="0.8930439949035645" />
+      <edge source="PY-06" target="PY-14" id="20" weight="0.8915584087371826" />
+      <edge source="PY-06" target="SQL-12" id="21" weight="0.8747528791427612" />
+      <edge source="PY-06" target="SQL-15" id="22" weight="0.8685616850852966" />
+      <edge source="PY-06" target="ALG-02" id="23" weight="0.8728725910186768" />
+      <edge source="PY-06" target="ALG-04" id="24" weight="0.8781350255012512" />
+      <edge source="PY-07" target="PY-12" id="25" weight="0.8933728933334351" />
+      <edge source="PY-07" target="ALG-11" id="26" weight="0.8709213733673096" />
+      <edge source="PY-08" target="PY-13" id="27" weight="0.886913537979126" />
+      <edge source="PY-08" target="PY-14" id="28" weight="0.8735873699188232" />
+      <edge source="PY-08" target="SQL-01" id="29" weight="0.8744451999664307" />
+      <edge source="PY-08" target="ALG-06" id="30" weight="0.8723008632659912" />
+      <edge source="PY-09" target="PY-10" id="31" weight="0.8914873003959656" />
+      <edge source="PY-09" target="PY-12" id="32" weight="0.8915597200393677" />
+      <edge source="PY-09" target="PY-13" id="33" weight="0.9047611951828003" />
+      <edge source="PY-09" target="PY-15" id="34" weight="0.8730303645133972" />
+      <edge source="PY-10" target="PY-11" id="35" weight="0.8760640025138855" />
+      <edge source="PY-10" target="PY-14" id="36" weight="0.8803726434707642" />
+      <edge source="PY-10" target="SQL-09" id="37" weight="0.8783257603645325" />
+      <edge source="PY-10" target="ALG-02" id="38" weight="0.8915847539901733" />
+      <edge source="PY-10" target="ALG-03" id="39" weight="0.8753452301025391" />
+      <edge source="PY-11" target="PY-12" id="40" weight="0.8937264680862427" />
+      <edge source="PY-11" target="PY-14" id="41" weight="0.878169059753418" />
+      <edge source="PY-12" target="ALG-14" id="42" weight="0.8832830786705017" />
+      <edge source="PY-14" target="SQL-14" id="43" weight="0.8827493190765381" />
+      <edge source="PY-15" target="SQL-03" id="44" weight="0.8777920007705688" />
+      <edge source="PY-15" target="SQL-10" id="45" weight="0.8944293260574341" />
+      <edge source="SQL-01" target="SQL-06" id="46" weight="0.9172343015670776" />
+      <edge source="SQL-01" target="SQL-10" id="47" weight="0.8867200613021851" />
+      <edge source="SQL-01" target="SQL-11" id="48" weight="0.8800244927406311" />
+      <edge source="SQL-01" target="SQL-12" id="49" weight="0.8806149959564209" />
+      <edge source="SQL-01" target="SQL-13" id="50" weight="0.9003921151161194" />
+      <edge source="SQL-02" target="SQL-04" id="51" weight="0.8948676586151123" />
+      <edge source="SQL-02" target="SQL-06" id="52" weight="0.8963297605514526" />
+      <edge source="SQL-02" target="SQL-10" id="53" weight="0.903448224067688" />
+      <edge source="SQL-02" target="SQL-13" id="54" weight="0.9026045799255371" />
+      <edge source="SQL-03" target="SQL-10" id="55" weight="0.899613618850708" />
+      <edge source="SQL-03" target="SQL-13" id="56" weight="0.8791362643241882" />
+      <edge source="SQL-03" target="SQL-14" id="57" weight="0.8729587197303772" />
+      <edge source="SQL-03" target="ALG-02" id="58" weight="0.8793537616729736" />
+      <edge source="SQL-03" target="ALG-06" id="59" weight="0.8829444646835327" />
+      <edge source="SQL-04" target="SQL-05" id="60" weight="0.9114795327186584" />
+      <edge source="SQL-04" target="SQL-08" id="61" weight="0.902527391910553" />
+      <edge source="SQL-04" target="ALG-14" id="62" weight="0.882546603679657" />
+      <edge source="SQL-05" target="SQL-06" id="63" weight="0.8927177786827087" />
+      <edge source="SQL-05" target="SQL-08" id="64" weight="0.8758093118667603" />
+      <edge source="SQL-05" target="SQL-12" id="65" weight="0.8868446350097656" />
+      <edge source="SQL-06" target="SQL-07" id="66" weight="0.8804919123649597" />
+      <edge source="SQL-06" target="SQL-09" id="67" weight="0.8844058513641357" />
+      <edge source="SQL-06" target="SQL-12" id="68" weight="0.9129365682601929" />
+      <edge source="SQL-06" target="SQL-13" id="69" weight="0.9028511047363281" />
+      <edge source="SQL-07" target="SQL-08" id="70" weight="0.9341541528701782" />
+      <edge source="SQL-07" target="SQL-10" id="71" weight="0.8837281465530396" />
+      <edge source="SQL-07" target="SQL-13" id="72" weight="0.8873608112335205" />
+      <edge source="SQL-08" target="SQL-10" id="73" weight="0.8834174275398254" />
+      <edge source="SQL-08" target="SQL-13" id="74" weight="0.8822290301322937" />
+      <edge source="SQL-09" target="SQL-12" id="75" weight="0.8814377188682556" />
+      <edge source="SQL-09" target="SQL-15" id="76" weight="0.8767946362495422" />
+      <edge source="SQL-10" target="SQL-11" id="77" weight="0.89387047290802" />
+      <edge source="SQL-10" target="SQL-15" id="78" weight="0.8723036050796509" />
+      <edge source="SQL-10" target="ALG-15" id="79" weight="0.8765824437141418" />
+      <edge source="SQL-11" target="SQL-12" id="80" weight="0.8739359974861145" />
+      <edge source="SQL-11" target="SQL-13" id="81" weight="0.8755683302879333" />
+      <edge source="SQL-12" target="ALG-07" id="82" weight="0.8862012624740601" />
+      <edge source="SQL-13" target="ALG-10" id="83" weight="0.8938215970993042" />
+      <edge source="SQL-14" target="ALG-01" id="84" weight="0.8808104395866394" />
+      <edge source="SQL-14" target="ALG-04" id="85" weight="0.875723123550415" />
+      <edge source="SQL-15" target="ALG-03" id="86" weight="0.8788914084434509" />
+      <edge source="ALG-01" target="ALG-02" id="87" weight="0.8965842127799988" />
+      <edge source="ALG-01" target="ALG-04" id="88" weight="0.8856524229049683" />
+      <edge source="ALG-01" target="ALG-05" id="89" weight="0.8972421884536743" />
+      <edge source="ALG-01" target="ALG-07" id="90" weight="0.8995000720024109" />
+      <edge source="ALG-01" target="ALG-08" id="91" weight="0.9053047299385071" />
+      <edge source="ALG-01" target="ALG-14" id="92" weight="0.8993017673492432" />
+      <edge source="ALG-02" target="ALG-03" id="93" weight="0.8756759762763977" />
+      <edge source="ALG-02" target="ALG-04" id="94" weight="0.8851596117019653" />
+      <edge source="ALG-02" target="ALG-05" id="95" weight="0.8968344926834106" />
+      <edge source="ALG-02" target="ALG-06" id="96" weight="0.9156784415245056" />
+      <edge source="ALG-02" target="ALG-08" id="97" weight="0.9092719554901123" />
+      <edge source="ALG-02" target="ALG-15" id="98" weight="0.8764574527740479" />
+      <edge source="ALG-03" target="ALG-11" id="99" weight="0.8981643319129944" />
+      <edge source="ALG-04" target="ALG-14" id="100" weight="0.8939860463142395" />
+      <edge source="ALG-04" target="ALG-15" id="101" weight="0.8914227485656738" />
+      <edge source="ALG-05" target="ALG-06" id="102" weight="0.9012024998664856" />
+      <edge source="ALG-05" target="ALG-07" id="103" weight="0.8846228122711182" />
+      <edge source="ALG-05" target="ALG-08" id="104" weight="0.9017457962036133" />
+      <edge source="ALG-05" target="ALG-09" id="105" weight="0.8903220295906067" />
+      <edge source="ALG-05" target="ALG-10" id="106" weight="0.8968249559402466" />
+      <edge source="ALG-06" target="ALG-10" id="107" weight="0.9010509848594666" />
+      <edge source="ALG-07" target="ALG-08" id="108" weight="0.906943678855896" />
+      <edge source="ALG-08" target="ALG-09" id="109" weight="0.8837208151817322" />
+      <edge source="ALG-08" target="ALG-10" id="110" weight="0.8970981240272522" />
+      <edge source="ALG-08" target="ALG-13" id="111" weight="0.878876805305481" />
+      <edge source="ALG-08" target="ALG-14" id="112" weight="0.9132828116416931" />
+      <edge source="ALG-09" target="ALG-10" id="113" weight="0.8906352519989014" />
+      <edge source="ALG-09" target="ALG-14" id="114" weight="0.882064700126648" />
+      <edge source="ALG-10" target="ALG-11" id="115" weight="0.8832377195358276" />
+      <edge source="ALG-10" target="ALG-12" id="116" weight="0.8896281719207764" />
+      <edge source="ALG-10" target="ALG-13" id="117" weight="0.8792604804039001" />
+      <edge source="ALG-11" target="ALG-12" id="118" weight="0.9012663960456848" />
+      <edge source="ALG-11" target="ALG-14" id="119" weight="0.8924049139022827" />
+      <edge source="ALG-12" target="ALG-13" id="120" weight="0.9023385047912598" />
+      <edge source="ALG-12" target="ALG-14" id="121" weight="0.8881268501281738" />
+      <edge source="ALG-13" target="ALG-14" id="122" weight="0.885217547416687" />
+    </edges>
+  </graph>
+</gexf>

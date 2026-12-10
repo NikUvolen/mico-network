@@ -1,0 +1,865 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-10">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="concept" type="string" />
+      <attribute id="1" title="topic" type="string" />
+      <attribute id="2" title="difficulty" type="string" />
+    </attributes>
+    <nodes>
+      <node id="PY-01" label="PY-01: Динамическая типизация">
+        <attvalues>
+          <attvalue for="0" value="Динамическая типизация" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="PY-02" label="PY-02: Изменяемые и неизменяемые типы">
+        <attvalues>
+          <attvalue for="0" value="Изменяемые и неизменяемые типы" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="PY-03" label="PY-03: Срезы последовательностей">
+        <attvalues>
+          <attvalue for="0" value="Срезы последовательностей" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="PY-04" label="PY-04: Область видимости LEGB">
+        <attvalues>
+          <attvalue for="0" value="Область видимости LEGB" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="PY-05" label="PY-05: Хешируемость ключей словаря">
+        <attvalues>
+          <attvalue for="0" value="Хешируемость ключей словаря" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="PY-06" label="PY-06: Списковые включения">
+        <attvalues>
+          <attvalue for="0" value="Списковые включения" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="PY-07" label="PY-07: Упаковка аргументов *args и **kwargs">
+        <attvalues>
+          <attvalue for="0" value="Упаковка аргументов *args и **kwargs" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="PY-08" label="PY-08: Блоки try/except/else/finally">
+        <attvalues>
+          <attvalue for="0" value="Блоки try/except/else/finally" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="PY-09" label="PY-09: Протокол итератора">
+        <attvalues>
+          <attvalue for="0" value="Протокол итератора" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="PY-10" label="PY-10: Генераторы и yield">
+        <attvalues>
+          <attvalue for="0" value="Генераторы и yield" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="PY-11" label="PY-11: Замыкания и nonlocal">
+        <attvalues>
+          <attvalue for="0" value="Замыкания и nonlocal" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="PY-12" label="PY-12: Декораторы и functools.wraps">
+        <attvalues>
+          <attvalue for="0" value="Декораторы и functools.wraps" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="PY-13" label="PY-13: Менеджеры контекста with">
+        <attvalues>
+          <attvalue for="0" value="Менеджеры контекста with" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="PY-14" label="PY-14: Глобальная блокировка интерпретатора GIL">
+        <attvalues>
+          <attvalue for="0" value="Глобальная блокировка интерпретатора GIL" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="PY-15" label="PY-15: Поверхностное и глубокое копирование">
+        <attvalues>
+          <attvalue for="0" value="Поверхностное и глубокое копирование" />
+          <attvalue for="1" value="Python" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="SQL-01" label="SQL-01: Фильтрация строк WHERE">
+        <attvalues>
+          <attvalue for="0" value="Фильтрация строк WHERE" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="SQL-02" label="SQL-02: Сортировка и ограничение ORDER BY и LIMIT">
+        <attvalues>
+          <attvalue for="0" value="Сортировка и ограничение ORDER BY и LIMIT" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="SQL-03" label="SQL-03: Первичный и внешний ключи">
+        <attvalues>
+          <attvalue for="0" value="Первичный и внешний ключи" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="SQL-04" label="SQL-04: Трёхзначная логика и NULL">
+        <attvalues>
+          <attvalue for="0" value="Трёхзначная логика и NULL" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="SQL-05" label="SQL-05: Агрегатные функции и COUNT">
+        <attvalues>
+          <attvalue for="0" value="Агрегатные функции и COUNT" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="SQL-06" label="SQL-06: Группировка GROUP BY и HAVING">
+        <attvalues>
+          <attvalue for="0" value="Группировка GROUP BY и HAVING" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="SQL-07" label="SQL-07: Внутреннее соединение INNER JOIN">
+        <attvalues>
+          <attvalue for="0" value="Внутреннее соединение INNER JOIN" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="SQL-08" label="SQL-08: Внешнее соединение LEFT JOIN">
+        <attvalues>
+          <attvalue for="0" value="Внешнее соединение LEFT JOIN" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="SQL-09" label="SQL-09: Объединение UNION и UNION ALL">
+        <attvalues>
+          <attvalue for="0" value="Объединение UNION и UNION ALL" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="SQL-10" label="SQL-10: Коррелированные подзапросы">
+        <attvalues>
+          <attvalue for="0" value="Коррелированные подзапросы" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="SQL-11" label="SQL-11: Обобщённые табличные выражения CTE">
+        <attvalues>
+          <attvalue for="0" value="Обобщённые табличные выражения CTE" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="SQL-12" label="SQL-12: Оконные функции OVER и PARTITION BY">
+        <attvalues>
+          <attvalue for="0" value="Оконные функции OVER и PARTITION BY" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="SQL-13" label="SQL-13: B-tree индексы и порядок столбцов">
+        <attvalues>
+          <attvalue for="0" value="B-tree индексы и порядок столбцов" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="SQL-14" label="SQL-14: Изоляция транзакций в ACID">
+        <attvalues>
+          <attvalue for="0" value="Изоляция транзакций в ACID" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="SQL-15" label="SQL-15: Анализ плана выполнения EXPLAIN">
+        <attvalues>
+          <attvalue for="0" value="Анализ плана выполнения EXPLAIN" />
+          <attvalue for="1" value="SQL" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="ALG-01" label="ALG-01: Асимптотическая сложность Big-O">
+        <attvalues>
+          <attvalue for="0" value="Асимптотическая сложность Big-O" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="ALG-02" label="ALG-02: Массив и связный список">
+        <attvalues>
+          <attvalue for="0" value="Массив и связный список" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="ALG-03" label="ALG-03: Стек и очередь">
+        <attvalues>
+          <attvalue for="0" value="Стек и очередь" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="ALG-04" label="ALG-04: Рекурсия и базовый случай">
+        <attvalues>
+          <attvalue for="0" value="Рекурсия и базовый случай" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="ALG-05" label="ALG-05: Бинарный поиск">
+        <attvalues>
+          <attvalue for="0" value="Бинарный поиск" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="basic" />
+        </attvalues>
+      </node>
+      <node id="ALG-06" label="ALG-06: Хеш-таблица и разрешение коллизий">
+        <attvalues>
+          <attvalue for="0" value="Хеш-таблица и разрешение коллизий" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="ALG-07" label="ALG-07: Сортировка слиянием Merge Sort">
+        <attvalues>
+          <attvalue for="0" value="Сортировка слиянием Merge Sort" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="ALG-08" label="ALG-08: Быстрая сортировка Quick Sort">
+        <attvalues>
+          <attvalue for="0" value="Быстрая сортировка Quick Sort" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="ALG-09" label="ALG-09: Двоичная куча Binary Heap">
+        <attvalues>
+          <attvalue for="0" value="Двоичная куча Binary Heap" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="ALG-10" label="ALG-10: Двоичное дерево поиска BST">
+        <attvalues>
+          <attvalue for="0" value="Двоичное дерево поиска BST" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="intermediate" />
+        </attvalues>
+      </node>
+      <node id="ALG-11" label="ALG-11: Поиск в ширину BFS">
+        <attvalues>
+          <attvalue for="0" value="Поиск в ширину BFS" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="ALG-12" label="ALG-12: Поиск в глубину DFS и циклы">
+        <attvalues>
+          <attvalue for="0" value="Поиск в глубину DFS и циклы" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="ALG-13" label="ALG-13: Топологическая сортировка DAG">
+        <attvalues>
+          <attvalue for="0" value="Топологическая сортировка DAG" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="ALG-14" label="ALG-14: Алгоритм Дейкстры">
+        <attvalues>
+          <attvalue for="0" value="Алгоритм Дейкстры" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+      <node id="ALG-15" label="ALG-15: Динамическое программирование">
+        <attvalues>
+          <attvalue for="0" value="Динамическое программирование" />
+          <attvalue for="1" value="Алгоритмы и структуры данных" />
+          <attvalue for="2" value="advanced" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="PY-01" target="PY-02" id="0" weight="0.8985613584518433" />
+      <edge source="PY-01" target="PY-03" id="1" weight="0.8783100247383118" />
+      <edge source="PY-01" target="PY-04" id="2" weight="0.8958085775375366" />
+      <edge source="PY-01" target="PY-05" id="3" weight="0.8803788423538208" />
+      <edge source="PY-01" target="PY-07" id="4" weight="0.8693692088127136" />
+      <edge source="PY-01" target="PY-09" id="5" weight="0.8733267784118652" />
+      <edge source="PY-01" target="PY-10" id="6" weight="0.8842344284057617" />
+      <edge source="PY-01" target="PY-11" id="7" weight="0.8694716691970825" />
+      <edge source="PY-01" target="PY-12" id="8" weight="0.8604393601417542" />
+      <edge source="PY-01" target="PY-14" id="9" weight="0.864524781703949" />
+      <edge source="PY-01" target="PY-15" id="10" weight="0.8712005615234375" />
+      <edge source="PY-01" target="SQL-10" id="11" weight="0.863930344581604" />
+      <edge source="PY-01" target="ALG-01" id="12" weight="0.8683303594589233" />
+      <edge source="PY-01" target="ALG-02" id="13" weight="0.8764657974243164" />
+      <edge source="PY-01" target="ALG-07" id="14" weight="0.8678152561187744" />
+      <edge source="PY-01" target="ALG-09" id="15" weight="0.8649827241897583" />
+      <edge source="PY-01" target="ALG-15" id="16" weight="0.8852599859237671" />
+      <edge source="PY-02" target="PY-03" id="17" weight="0.866924524307251" />
+      <edge source="PY-02" target="PY-04" id="18" weight="0.865946352481842" />
+      <edge source="PY-02" target="PY-05" id="19" weight="0.9145087599754333" />
+      <edge source="PY-02" target="PY-09" id="20" weight="0.8816931843757629" />
+      <edge source="PY-02" target="PY-10" id="21" weight="0.8806711435317993" />
+      <edge source="PY-02" target="PY-12" id="22" weight="0.8622517585754395" />
+      <edge source="PY-02" target="PY-14" id="23" weight="0.8666413426399231" />
+      <edge source="PY-02" target="PY-15" id="24" weight="0.8937984108924866" />
+      <edge source="PY-02" target="SQL-03" id="25" weight="0.8701469898223877" />
+      <edge source="PY-02" target="SQL-09" id="26" weight="0.8610199093818665" />
+      <edge source="PY-02" target="SQL-10" id="27" weight="0.8650809526443481" />
+      <edge source="PY-02" target="SQL-11" id="28" weight="0.866360604763031" />
+      <edge source="PY-02" target="SQL-13" id="29" weight="0.861905038356781" />
+      <edge source="PY-02" target="ALG-02" id="30" weight="0.8829442262649536" />
+      <edge source="PY-02" target="ALG-03" id="31" weight="0.8691945672035217" />
+      <edge source="PY-02" target="ALG-06" id="32" weight="0.8683837056159973" />
+      <edge source="PY-02" target="ALG-08" id="33" weight="0.8654874563217163" />
+      <edge source="PY-02" target="ALG-09" id="34" weight="0.8716751933097839" />
+      <edge source="PY-02" target="ALG-10" id="35" weight="0.8604734539985657" />
+      <edge source="PY-02" target="ALG-15" id="36" weight="0.8606013059616089" />
+      <edge source="PY-03" target="PY-04" id="37" weight="0.8845875859260559" />
+      <edge source="PY-03" target="PY-05" id="38" weight="0.8727766871452332" />
+      <edge source="PY-03" target="PY-06" id="39" weight="0.8668686747550964" />
+      <edge source="PY-03" target="PY-07" id="40" weight="0.8695284724235535" />
+      <edge source="PY-03" target="PY-08" id="41" weight="0.8701601624488831" />
+      <edge source="PY-03" target="PY-09" id="42" weight="0.8868643045425415" />
+      <edge source="PY-03" target="PY-10" id="43" weight="0.8785601258277893" />
+      <edge source="PY-03" target="PY-11" id="44" weight="0.8698156476020813" />
+      <edge source="PY-03" target="PY-13" id="45" weight="0.8700910210609436" />
+      <edge source="PY-03" target="PY-14" id="46" weight="0.8625451326370239" />
+      <edge source="PY-03" target="SQL-07" id="47" weight="0.8673466444015503" />
+      <edge source="PY-03" target="SQL-08" id="48" weight="0.8667831420898438" />
+      <edge source="PY-03" target="SQL-13" id="49" weight="0.8607719540596008" />
+      <edge source="PY-03" target="ALG-01" id="50" weight="0.8609514832496643" />
+      <edge source="PY-03" target="ALG-02" id="51" weight="0.8741517663002014" />
+      <edge source="PY-03" target="ALG-03" id="52" weight="0.8724939823150635" />
+      <edge source="PY-03" target="ALG-04" id="53" weight="0.8778965473175049" />
+      <edge source="PY-03" target="ALG-06" id="54" weight="0.8709777593612671" />
+      <edge source="PY-03" target="ALG-07" id="55" weight="0.8700774908065796" />
+      <edge source="PY-03" target="ALG-08" id="56" weight="0.8694355487823486" />
+      <edge source="PY-03" target="ALG-09" id="57" weight="0.8665013909339905" />
+      <edge source="PY-03" target="ALG-10" id="58" weight="0.8776506185531616" />
+      <edge source="PY-03" target="ALG-11" id="59" weight="0.8639749884605408" />
+      <edge source="PY-03" target="ALG-12" id="60" weight="0.8749275207519531" />
+      <edge source="PY-03" target="ALG-13" id="61" weight="0.8681467175483704" />
+      <edge source="PY-03" target="ALG-14" id="62" weight="0.8735992908477783" />
+      <edge source="PY-04" target="PY-05" id="63" weight="0.8796282410621643" />
+      <edge source="PY-04" target="PY-07" id="64" weight="0.8765692710876465" />
+      <edge source="PY-04" target="PY-08" id="65" weight="0.872118353843689" />
+      <edge source="PY-04" target="PY-09" id="66" weight="0.8814617395401001" />
+      <edge source="PY-04" target="PY-10" id="67" weight="0.885163426399231" />
+      <edge source="PY-04" target="PY-11" id="68" weight="0.8835883140563965" />
+      <edge source="PY-04" target="PY-12" id="69" weight="0.8739603757858276" />
+      <edge source="PY-04" target="PY-13" id="70" weight="0.8713643550872803" />
+      <edge source="PY-04" target="PY-14" id="71" weight="0.8830435872077942" />
+      <edge source="PY-04" target="PY-15" id="72" weight="0.86393803358078" />
+      <edge source="PY-04" target="SQL-01" id="73" weight="0.8691402077674866" />
+      <edge source="PY-04" target="SQL-02" id="74" weight="0.865099310874939" />
+      <edge source="PY-04" target="SQL-04" id="75" weight="0.8611196875572205" />
+      <edge source="PY-04" target="SQL-06" id="76" weight="0.8636043071746826" />
+      <edge source="PY-04" target="SQL-07" id="77" weight="0.8620779514312744" />
+      <edge source="PY-04" target="SQL-08" id="78" weight="0.861030101776123" />
+      <edge source="PY-04" target="SQL-10" id="79" weight="0.8686679005622864" />
+      <edge source="PY-04" target="SQL-13" id="80" weight="0.8777008652687073" />
+      <edge source="PY-04" target="SQL-15" id="81" weight="0.8644788265228271" />
+      <edge source="PY-04" target="ALG-01" id="82" weight="0.8660216331481934" />
+      <edge source="PY-04" target="ALG-02" id="83" weight="0.8657374978065491" />
+      <edge source="PY-04" target="ALG-05" id="84" weight="0.8770554065704346" />
+      <edge source="PY-04" target="ALG-06" id="85" weight="0.876493513584137" />
+      <edge source="PY-04" target="ALG-07" id="86" weight="0.8634728193283081" />
+      <edge source="PY-04" target="ALG-08" id="87" weight="0.864424467086792" />
+      <edge source="PY-04" target="ALG-09" id="88" weight="0.8744978308677673" />
+      <edge source="PY-04" target="ALG-10" id="89" weight="0.873720645904541" />
+      <edge source="PY-04" target="ALG-11" id="90" weight="0.8706376552581787" />
+      <edge source="PY-04" target="ALG-12" id="91" weight="0.8771851658821106" />
+      <edge source="PY-04" target="ALG-13" id="92" weight="0.8644883036613464" />
+      <edge source="PY-04" target="ALG-14" id="93" weight="0.8796089887619019" />
+      <edge source="PY-05" target="PY-06" id="94" weight="0.8666388988494873" />
+      <edge source="PY-05" target="PY-07" id="95" weight="0.8834430575370789" />
+      <edge source="PY-05" target="PY-09" id="96" weight="0.8670262098312378" />
+      <edge source="PY-05" target="PY-10" id="97" weight="0.8791763782501221" />
+      <edge source="PY-05" target="PY-11" id="98" weight="0.8736832141876221" />
+      <edge source="PY-05" target="PY-12" id="99" weight="0.8815444111824036" />
+      <edge source="PY-05" target="PY-13" id="100" weight="0.8664963245391846" />
+      <edge source="PY-05" target="PY-14" id="101" weight="0.8791257739067078" />
+      <edge source="PY-05" target="PY-15" id="102" weight="0.8641674518585205" />
+      <edge source="PY-05" target="SQL-02" id="103" weight="0.87450110912323" />
+      <edge source="PY-05" target="SQL-03" id="104" weight="0.8667668104171753" />
+      <edge source="PY-05" target="SQL-04" id="105" weight="0.8705131411552429" />
+      <edge source="PY-05" target="SQL-08" id="106" weight="0.8615204095840454" />
+      <edge source="PY-05" target="SQL-10" id="107" weight="0.8715360164642334" />
+      <edge source="PY-05" target="SQL-13" id="108" weight="0.8722531795501709" />
+      <edge source="PY-05" target="ALG-02" id="109" weight="0.8868614435195923" />
+      <edge source="PY-05" target="ALG-05" id="110" weight="0.8672506213188171" />
+      <edge source="PY-05" target="ALG-06" id="111" weight="0.8930439949035645" />
+      <edge source="PY-05" target="ALG-08" id="112" weight="0.8693146705627441" />
+      <edge source="PY-05" target="ALG-09" id="113" weight="0.8807528614997864" />
+      <edge source="PY-05" target="ALG-10" id="114" weight="0.8701424598693848" />
+      <edge source="PY-05" target="ALG-11" id="115" weight="0.8602433204650879" />
+      <edge source="PY-05" target="ALG-14" id="116" weight="0.8764179348945618" />
+      <edge source="PY-06" target="PY-07" id="117" weight="0.8602016568183899" />
+      <edge source="PY-06" target="PY-08" id="118" weight="0.8632243871688843" />
+      <edge source="PY-06" target="PY-10" id="119" weight="0.8703446388244629" />
+      <edge source="PY-06" target="PY-11" id="120" weight="0.8647372722625732" />
+      <edge source="PY-06" target="PY-14" id="121" weight="0.8915584087371826" />
+      <edge source="PY-06" target="SQL-01" id="122" weight="0.86212158203125" />
+      <edge source="PY-06" target="SQL-09" id="123" weight="0.8600359559059143" />
+      <edge source="PY-06" target="SQL-11" id="124" weight="0.8679783344268799" />
+      <edge source="PY-06" target="SQL-12" id="125" weight="0.8747528791427612" />
+      <edge source="PY-06" target="SQL-13" id="126" weight="0.8657042980194092" />
+      <edge source="PY-06" target="SQL-14" id="127" weight="0.870742678642273" />
+      <edge source="PY-06" target="SQL-15" id="128" weight="0.8685616850852966" />
+      <edge source="PY-06" target="ALG-01" id="129" weight="0.8650432825088501" />
+      <edge source="PY-06" target="ALG-02" id="130" weight="0.8728725910186768" />
+      <edge source="PY-06" target="ALG-03" id="131" weight="0.8696889877319336" />
+      <edge source="PY-06" target="ALG-04" id="132" weight="0.8781350255012512" />
+      <edge source="PY-06" target="ALG-05" id="133" weight="0.8654278516769409" />
+      <edge source="PY-06" target="ALG-06" id="134" weight="0.8669655919075012" />
+      <edge source="PY-06" target="ALG-08" id="135" weight="0.8690009713172913" />
+      <edge source="PY-06" target="ALG-09" id="136" weight="0.8652568459510803" />
+      <edge source="PY-06" target="ALG-11" id="137" weight="0.8620892763137817" />
+      <edge source="PY-06" target="ALG-14" id="138" weight="0.8686709403991699" />
+      <edge source="PY-06" target="ALG-15" id="139" weight="0.8640806674957275" />
+      <edge source="PY-07" target="PY-09" id="140" weight="0.8631287217140198" />
+      <edge source="PY-07" target="PY-10" id="141" weight="0.8660828471183777" />
+      <edge source="PY-07" target="PY-11" id="142" weight="0.8692737817764282" />
+      <edge source="PY-07" target="PY-12" id="143" weight="0.8933728933334351" />
+      <edge source="PY-07" target="PY-13" id="144" weight="0.8601685762405396" />
+      <edge source="PY-07" target="SQL-05" id="145" weight="0.8709168434143066" />
+      <edge source="PY-07" target="SQL-06" id="146" weight="0.8635314702987671" />
+      <edge source="PY-07" target="SQL-12" id="147" weight="0.8614144325256348" />
+      <edge source="PY-07" target="ALG-01" id="148" weight="0.862707793712616" />
+      <edge source="PY-07" target="ALG-02" id="149" weight="0.8602734208106995" />
+      <edge source="PY-07" target="ALG-05" id="150" weight="0.8611535429954529" />
+      <edge source="PY-07" target="ALG-11" id="151" weight="0.8709213733673096" />
+      <edge source="PY-07" target="ALG-14" id="152" weight="0.8628125786781311" />
+      <edge source="PY-07" target="ALG-15" id="153" weight="0.8614311218261719" />
+      <edge source="PY-08" target="PY-09" id="154" weight="0.8683487176895142" />
+      <edge source="PY-08" target="PY-10" id="155" weight="0.8673350214958191" />
+      <edge source="PY-08" target="PY-11" id="156" weight="0.8665260672569275" />
+      <edge source="PY-08" target="PY-13" id="157" weight="0.886913537979126" />
+      <edge source="PY-08" target="PY-14" id="158" weight="0.8735873699188232" />
+      <edge source="PY-08" target="SQL-01" id="159" weight="0.8744451999664307" />
+      <edge source="PY-08" target="SQL-04" id="160" weight="0.8628646731376648" />
+      <edge source="PY-08" target="SQL-05" id="161" weight="0.8613913655281067" />
+      <edge source="PY-08" target="SQL-06" id="162" weight="0.8624392747879028" />
+      <edge source="PY-08" target="SQL-10" id="163" weight="0.8635336756706238" />
+      <edge source="PY-08" target="SQL-13" id="164" weight="0.8707793951034546" />
+      <edge source="PY-08" target="SQL-14" id="165" weight="0.860346794128418" />
+      <edge source="PY-08" target="ALG-02" id="166" weight="0.8662208318710327" />
+      <edge source="PY-08" target="ALG-03" id="167" weight="0.870685338973999" />
+      <edge source="PY-08" target="ALG-04" id="168" weight="0.8696275949478149" />
+      <edge source="PY-08" target="ALG-06" id="169" weight="0.8723008632659912" />
+      <edge source="PY-08" target="ALG-10" id="170" weight="0.8680532574653625" />
+      <edge source="PY-08" target="ALG-14" id="171" weight="0.8655493855476379" />
+      <edge source="PY-08" target="ALG-15" id="172" weight="0.8600031137466431" />
+      <edge source="PY-09" target="PY-10" id="173" weight="0.8914873003959656" />
+      <edge source="PY-09" target="PY-11" id="174" weight="0.8721033334732056" />
+      <edge source="PY-09" target="PY-12" id="175" weight="0.8915597200393677" />
+      <edge source="PY-09" target="PY-13" id="176" weight="0.9047611951828003" />
+      <edge source="PY-09" target="PY-14" id="177" weight="0.8652493357658386" />
+      <edge source="PY-09" target="PY-15" id="178" weight="0.8730303645133972" />
+      <edge source="PY-09" target="ALG-03" id="179" weight="0.8605039119720459" />
+      <edge source="PY-09" target="ALG-04" id="180" weight="0.8612561225891113" />
+      <edge source="PY-09" target="ALG-09" id="181" weight="0.8655860424041748" />
+      <edge source="PY-09" target="ALG-15" id="182" weight="0.8717695474624634" />
+      <edge source="PY-10" target="PY-11" id="183" weight="0.8760640025138855" />
+      <edge source="PY-10" target="PY-12" id="184" weight="0.8744713068008423" />
+      <edge source="PY-10" target="PY-13" id="185" weight="0.8686137199401855" />
+      <edge source="PY-10" target="PY-14" id="186" weight="0.8803726434707642" />
+      <edge source="PY-10" target="PY-15" id="187" weight="0.8660513758659363" />
+      <edge source="PY-10" target="SQL-01" id="188" weight="0.8652859926223755" />
+      <edge source="PY-10" target="SQL-02" id="189" weight="0.8722820281982422" />
+      <edge source="PY-10" target="SQL-03" id="190" weight="0.862277626991272" />
+      <edge source="PY-10" target="SQL-05" id="191" weight="0.8635634183883667" />
+      <edge source="PY-10" target="SQL-06" id="192" weight="0.8725444674491882" />
+      <edge source="PY-10" target="SQL-08" id="193" weight="0.8657673597335815" />
+      <edge source="PY-10" target="SQL-09" id="194" weight="0.8783257603645325" />
+      <edge source="PY-10" target="SQL-10" id="195" weight="0.8797080516815186" />
+      <edge source="PY-10" target="SQL-12" id="196" weight="0.8691692352294922" />
+      <edge source="PY-10" target="SQL-13" id="197" weight="0.8639070391654968" />
+      <edge source="PY-10" target="SQL-14" id="198" weight="0.8661130666732788" />
+      <edge source="PY-10" target="SQL-15" id="199" weight="0.8601607084274292" />
+      <edge source="PY-10" target="ALG-02" id="200" weight="0.8915847539901733" />
+      <edge source="PY-10" target="ALG-03" id="201" weight="0.8753452301025391" />
+      <edge source="PY-10" target="ALG-04" id="202" weight="0.8634979724884033" />
+      <edge source="PY-10" target="ALG-05" id="203" weight="0.8657826781272888" />
+      <edge source="PY-10" target="ALG-06" id="204" weight="0.8678674697875977" />
+      <edge source="PY-10" target="ALG-07" id="205" weight="0.8723987936973572" />
+      <edge source="PY-10" target="ALG-08" id="206" weight="0.8659042119979858" />
+      <edge source="PY-10" target="ALG-09" id="207" weight="0.8703174591064453" />
+      <edge source="PY-10" target="ALG-10" id="208" weight="0.8607484102249146" />
+      <edge source="PY-10" target="ALG-11" id="209" weight="0.8638378381729126" />
+      <edge source="PY-10" target="ALG-15" id="210" weight="0.8719491362571716" />
+      <edge source="PY-11" target="PY-12" id="211" weight="0.8937264680862427" />
+      <edge source="PY-11" target="PY-14" id="212" weight="0.878169059753418" />
+      <edge source="PY-11" target="PY-15" id="213" weight="0.8632299304008484" />
+      <edge source="PY-11" target="SQL-04" id="214" weight="0.8706464171409607" />
+      <edge source="PY-11" target="SQL-08" id="215" weight="0.8718129992485046" />
+      <edge source="PY-11" target="SQL-12" id="216" weight="0.8622238636016846" />
+      <edge source="PY-11" target="SQL-14" id="217" weight="0.8726112842559814" />
+      <edge source="PY-11" target="ALG-01" id="218" weight="0.8659472465515137" />
+      <edge source="PY-11" target="ALG-02" id="219" weight="0.873167872428894" />
+      <edge source="PY-11" target="ALG-04" id="220" weight="0.8736824989318848" />
+      <edge source="PY-11" target="ALG-05" id="221" weight="0.8644762635231018" />
+      <edge source="PY-11" target="ALG-08" id="222" weight="0.8607426285743713" />
+      <edge source="PY-11" target="ALG-14" id="223" weight="0.8697258234024048" />
+      <edge source="PY-12" target="PY-14" id="224" weight="0.8626659512519836" />
+      <edge source="PY-12" target="PY-15" id="225" weight="0.8637949824333191" />
+      <edge source="PY-12" target="ALG-01" id="226" weight="0.8656326532363892" />
+      <edge source="PY-12" target="ALG-08" id="227" weight="0.8781905174255371" />
+      <edge source="PY-12" target="ALG-12" id="228" weight="0.8654953837394714" />
+      <edge source="PY-12" target="ALG-14" id="229" weight="0.8832830786705017" />
+      <edge source="PY-12" target="ALG-15" id="230" weight="0.8642370700836182" />
+      <edge source="PY-13" target="PY-14" id="231" weight="0.8672834038734436" />
+      <edge source="PY-13" target="SQL-07" id="232" weight="0.8677955269813538" />
+      <edge source="PY-13" target="SQL-09" id="233" weight="0.8617465496063232" />
+      <edge source="PY-13" target="ALG-02" id="234" weight="0.8601818680763245" />
+      <edge source="PY-13" target="ALG-11" id="235" weight="0.8639296293258667" />
+      <edge source="PY-13" target="ALG-15" id="236" weight="0.8623284101486206" />
+      <edge source="PY-14" target="SQL-09" id="237" weight="0.8614789247512817" />
+      <edge source="PY-14" target="SQL-13" id="238" weight="0.867816150188446" />
+      <edge source="PY-14" target="SQL-14" id="239" weight="0.8827493190765381" />
+      <edge source="PY-14" target="ALG-01" id="240" weight="0.8707188367843628" />
+      <edge source="PY-14" target="ALG-02" id="241" weight="0.866093099117279" />
+      <edge source="PY-14" target="ALG-04" id="242" weight="0.863289475440979" />
+      <edge source="PY-14" target="ALG-05" id="243" weight="0.8611149191856384" />
+      <edge source="PY-14" target="ALG-06" id="244" weight="0.8718823194503784" />
+      <edge source="PY-14" target="ALG-07" id="245" weight="0.8613544702529907" />
+      <edge source="PY-14" target="ALG-08" id="246" weight="0.8625251054763794" />
+      <edge source="PY-14" target="ALG-09" id="247" weight="0.8734241724014282" />
+      <edge source="PY-14" target="ALG-14" id="248" weight="0.8768606781959534" />
+      <edge source="PY-15" target="SQL-03" id="249" weight="0.8777920007705688" />
+      <edge source="PY-15" target="SQL-09" id="250" weight="0.8664236068725586" />
+      <edge source="PY-15" target="SQL-10" id="251" weight="0.8944293260574341" />
+      <edge source="PY-15" target="ALG-02" id="252" weight="0.8673533797264099" />
+      <edge source="PY-15" target="ALG-06" id="253" weight="0.8706556558609009" />
+      <edge source="PY-15" target="ALG-08" id="254" weight="0.8700578212738037" />
+      <edge source="PY-15" target="ALG-09" id="255" weight="0.8606011867523193" />
+      <edge source="PY-15" target="ALG-12" id="256" weight="0.8660343289375305" />
+      <edge source="PY-15" target="ALG-15" id="257" weight="0.8679946660995483" />
+      <edge source="SQL-01" target="SQL-02" id="258" weight="0.8786674737930298" />
+      <edge source="SQL-01" target="SQL-04" id="259" weight="0.86092209815979" />
+      <edge source="SQL-01" target="SQL-05" id="260" weight="0.8678637146949768" />
+      <edge source="SQL-01" target="SQL-06" id="261" weight="0.9172343015670776" />
+      <edge source="SQL-01" target="SQL-07" id="262" weight="0.8757513165473938" />
+      <edge source="SQL-01" target="SQL-08" id="263" weight="0.8730969429016113" />
+      <edge source="SQL-01" target="SQL-09" id="264" weight="0.8672216534614563" />
+      <edge source="SQL-01" target="SQL-10" id="265" weight="0.8867200613021851" />
+      <edge source="SQL-01" target="SQL-11" id="266" weight="0.8800244927406311" />
+      <edge source="SQL-01" target="SQL-12" id="267" weight="0.8806149959564209" />
+      <edge source="SQL-01" target="SQL-13" id="268" weight="0.9003921151161194" />
+      <edge source="SQL-01" target="SQL-15" id="269" weight="0.865528404712677" />
+      <edge source="SQL-01" target="ALG-03" id="270" weight="0.861380398273468" />
+      <edge source="SQL-01" target="ALG-05" id="271" weight="0.8739659786224365" />
+      <edge source="SQL-01" target="ALG-06" id="272" weight="0.8630890846252441" />
+      <edge source="SQL-01" target="ALG-07" id="273" weight="0.8724343776702881" />
+      <edge source="SQL-01" target="ALG-11" id="274" weight="0.8652013540267944" />
+      <edge source="SQL-02" target="SQL-03" id="275" weight="0.8775381445884705" />
+      <edge source="SQL-02" target="SQL-04" id="276" weight="0.8948676586151123" />
+      <edge source="SQL-02" target="SQL-05" id="277" weight="0.8696720600128174" />
+      <edge source="SQL-02" target="SQL-06" id="278" weight="0.8963297605514526" />
+      <edge source="SQL-02" target="SQL-07" id="279" weight="0.866001307964325" />
+      <edge source="SQL-02" target="SQL-08" id="280" weight="0.8806980848312378" />
+      <edge source="SQL-02" target="SQL-10" id="281" weight="0.903448224067688" />
+      <edge source="SQL-02" target="SQL-11" id="282" weight="0.8717911243438721" />
+      <edge source="SQL-02" target="SQL-12" id="283" weight="0.8757991790771484" />
+      <edge source="SQL-02" target="SQL-13" id="284" weight="0.9026045799255371" />
+      <edge source="SQL-02" target="ALG-01" id="285" weight="0.8609538674354553" />
+      <edge source="SQL-02" target="ALG-02" id="286" weight="0.8745117783546448" />
+      <edge source="SQL-02" target="ALG-03" id="287" weight="0.8628807067871094" />
+      <edge source="SQL-02" target="ALG-04" id="288" weight="0.8691369295120239" />
+      <edge source="SQL-02" target="ALG-05" id="289" weight="0.8714461326599121" />
+      <edge source="SQL-02" target="ALG-06" id="290" weight="0.8618941307067871" />
+      <edge source="SQL-02" target="ALG-07" id="291" weight="0.8828510046005249" />
+      <edge source="SQL-02" target="ALG-08" id="292" weight="0.8854107856750488" />
+      <edge source="SQL-02" target="ALG-10" id="293" weight="0.8628353476524353" />
+      <edge source="SQL-02" target="ALG-13" id="294" weight="0.8641608953475952" />
+      <edge source="SQL-02" target="ALG-14" id="295" weight="0.8721684813499451" />
+      <edge source="SQL-03" target="SQL-04" id="296" weight="0.871650218963623" />
+      <edge source="SQL-03" target="SQL-05" id="297" weight="0.8614588379859924" />
+      <edge source="SQL-03" target="SQL-06" id="298" weight="0.8732672333717346" />
+      <edge source="SQL-03" target="SQL-07" id="299" weight="0.873997151851654" />
+      <edge source="SQL-03" target="SQL-08" id="300" weight="0.871472954750061" />
+      <edge source="SQL-03" target="SQL-09" id="301" weight="0.8655189275741577" />
+      <edge source="SQL-03" target="SQL-10" id="302" weight="0.899613618850708" />
+      <edge source="SQL-03" target="SQL-12" id="303" weight="0.871536910533905" />
+      <edge source="SQL-03" target="SQL-13" id="304" weight="0.8791362643241882" />
+      <edge source="SQL-03" target="SQL-14" id="305" weight="0.8729587197303772" />
+      <edge source="SQL-03" target="SQL-15" id="306" weight="0.8652516603469849" />
+      <edge source="SQL-03" target="ALG-02" id="307" weight="0.8793537616729736" />
+      <edge source="SQL-03" target="ALG-03" id="308" weight="0.873075544834137" />
+      <edge source="SQL-03" target="ALG-06" id="309" weight="0.8829444646835327" />
+      <edge source="SQL-03" target="ALG-09" id="310" weight="0.8691356778144836" />
+      <edge source="SQL-03" target="ALG-15" id="311" weight="0.8666947484016418" />
+      <edge source="SQL-04" target="SQL-05" id="312" weight="0.9114795327186584" />
+      <edge source="SQL-04" target="SQL-06" id="313" weight="0.8668784499168396" />
+      <edge source="SQL-04" target="SQL-07" id="314" weight="0.8774117231369019" />
+      <edge source="SQL-04" target="SQL-08" id="315" weight="0.902527391910553" />
+      <edge source="SQL-04" target="SQL-10" id="316" weight="0.8810276985168457" />
+      <edge source="SQL-04" target="SQL-11" id="317" weight="0.8675460815429688" />
+      <edge source="SQL-04" target="SQL-13" id="318" weight="0.877177894115448" />
+      <edge source="SQL-04" target="SQL-14" id="319" weight="0.8671293258666992" />
+      <edge source="SQL-04" target="ALG-01" id="320" weight="0.861345648765564" />
+      <edge source="SQL-04" target="ALG-04" id="321" weight="0.8777008056640625" />
+      <edge source="SQL-04" target="ALG-08" id="322" weight="0.8653659820556641" />
+      <edge source="SQL-04" target="ALG-11" id="323" weight="0.8614161014556885" />
+      <edge source="SQL-04" target="ALG-14" id="324" weight="0.882546603679657" />
+      <edge source="SQL-05" target="SQL-06" id="325" weight="0.8927177786827087" />
+      <edge source="SQL-05" target="SQL-07" id="326" weight="0.8605579137802124" />
+      <edge source="SQL-05" target="SQL-08" id="327" weight="0.8758093118667603" />
+      <edge source="SQL-05" target="SQL-09" id="328" weight="0.8750505447387695" />
+      <edge source="SQL-05" target="SQL-10" id="329" weight="0.8750168681144714" />
+      <edge source="SQL-05" target="SQL-11" id="330" weight="0.8647765517234802" />
+      <edge source="SQL-05" target="SQL-12" id="331" weight="0.8868446350097656" />
+      <edge source="SQL-05" target="SQL-13" id="332" weight="0.870125412940979" />
+      <edge source="SQL-06" target="SQL-07" id="333" weight="0.8804919123649597" />
+      <edge source="SQL-06" target="SQL-08" id="334" weight="0.8795645833015442" />
+      <edge source="SQL-06" target="SQL-09" id="335" weight="0.8844058513641357" />
+      <edge source="SQL-06" target="SQL-10" id="336" weight="0.8839269280433655" />
+      <edge source="SQL-06" target="SQL-11" id="337" weight="0.8719236850738525" />
+      <edge source="SQL-06" target="SQL-12" id="338" weight="0.9129365682601929" />
+      <edge source="SQL-06" target="SQL-13" id="339" weight="0.9028511047363281" />
+      <edge source="SQL-06" target="SQL-14" id="340" weight="0.8629401326179504" />
+      <edge source="SQL-06" target="SQL-15" id="341" weight="0.8624683022499084" />
+      <edge source="SQL-06" target="ALG-02" id="342" weight="0.8687028884887695" />
+      <edge source="SQL-06" target="ALG-03" id="343" weight="0.8717868328094482" />
+      <edge source="SQL-06" target="ALG-07" id="344" weight="0.8647969961166382" />
+      <edge source="SQL-06" target="ALG-11" id="345" weight="0.8678120970726013" />
+      <edge source="SQL-06" target="ALG-13" id="346" weight="0.8631378412246704" />
+      <edge source="SQL-06" target="ALG-15" id="347" weight="0.8612244725227356" />
+      <edge source="SQL-07" target="SQL-08" id="348" weight="0.9341541528701782" />
+      <edge source="SQL-07" target="SQL-09" id="349" weight="0.8733330965042114" />
+      <edge source="SQL-07" target="SQL-10" id="350" weight="0.8837281465530396" />
+      <edge source="SQL-07" target="SQL-11" id="351" weight="0.8637014627456665" />
+      <edge source="SQL-07" target="SQL-12" id="352" weight="0.8696784377098083" />
+      <edge source="SQL-07" target="SQL-13" id="353" weight="0.8873608112335205" />
+      <edge source="SQL-07" target="ALG-02" id="354" weight="0.868224024772644" />
+      <edge source="SQL-07" target="ALG-03" id="355" weight="0.8614667654037476" />
+      <edge source="SQL-07" target="ALG-06" id="356" weight="0.8625460267066956" />
+      <edge source="SQL-07" target="ALG-09" id="357" weight="0.8705992698669434" />
+      <edge source="SQL-07" target="ALG-10" id="358" weight="0.8621804714202881" />
+      <edge source="SQL-07" target="ALG-11" id="359" weight="0.8625744581222534" />
+      <edge source="SQL-08" target="SQL-09" id="360" weight="0.876174807548523" />
+      <edge source="SQL-08" target="SQL-10" id="361" weight="0.8834174275398254" />
+      <edge source="SQL-08" target="SQL-11" id="362" weight="0.8680459856987" />
+      <edge source="SQL-08" target="SQL-12" id="363" weight="0.8658880591392517" />
+      <edge source="SQL-08" target="SQL-13" id="364" weight="0.8822290301322937" />
+      <edge source="SQL-08" target="ALG-03" id="365" weight="0.8658824563026428" />
+      <edge source="SQL-09" target="SQL-10" id="366" weight="0.8702943325042725" />
+      <edge source="SQL-09" target="SQL-12" id="367" weight="0.8814377188682556" />
+      <edge source="SQL-09" target="SQL-13" id="368" weight="0.8654133081436157" />
+      <edge source="SQL-09" target="SQL-15" id="369" weight="0.8767946362495422" />
+      <edge source="SQL-09" target="ALG-02" id="370" weight="0.8705211281776428" />
+      <edge source="SQL-09" target="ALG-03" id="371" weight="0.8638359904289246" />
+      <edge source="SQL-09" target="ALG-07" id="372" weight="0.8600631356239319" />
+      <edge source="SQL-09" target="ALG-08" id="373" weight="0.8628754615783691" />
+      <edge source="SQL-09" target="ALG-15" id="374" weight="0.8626697063446045" />
+      <edge source="SQL-10" target="SQL-11" id="375" weight="0.89387047290802" />
+      <edge source="SQL-10" target="SQL-12" id="376" weight="0.8765535950660706" />
+      <edge source="SQL-10" target="SQL-13" id="377" weight="0.8905721306800842" />
+      <edge source="SQL-10" target="SQL-15" id="378" weight="0.8723036050796509" />
+      <edge source="SQL-10" target="ALG-02" id="379" weight="0.8757977485656738" />
+      <edge source="SQL-10" target="ALG-03" id="380" weight="0.8703533411026001" />
+      <edge source="SQL-10" target="ALG-05" id="381" weight="0.8754488229751587" />
+      <edge source="SQL-10" target="ALG-06" id="382" weight="0.8825157284736633" />
+      <edge source="SQL-10" target="ALG-07" id="383" weight="0.8736498355865479" />
+      <edge source="SQL-10" target="ALG-08" id="384" weight="0.8695601224899292" />
+      <edge source="SQL-10" target="ALG-11" id="385" weight="0.8620674014091492" />
+      <edge source="SQL-10" target="ALG-12" id="386" weight="0.8611196875572205" />
+      <edge source="SQL-10" target="ALG-14" id="387" weight="0.8630616664886475" />
+      <edge source="SQL-10" target="ALG-15" id="388" weight="0.8765824437141418" />
+      <edge source="SQL-11" target="SQL-12" id="389" weight="0.8739359974861145" />
+      <edge source="SQL-11" target="SQL-13" id="390" weight="0.8755683302879333" />
+      <edge source="SQL-11" target="SQL-14" id="391" weight="0.864194393157959" />
+      <edge source="SQL-11" target="SQL-15" id="392" weight="0.865013062953949" />
+      <edge source="SQL-11" target="ALG-02" id="393" weight="0.8606723546981812" />
+      <edge source="SQL-11" target="ALG-03" id="394" weight="0.8657497763633728" />
+      <edge source="SQL-11" target="ALG-04" id="395" weight="0.8655678033828735" />
+      <edge source="SQL-11" target="ALG-05" id="396" weight="0.8627454042434692" />
+      <edge source="SQL-11" target="ALG-07" id="397" weight="0.870179295539856" />
+      <edge source="SQL-11" target="ALG-08" id="398" weight="0.8610840439796448" />
+      <edge source="SQL-11" target="ALG-11" id="399" weight="0.8714691996574402" />
+      <edge source="SQL-11" target="ALG-14" id="400" weight="0.8675456047058105" />
+      <edge source="SQL-11" target="ALG-15" id="401" weight="0.8676662445068359" />
+      <edge source="SQL-12" target="SQL-13" id="402" weight="0.8773102760314941" />
+      <edge source="SQL-12" target="SQL-14" id="403" weight="0.8618301153182983" />
+      <edge source="SQL-12" target="SQL-15" id="404" weight="0.8671112656593323" />
+      <edge source="SQL-12" target="ALG-01" id="405" weight="0.8641951680183411" />
+      <edge source="SQL-12" target="ALG-02" id="406" weight="0.8699551820755005" />
+      <edge source="SQL-12" target="ALG-07" id="407" weight="0.8862012624740601" />
+      <edge source="SQL-12" target="ALG-08" id="408" weight="0.8729714155197144" />
+      <edge source="SQL-12" target="ALG-11" id="409" weight="0.8664031028747559" />
+      <edge source="SQL-12" target="ALG-14" id="410" weight="0.860679030418396" />
+      <edge source="SQL-13" target="SQL-14" id="411" weight="0.8628917336463928" />
+      <edge source="SQL-13" target="ALG-01" id="412" weight="0.8692901134490967" />
+      <edge source="SQL-13" target="ALG-02" id="413" weight="0.8897778391838074" />
+      <edge source="SQL-13" target="ALG-03" id="414" weight="0.8708701133728027" />
+      <edge source="SQL-13" target="ALG-04" id="415" weight="0.8759182095527649" />
+      <edge source="SQL-13" target="ALG-05" id="416" weight="0.8928969502449036" />
+      <edge source="SQL-13" target="ALG-06" id="417" weight="0.8852206468582153" />
+      <edge source="SQL-13" target="ALG-07" id="418" weight="0.8725601434707642" />
+      <edge source="SQL-13" target="ALG-08" id="419" weight="0.8862391114234924" />
+      <edge source="SQL-13" target="ALG-09" id="420" weight="0.8672951459884644" />
+      <edge source="SQL-13" target="ALG-10" id="421" weight="0.8938215970993042" />
+      <edge source="SQL-13" target="ALG-11" id="422" weight="0.8805080652236938" />
+      <edge source="SQL-13" target="ALG-12" id="423" weight="0.8611524701118469" />
+      <edge source="SQL-13" target="ALG-13" id="424" weight="0.8721526861190796" />
+      <edge source="SQL-13" target="ALG-14" id="425" weight="0.8844571113586426" />
+      <edge source="SQL-13" target="ALG-15" id="426" weight="0.8702913522720337" />
+      <edge source="SQL-14" target="ALG-01" id="427" weight="0.8808104395866394" />
+      <edge source="SQL-14" target="ALG-02" id="428" weight="0.8663315176963806" />
+      <edge source="SQL-14" target="ALG-04" id="429" weight="0.875723123550415" />
+      <edge source="SQL-14" target="ALG-05" id="430" weight="0.8684061765670776" />
+      <edge source="SQL-14" target="ALG-06" id="431" weight="0.8613911271095276" />
+      <edge source="SQL-14" target="ALG-07" id="432" weight="0.8662397861480713" />
+      <edge source="SQL-14" target="ALG-09" id="433" weight="0.8646683692932129" />
+      <edge source="SQL-14" target="ALG-11" id="434" weight="0.8604905605316162" />
+      <edge source="SQL-14" target="ALG-13" id="435" weight="0.8604868054389954" />
+      <edge source="SQL-14" target="ALG-14" id="436" weight="0.8714117407798767" />
+      <edge source="SQL-14" target="ALG-15" id="437" weight="0.8718578219413757" />
+      <edge source="SQL-15" target="ALG-02" id="438" weight="0.8636037111282349" />
+      <edge source="SQL-15" target="ALG-03" id="439" weight="0.8788914084434509" />
+      <edge source="ALG-01" target="ALG-02" id="440" weight="0.8965842127799988" />
+      <edge source="ALG-01" target="ALG-04" id="441" weight="0.8856524229049683" />
+      <edge source="ALG-01" target="ALG-05" id="442" weight="0.8972421884536743" />
+      <edge source="ALG-01" target="ALG-06" id="443" weight="0.8775007724761963" />
+      <edge source="ALG-01" target="ALG-07" id="444" weight="0.8995000720024109" />
+      <edge source="ALG-01" target="ALG-08" id="445" weight="0.9053047299385071" />
+      <edge source="ALG-01" target="ALG-09" id="446" weight="0.8816417455673218" />
+      <edge source="ALG-01" target="ALG-10" id="447" weight="0.8887979984283447" />
+      <edge source="ALG-01" target="ALG-11" id="448" weight="0.8790707588195801" />
+      <edge source="ALG-01" target="ALG-12" id="449" weight="0.867834210395813" />
+      <edge source="ALG-01" target="ALG-13" id="450" weight="0.870151937007904" />
+      <edge source="ALG-01" target="ALG-14" id="451" weight="0.8993017673492432" />
+      <edge source="ALG-01" target="ALG-15" id="452" weight="0.8660892248153687" />
+      <edge source="ALG-02" target="ALG-03" id="453" weight="0.8756759762763977" />
+      <edge source="ALG-02" target="ALG-04" id="454" weight="0.8851596117019653" />
+      <edge source="ALG-02" target="ALG-05" id="455" weight="0.8968344926834106" />
+      <edge source="ALG-02" target="ALG-06" id="456" weight="0.9156784415245056" />
+      <edge source="ALG-02" target="ALG-07" id="457" weight="0.8765717148780823" />
+      <edge source="ALG-02" target="ALG-08" id="458" weight="0.9092719554901123" />
+      <edge source="ALG-02" target="ALG-09" id="459" weight="0.8736127614974976" />
+      <edge source="ALG-02" target="ALG-10" id="460" weight="0.8896136283874512" />
+      <edge source="ALG-02" target="ALG-11" id="461" weight="0.8739474415779114" />
+      <edge source="ALG-02" target="ALG-12" id="462" weight="0.866336464881897" />
+      <edge source="ALG-02" target="ALG-14" id="463" weight="0.8828006982803345" />
+      <edge source="ALG-02" target="ALG-15" id="464" weight="0.8764574527740479" />
+      <edge source="ALG-03" target="ALG-04" id="465" weight="0.8690594434738159" />
+      <edge source="ALG-03" target="ALG-08" id="466" weight="0.861183762550354" />
+      <edge source="ALG-03" target="ALG-09" id="467" weight="0.8673959970474243" />
+      <edge source="ALG-03" target="ALG-10" id="468" weight="0.8662680983543396" />
+      <edge source="ALG-03" target="ALG-11" id="469" weight="0.8981643319129944" />
+      <edge source="ALG-03" target="ALG-12" id="470" weight="0.8625936508178711" />
+      <edge source="ALG-03" target="ALG-15" id="471" weight="0.8622608780860901" />
+      <edge source="ALG-04" target="ALG-05" id="472" weight="0.8791805505752563" />
+      <edge source="ALG-04" target="ALG-06" id="473" weight="0.8673521876335144" />
+      <edge source="ALG-04" target="ALG-07" id="474" weight="0.8649476766586304" />
+      <edge source="ALG-04" target="ALG-08" id="475" weight="0.8798328042030334" />
+      <edge source="ALG-04" target="ALG-10" id="476" weight="0.8728064894676208" />
+      <edge source="ALG-04" target="ALG-11" id="477" weight="0.8796195387840271" />
+      <edge source="ALG-04" target="ALG-12" id="478" weight="0.8679755926132202" />
+      <edge source="ALG-04" target="ALG-14" id="479" weight="0.8939860463142395" />
+      <edge source="ALG-04" target="ALG-15" id="480" weight="0.8914227485656738" />
+      <edge source="ALG-05" target="ALG-06" id="481" weight="0.9012024998664856" />
+      <edge source="ALG-05" target="ALG-07" id="482" weight="0.8846228122711182" />
+      <edge source="ALG-05" target="ALG-08" id="483" weight="0.9017457962036133" />
+      <edge source="ALG-05" target="ALG-09" id="484" weight="0.8903220295906067" />
+      <edge source="ALG-05" target="ALG-10" id="485" weight="0.8968249559402466" />
+      <edge source="ALG-05" target="ALG-11" id="486" weight="0.8786426782608032" />
+      <edge source="ALG-05" target="ALG-12" id="487" weight="0.8775458931922913" />
+      <edge source="ALG-05" target="ALG-13" id="488" weight="0.8736518621444702" />
+      <edge source="ALG-05" target="ALG-14" id="489" weight="0.8855986595153809" />
+      <edge source="ALG-05" target="ALG-15" id="490" weight="0.8689984083175659" />
+      <edge source="ALG-06" target="ALG-07" id="491" weight="0.8704664707183838" />
+      <edge source="ALG-06" target="ALG-08" id="492" weight="0.880143404006958" />
+      <edge source="ALG-06" target="ALG-09" id="493" weight="0.8745934963226318" />
+      <edge source="ALG-06" target="ALG-10" id="494" weight="0.9010509848594666" />
+      <edge source="ALG-06" target="ALG-11" id="495" weight="0.8817153573036194" />
+      <edge source="ALG-06" target="ALG-12" id="496" weight="0.8792535066604614" />
+      <edge source="ALG-06" target="ALG-13" id="497" weight="0.8684163093566895" />
+      <edge source="ALG-06" target="ALG-14" id="498" weight="0.8789793252944946" />
+      <edge source="ALG-06" target="ALG-15" id="499" weight="0.8678786754608154" />
+      <edge source="ALG-07" target="ALG-08" id="500" weight="0.906943678855896" />
+      <edge source="ALG-07" target="ALG-09" id="501" weight="0.8680585026741028" />
+      <edge source="ALG-07" target="ALG-10" id="502" weight="0.8734917044639587" />
+      <edge source="ALG-07" target="ALG-11" id="503" weight="0.8601616024971008" />
+      <edge source="ALG-07" target="ALG-12" id="504" weight="0.8634160757064819" />
+      <edge source="ALG-07" target="ALG-13" id="505" weight="0.8754709362983704" />
+      <edge source="ALG-07" target="ALG-14" id="506" weight="0.8686729669570923" />
+      <edge source="ALG-07" target="ALG-15" id="507" weight="0.8712162971496582" />
+      <edge source="ALG-08" target="ALG-09" id="508" weight="0.8837208151817322" />
+      <edge source="ALG-08" target="ALG-10" id="509" weight="0.8970981240272522" />
+      <edge source="ALG-08" target="ALG-11" id="510" weight="0.8631786704063416" />
+      <edge source="ALG-08" target="ALG-12" id="511" weight="0.8694045543670654" />
+      <edge source="ALG-08" target="ALG-13" id="512" weight="0.878876805305481" />
+      <edge source="ALG-08" target="ALG-14" id="513" weight="0.9132828116416931" />
+      <edge source="ALG-08" target="ALG-15" id="514" weight="0.8617145419120789" />
+      <edge source="ALG-09" target="ALG-10" id="515" weight="0.8906352519989014" />
+      <edge source="ALG-09" target="ALG-11" id="516" weight="0.8685789108276367" />
+      <edge source="ALG-09" target="ALG-12" id="517" weight="0.8659040927886963" />
+      <edge source="ALG-09" target="ALG-14" id="518" weight="0.882064700126648" />
+      <edge source="ALG-09" target="ALG-15" id="519" weight="0.862716794013977" />
+      <edge source="ALG-10" target="ALG-11" id="520" weight="0.8832377195358276" />
+      <edge source="ALG-10" target="ALG-12" id="521" weight="0.8896281719207764" />
+      <edge source="ALG-10" target="ALG-13" id="522" weight="0.8792604804039001" />
+      <edge source="ALG-10" target="ALG-14" id="523" weight="0.8906716108322144" />
+      <edge source="ALG-10" target="ALG-15" id="524" weight="0.8623962998390198" />
+      <edge source="ALG-11" target="ALG-12" id="525" weight="0.9012663960456848" />
+      <edge source="ALG-11" target="ALG-13" id="526" weight="0.874064564704895" />
+      <edge source="ALG-11" target="ALG-14" id="527" weight="0.8924049139022827" />
+      <edge source="ALG-11" target="ALG-15" id="528" weight="0.8617675304412842" />
+      <edge source="ALG-12" target="ALG-13" id="529" weight="0.9023385047912598" />
+      <edge source="ALG-12" target="ALG-14" id="530" weight="0.8881268501281738" />
+      <edge source="ALG-13" target="ALG-14" id="531" weight="0.885217547416687" />
+      <edge source="ALG-14" target="ALG-15" id="532" weight="0.8607586622238159" />
+    </edges>
+  </graph>
+</gexf>

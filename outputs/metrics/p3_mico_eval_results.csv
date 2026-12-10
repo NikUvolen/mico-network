@@ -1,0 +1,13 @@
+method,builder,tuned_k,tuned_tau,dev_precision,dev_recall,dev_f1,eval_precision,eval_recall,eval_f1,eval_tp,eval_fp,eval_fn,eval_tn,all_labeled_precision,all_labeled_recall,all_labeled_f1,total_edges,unlabeled_predicted,evaluation_scope
+tfidf,threshold,,0.01,0.8571,0.8,0.8276,0.8,0.7273,0.7619,16,4,6,4,0.8235,0.7568,0.7887,370,336,preliminary_labeled_subset
+tfidf,union_knn,5.0,,1.0,0.6,0.75,0.9286,0.5909,0.7222,13,1,9,7,0.9565,0.5946,0.7333,149,126,preliminary_labeled_subset
+tfidf,mutual_knn,6.0,,1.0,0.6,0.75,1.0,0.5,0.6667,11,0,11,8,1.0,0.5405,0.7018,96,76,preliminary_labeled_subset
+tfidf,hybrid_knn_threshold,5.0,0.025,1.0,0.6,0.75,0.9167,0.5,0.6471,11,1,11,7,0.9524,0.5405,0.6897,102,81,preliminary_labeled_subset
+e5_small,threshold,,0.86,0.8235,0.9333,0.875,0.8333,0.9091,0.8696,20,4,2,4,0.8293,0.9189,0.8718,533,492,preliminary_labeled_subset
+e5_small,union_knn,4.0,,0.9167,0.7333,0.8148,1.0,0.7727,0.8718,17,0,5,8,0.9655,0.7568,0.8485,123,94,preliminary_labeled_subset
+e5_small,mutual_knn,6.0,,1.0,0.7333,0.8462,1.0,0.6818,0.8108,15,0,7,8,1.0,0.7027,0.8254,86,60,preliminary_labeled_subset
+e5_small,hybrid_knn_threshold,4.0,0.88,0.9167,0.7333,0.8148,1.0,0.6818,0.8108,15,0,7,8,0.963,0.7027,0.8125,89,62,preliminary_labeled_subset
+qwen3_embedding,threshold,,0.34,0.9375,1.0,0.9677,0.875,0.9545,0.913,21,3,1,5,0.9,0.973,0.9351,320,280,preliminary_labeled_subset
+qwen3_embedding,union_knn,5.0,,1.0,0.9333,0.9655,0.9524,0.9091,0.9302,20,1,2,7,0.9714,0.9189,0.9444,151,116,preliminary_labeled_subset
+qwen3_embedding,mutual_knn,6.0,,1.0,0.6667,0.8,1.0,0.8182,0.9,18,0,4,8,1.0,0.7568,0.8615,89,61,preliminary_labeled_subset
+qwen3_embedding,hybrid_knn_threshold,5.0,0.34,1.0,0.9333,0.9655,0.9524,0.9091,0.9302,20,1,2,7,0.9714,0.9189,0.9444,147,112,preliminary_labeled_subset
