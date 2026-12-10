@@ -1,0 +1,1853 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+    "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" >
+<svg contentScriptType="text/ecmascript" width="1589.9265"
+     xmlns:xlink="http://www.w3.org/1999/xlink" zoomAndPan="magnify"
+     contentStyleType="text/css"
+     viewBox="-894.429688 -833.000000 1589.926514 1427.000000" height="1427.0"
+     preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"
+     version="1.1">
+    <g id="edges">
+        <path fill="none" stroke-width="0.8622665"
+              d="M -132.435684,-682.230713 L -368.602325,-580.129272"
+              class="id_PY-01 id_PY-02" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6190759"
+              d="M -112.561691,-668.101807 L -118.974480,-580.777344"
+              class="id_PY-01 id_PY-04" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5512348"
+              d="M -115.014969,-668.412292 L -168.302811,-372.973358"
+              class="id_PY-01 id_PY-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6089079"
+              d="M -125.927803,-673.514221 L -268.166321,-503.333435"
+              class="id_PY-01 id_PY-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.54415095"
+              d="M -134.336136,-692.784485 L -260.225922,-699.302917"
+              class="id_PY-01 id_PY-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5851394"
+              d="M -104.762688,-668.836609 L 30.697441,-162.040253"
+              class="id_PY-01 id_ALG-02" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.68428075"
+              d="M -94.593842,-674.546204 L 157.812668,-410.066559"
+              class="id_PY-01 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.58244574"
+              d="M -365.598358,-563.760132 L -149.128876,-553.996765"
+              class="id_PY-02 id_PY-04" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.95706"
+              d="M -376.270142,-539.376587 L -198.438721,-363.447327"
+              class="id_PY-02 id_PY-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.66469413"
+              d="M -388.823456,-531.044312 L -244.465714,-170.857605"
+              class="id_PY-02 id_PY-06" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5707081"
+              d="M -426.784851,-537.366028 L -483.863678,-471.121796"
+              class="id_PY-02 id_PY-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5560681"
+              d="M -429.787750,-590.594666 L -537.315002,-690.140076"
+              class="id_PY-02 id_PY-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.62793285"
+              d="M -422.870331,-534.420654 L -537.198975,-359.488312"
+              class="id_PY-02 id_PY-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7096185"
+              d="M -374.447937,-541.357544 L -324.452698,-498.615387"
+              class="id_PY-02 id_PY-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5713761"
+              d="M -378.934631,-593.924377 L -309.239197,-677.827942"
+              class="id_PY-02 id_PY-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7539879"
+              d="M -366.056061,-559.391724 L -19.016800,-502.064148"
+              class="id_PY-02 id_PY-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5977232"
+              d="M -413.054108,-529.889954 L -586.124939,58.721676"
+              class="id_PY-02 id_SQL-03" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.57689106"
+              d="M -408.319519,-528.829041 L -524.803467,217.150558"
+              class="id_PY-02 id_SQL-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.55981636"
+              d="M -408.581024,-528.870850 L -462.613037,-198.361938"
+              class="id_PY-02 id_SQL-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.74355876"
+              d="M -376.410278,-539.235657 L 11.735001,-151.099945"
+              class="id_PY-02 id_ALG-02" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6646699"
+              d="M -372.266022,-544.173279 L -44.151878,-314.287292"
+              class="id_PY-02 id_ALG-03" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.57351416"
+              d="M -367.281372,-554.270508 L 146.524963,-391.956665"
+              class="id_PY-02 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.56177706"
+              d="M -343.291321,-335.561951 L -141.149307,-533.075134"
+              class="id_PY-03 id_PY-04" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.54861885"
+              d="M -334.854462,-318.231323 L -207.949112,-335.116608"
+              class="id_PY-03 id_PY-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7363345"
+              d="M -347.013916,-289.597931 L -255.094971,-164.936172"
+              class="id_PY-03 id_PY-06" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.64107335"
+              d="M -386.662445,-335.918671 L -482.532440,-432.726593"
+              class="id_PY-03 id_PY-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5978343"
+              d="M -378.424255,-341.735626 L -543.961670,-685.227417"
+              class="id_PY-03 id_PY-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.55425286"
+              d="M -395.557220,-317.356659 L -523.467346,-330.637817"
+              class="id_PY-03 id_PY-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5892002"
+              d="M -352.612366,-342.074982 L -310.403839,-435.887695"
+              class="id_PY-03 id_PY-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.54414225"
+              d="M -354.209961,-285.659576 L -156.338547,230.354263"
+              class="id_PY-03 id_SQL-02" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6394064"
+              d="M -367.479462,-283.721771 L -397.469910,109.351120"
+              class="id_PY-03 id_SQL-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5715134"
+              d="M -364.593872,-283.638336 L -360.137848,-40.526527"
+              class="id_PY-03 id_SQL-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.60698146"
+              d="M -337.537567,-301.098358 L 3.439831,-139.336273"
+              class="id_PY-03 id_ALG-02" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.626267"
+              d="M -334.637115,-312.457672 L -50.418747,-296.232208"
+              class="id_PY-03 id_ALG-03" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5707423"
+              d="M -335.133240,-308.449249 L 168.515762,-211.973816"
+              class="id_PY-03 id_ALG-04" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.630101"
+              d="M -148.205826,-545.475708 L -475.667145,-458.054871"
+              class="id_PY-04 id_PY-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7260224"
+              d="M -146.545395,-540.893433 L -257.489868,-489.419678"
+              class="id_PY-04 id_PY-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.59811693"
+              d="M -142.188232,-571.261292 L -267.602661,-681.128723"
+              class="id_PY-04 id_PY-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5955185"
+              d="M -121.718788,-524.614685 L -140.033569,227.540100"
+              class="id_PY-04 id_SQL-02" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.63315153"
+              d="M -132.202927,-526.919250 L -344.051178,-37.348694"
+              class="id_PY-04 id_SQL-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5645492"
+              d="M -100.396660,-533.624390 L 317.478821,-146.776031"
+              class="id_PY-04 id_ALG-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5476896"
+              d="M -96.747566,-538.549500 L 448.602020,-220.138229"
+              class="id_PY-04 id_ALG-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.57164955"
+              d="M -96.528938,-538.930725 L 150.050858,-400.082031"
+              class="id_PY-04 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.719829"
+              d="M -182.400299,-306.644592 L -215.180557,-172.922501"
+              class="id_PY-05 id_PY-06" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.68486327"
+              d="M -206.419754,-350.569061 L -476.189789,-442.845032"
+              class="id_PY-05 id_PY-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.59328747"
+              d="M -208.241516,-339.073853 L -523.306824,-334.273773"
+              class="id_PY-05 id_PY-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.57258725"
+              d="M -197.012833,-364.807251 L -267.059387,-442.657959"
+              class="id_PY-05 id_PY-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.57044095"
+              d="M -148.648666,-361.759064 L -12.592916,-479.231720"
+              class="id_PY-05 id_PY-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.60267633"
+              d="M -197.972321,-315.271423 L -570.515503,67.840126"
+              class="id_PY-05 id_SQL-03" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.774245"
+              d="M -150.472549,-315.470612 L 11.903027,-151.267029"
+              class="id_PY-05 id_ALG-02" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.54795825"
+              d="M -141.706787,-330.274933 L -49.132328,-303.835175"
+              class="id_PY-05 id_ALG-03" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.57070625"
+              d="M -149.164703,-316.838135 L 261.672913,54.696766"
+              class="id_PY-05 id_ALG-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.78309005"
+              d="M -147.867874,-318.360016 L 172.369110,-61.375587"
+              class="id_PY-05 id_ALG-06" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5672602"
+              d="M -155.453934,-311.402191 L 88.563797,53.114967"
+              class="id_PY-05 id_ALG-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.60297436"
+              d="M -143.071655,-326.401398 L 310.003967,-135.193497"
+              class="id_PY-05 id_ALG-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5578243"
+              d="M -257.569305,-162.983124 L -484.066193,-431.323975"
+              class="id_PY-06 id_PY-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.56807464"
+              d="M -209.549469,-171.169052 L -118.261116,-411.258850"
+              class="id_PY-06 id_PY-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.66783994"
+              d="M -267.150787,-151.999985 L -528.070251,-317.381409"
+              class="id_PY-06 id_PY-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6666333"
+              d="M -235.770020,-173.420441 L -286.258270,-433.089417"
+              class="id_PY-06 id_PY-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5494055"
+              d="M -231.882248,-174.012238 L -286.827087,-671.102356"
+              class="id_PY-06 id_PY-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.60285336"
+              d="M -200.919586,-166.849884 L -6.393003,-473.884918"
+              class="id_PY-06 id_PY-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6965733"
+              d="M -231.105911,-78.513939 L -272.793457,364.480164"
+              class="id_PY-06 id_SQL-01" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5756979"
+              d="M -216.485855,-79.382378 L -150.064178,228.486496"
+              class="id_PY-06 id_SQL-02" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5582563"
+              d="M -260.006226,-91.826584 L -634.987549,295.266815"
+              class="id_PY-06 id_SQL-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.63652027"
+              d="M -237.157089,-79.476173 L -365.692719,491.126343"
+              class="id_PY-06 id_SQL-06" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.647449"
+              d="M -244.687531,-81.837547 L -418.462128,345.566467"
+              class="id_PY-06 id_SQL-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6722614"
+              d="M -256.644592,-88.861519 L -508.057556,224.538498"
+              class="id_PY-06 id_SQL-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5767933"
+              d="M -227.287674,-78.307602 L -229.511047,78.875404"
+              class="id_PY-06 id_SQL-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.66081876"
+              d="M -273.033844,-114.107956 L -495.403259,-55.696396"
+              class="id_PY-06 id_SQL-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7192206"
+              d="M -252.013641,-85.576973 L -377.662842,115.847855"
+              class="id_PY-06 id_SQL-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.64616436"
+              d="M -203.441055,-84.264053 L 8.809729,300.873352"
+              class="id_PY-06 id_SQL-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6871746"
+              d="M -261.630310,-93.477631 L -331.177551,-28.292007"
+              class="id_PY-06 id_SQL-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7979906"
+              d="M -178.617355,-125.395172 L -0.629665,-122.029007"
+              class="id_PY-06 id_ALG-02" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.602889"
+              d="M -189.047638,-156.188583 L -42.877911,-272.489532"
+              class="id_PY-06 id_ALG-03" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.61290944"
+              d="M -182.063843,-108.421257 L 254.174988,66.696854"
+              class="id_PY-06 id_ALG-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.57518476"
+              d="M -188.328522,-97.343842 L 218.770126,210.625626"
+              class="id_PY-06 id_ALG-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.62792337"
+              d="M -186.133698,-100.500351 L 75.612030,66.359894"
+              class="id_PY-06 id_ALG-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5634585"
+              d="M -185.638519,-151.311554 L 150.814606,-356.686615"
+              class="id_PY-06 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.66421837"
+              d="M -474.918396,-453.974426 L -333.879517,-468.422607"
+              class="id_PY-07 id_PY-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.8309335"
+              d="M -484.057251,-471.286957 L -309.430206,-677.987976"
+              class="id_PY-07 id_PY-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5565432"
+              d="M -506.165680,-425.684845 L -651.548828,286.530151"
+              class="id_PY-07 id_SQL-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.54704624"
+              d="M -496.659058,-425.508362 L -407.940735,109.812592"
+              class="id_PY-07 id_SQL-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.61325324"
+              d="M -123.072617,-445.251099 L -386.359283,-795.519470"
+              class="id_PY-08 id_PY-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5465339"
+              d="M -115.112930,-410.354614 L -269.107056,365.018250"
+              class="id_PY-08 id_SQL-01" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.58049834"
+              d="M -95.316772,-418.224762 L 174.647888,-226.333328"
+              class="id_PY-08 id_ALG-04" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.81477356"
+              d="M -553.614075,-683.028259 L -553.951172,-364.486755"
+              class="id_PY-09 id_PY-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5667876"
+              d="M -531.414307,-704.840820 L -320.040466,-701.345398"
+              class="id_PY-09 id_PY-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.674572"
+              d="M -535.354431,-717.831482 L -416.164948,-800.340515"
+              class="id_PY-09 id_PY-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6206661"
+              d="M -526.913208,-348.245087 L -329.362762,-453.613556"
+              class="id_PY-10 id_PY-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.56515414"
+              d="M -576.412109,-354.740753 L -675.561768,-447.285339"
+              class="id_PY-10 id_PY-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5496086"
+              d="M -552.743896,-303.151093 L -531.718567,216.754303"
+              class="id_PY-10 id_SQL-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.58259714"
+              d="M -550.767761,-303.295044 L -526.968750,-77.498558"
+              class="id_PY-10 id_SQL-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6091213"
+              d="M -544.773132,-304.541199 L -413.915741,111.240456"
+              class="id_PY-10 id_SQL-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5994083"
+              d="M -523.385742,-331.558044 L -50.381603,-296.801239"
+              class="id_PY-10 id_ALG-03" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5632499"
+              d="M -523.735779,-328.672852 L 168.377823,-211.210037"
+              class="id_PY-10 id_ALG-04" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7088644"
+              d="M -293.254150,-512.674683 L -290.614410,-670.925354"
+              class="id_PY-11 id_PY-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.56047815"
+              d="M -305.785675,-510.888794 L -392.758484,-792.251343"
+              class="id_PY-11 id_PY-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.54742485"
+              d="M -334.067047,-471.199097 L -670.730103,-460.157440"
+              class="id_PY-11 id_PY-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7020727"
+              d="M -253.895844,-475.822632 L -19.295753,-495.204224"
+              class="id_PY-11 id_PY-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.62492937"
+              d="M -312.836700,-437.082581 L -579.025024,61.624619"
+              class="id_PY-11 id_SQL-03" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.71319616"
+              d="M -289.622406,-432.582123 L -234.503098,79.108109"
+              class="id_PY-11 id_SQL-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5766704"
+              d="M -300.688965,-432.924927 L -393.433533,109.848862"
+              class="id_PY-11 id_SQL-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6398305"
+              d="M -313.990631,-437.723083 L -453.845459,-195.234863"
+              class="id_PY-11 id_SQL-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.66390747"
+              d="M -258.531586,-453.527069 L 172.221344,-222.421188"
+              class="id_PY-11 id_ALG-04" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6458103"
+              d="M -254.496094,-464.858643 L 145.319260,-387.212952"
+              class="id_PY-11 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.650225"
+              d="M -311.028870,-722.260437 L -384.308533,-797.279053"
+              class="id_PY-12 id_PY-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6333503"
+              d="M -265.374969,-684.007568 L -14.542451,-513.243286"
+              class="id_PY-12 id_PY-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5716083"
+              d="M -293.962921,-671.169556 L -395.176117,109.587143"
+              class="id_PY-12 id_SQL-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5554582"
+              d="M -265.295654,-684.124634 L 151.855896,-403.006927"
+              class="id_PY-12 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5676503"
+              d="M -677.704468,-445.331940 L -482.657074,-193.280792"
+              class="id_PY-14 id_SQL-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6455197"
+              d="M -1.507648,-471.423187 L -215.250885,81.639618"
+              class="id_PY-15 id_SQL-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5940258"
+              d="M 11.018313,-469.650177 L 37.911240,-163.311035"
+              class="id_PY-15 id_ALG-02" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5539722"
+              d="M 5.278697,-469.737732 L -11.424620,-328.933258"
+              class="id_PY-15 id_ALG-03" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.55637777"
+              d="M 13.492069,-469.979126 L 105.732635,46.190269"
+              class="id_PY-15 id_ALG-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5970768"
+              d="M 35.255089,-489.138885 L 454.034393,-357.807251"
+              class="id_PY-15 id_ALG-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.55659103"
+              d="M 31.885860,-482.064331 L 151.666260,-402.723114"
+              class="id_PY-15 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.700447"
+              d="M -249.993713,375.441162 L -171.732086,299.801331"
+              class="id_SQL-01 id_SQL-02" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.556161"
+              d="M -302.580963,375.603729 L -569.530823,120.770370"
+              class="id_SQL-01 id_SQL-03" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.81411076"
+              d="M -305.186707,422.904053 L -470.184052,548.886780"
+              class="id_SQL-01 id_SQL-04" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.62739015"
+              d="M -311.865173,393.169922 L -625.560730,326.231049"
+              class="id_SQL-01 id_SQL-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="1.0801291"
+              d="M -299.049438,429.196106 L -353.536011,496.988037"
+              class="id_SQL-01 id_SQL-06" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7783674"
+              d="M -312.279358,395.469727 L -397.072052,382.990082"
+              class="id_SQL-01 id_SQL-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.63228047"
+              d="M -311.948608,407.984955 L -531.174072,452.189484"
+              class="id_SQL-01 id_SQL-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5502729"
+              d="M -307.683990,382.378021 L -499.619965,270.170258"
+              class="id_SQL-01 id_SQL-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.58760095"
+              d="M -270.299438,364.801971 L -236.767487,160.673782"
+              class="id_SQL-01 id_SQL-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.55104524"
+              d="M -293.819000,368.854645 L -509.660126,-22.432861"
+              class="id_SQL-01 id_SQL-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6742447"
+              d="M -292.583588,368.203705 L -381.165771,191.980011"
+              class="id_SQL-01 id_SQL-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7411572"
+              d="M -240.597931,392.963928 L -9.993744,342.360138"
+              class="id_SQL-01 id_SQL-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6174385"
+              d="M -283.589539,365.074615 L -351.590210,36.105320"
+              class="id_SQL-01 id_SQL-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.54916745"
+              d="M -244.426636,382.915131 L 256.439575,101.404297"
+              class="id_SQL-01 id_ALG-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5448846"
+              d="M -247.677444,378.081116 L 78.349640,118.723335"
+              class="id_SQL-01 id_ALG-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.62777746"
+              d="M -180.866577,254.852432 L -561.635559,108.310013"
+              class="id_SQL-02 id_SQL-03" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.69111824"
+              d="M -173.695465,297.624939 L -471.012482,547.853638"
+              class="id_SQL-02 id_SQL-04" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.63656783"
+              d="M -183.521179,274.197510 L -624.974731,316.103058"
+              class="id_SQL-02 id_SQL-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.59990805"
+              d="M -170.014771,301.480804 L -351.972534,498.336121"
+              class="id_SQL-02 id_SQL-06" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6340124"
+              d="M -181.051682,284.993469 L -398.878052,365.768524"
+              class="id_SQL-02 id_SQL-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.66137934"
+              d="M -179.987457,287.596588 L -533.222595,445.794769"
+              class="id_SQL-02 id_SQL-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.59235173"
+              d="M -183.666855,268.206329 L -494.802094,253.878098"
+              class="id_SQL-02 id_SQL-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6784387"
+              d="M -162.820602,233.491119 L -209.092575,155.459808"
+              class="id_SQL-02 id_SQL-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6592781"
+              d="M -179.935974,252.624710 L -360.959503,170.911667"
+              class="id_SQL-02 id_SQL-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.76754683"
+              d="M -101.219864,285.335358 L -8.389259,320.666412"
+              class="id_SQL-02 id_SQL-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.58947426"
+              d="M -166.332565,235.815491 L -451.439941,-151.901627"
+              class="id_SQL-02 id_SQL-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.65519565"
+              d="M -167.766327,236.917389 L -335.187866,28.380339"
+              class="id_SQL-02 id_SQL-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5657526"
+              d="M -131.813995,228.544525 L -23.124819,-260.138885"
+              class="id_SQL-02 id_ALG-03" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.59216493"
+              d="M -115.991196,235.683365 L 182.975754,-175.384964"
+              class="id_SQL-02 id_ALG-04" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5672096"
+              d="M -101.980408,253.135864 L 254.627991,97.761375"
+              class="id_SQL-02 id_ALG-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5616206"
+              d="M -98.643562,265.916565 L 211.980667,234.791702"
+              class="id_SQL-02 id_ALG-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6783775"
+              d="M -106.217957,245.602997 L 76.778717,116.626450"
+              class="id_SQL-02 id_ALG-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.62638116"
+              d="M -107.762131,243.546661 L 315.591278,-94.802032"
+              class="id_SQL-02 id_ALG-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.69579804"
+              d="M -100.097656,258.363312 L 451.154144,99.547386"
+              class="id_SQL-02 id_ALG-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6193375"
+              d="M -588.596313,131.519028 L -498.379639,538.585327"
+              class="id_SQL-03 id_SQL-04" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7016432"
+              d="M -606.671204,131.073273 L -649.403076,287.042480"
+              class="id_SQL-03 id_SQL-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.545566"
+              d="M -579.185425,128.064774 L -386.208588,493.849182"
+              class="id_SQL-03 id_SQL-06" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.76328266"
+              d="M -577.786133,127.288055 L -449.200012,347.750214"
+              class="id_SQL-03 id_SQL-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.69074374"
+              d="M -593.040222,132.228134 L -563.847717,428.028381"
+              class="id_SQL-03 id_SQL-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6426239"
+              d="M -582.110046,129.450302 L -544.094727,219.520569"
+              class="id_SQL-03 id_SQL-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7942164"
+              d="M -559.214783,97.385277 L -271.169678,117.216751"
+              class="id_SQL-03 id_SQL-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5441003"
+              d="M -579.663879,61.291470 L -537.247314,-21.978251"
+              class="id_SQL-03 id_SQL-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6139276"
+              d="M -560.679077,105.498283 L -442.695648,140.499741"
+              class="id_SQL-03 id_SQL-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5980093"
+              d="M -561.622070,108.274857 L -8.352360,320.569855"
+              class="id_SQL-03 id_SQL-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6111383"
+              d="M -580.305908,60.972084 L -478.116638,-149.467361"
+              class="id_SQL-03 id_SQL-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.58876723"
+              d="M -561.902161,80.620995 L -395.289978,12.787485"
+              class="id_SQL-03 id_SQL-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5658137"
+              d="M -565.481445,73.882278 L -44.571644,-274.807709"
+              class="id_SQL-03 id_ALG-03" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.56513923"
+              d="M -559.673889,88.405739 L 166.036774,-36.849537"
+              class="id_SQL-03 id_ALG-06" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.9890093"
+              d="M -507.911865,542.673767 L -639.582336,346.975189"
+              class="id_SQL-04 id_SQL-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6073109"
+              d="M -466.272949,555.924561 L -400.210785,530.881287"
+              class="id_SQL-04 id_SQL-06" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7707163"
+              d="M -483.770233,539.276306 L -442.348328,411.125549"
+              class="id_SQL-04 id_SQL-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.8473696"
+              d="M -507.321625,542.287415 L -544.601440,483.733643"
+              class="id_SQL-04 id_SQL-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5976967"
+              d="M -495.695374,538.126587 L -526.017151,287.505829"
+              class="id_SQL-04 id_SQL-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.58899266"
+              d="M -478.207001,541.775452 L -250.971497,155.532288"
+              class="id_SQL-04 id_SQL-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.61525726"
+              d="M -466.878479,554.455017 L -7.580654,349.698669"
+              class="id_SQL-04 id_SQL-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.713974"
+              d="M -630.901855,338.470520 L -396.714325,503.096375"
+              class="id_SQL-05 id_SQL-06" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7522726"
+              d="M -625.890564,327.628967 L -465.408722,369.160156"
+              class="id_SQL-05 id_SQL-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.78109777"
+              d="M -639.058350,346.615356 L -578.259583,433.368073"
+              class="id_SQL-05 id_SQL-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7699074"
+              d="M -628.638611,303.760559 L -561.747437,268.724365"
+              class="id_SQL-05 id_SQL-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.69827235"
+              d="M -627.943359,305.167328 L -267.423553,137.414795"
+              class="id_SQL-05 id_SQL-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6080533"
+              d="M -646.759766,287.886169 L -533.992859,-20.560621"
+              class="id_SQL-05 id_SQL-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.8106346"
+              d="M -630.172119,301.131622 L -437.504913,176.648666"
+              class="id_SQL-05 id_SQL-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6467105"
+              d="M -635.472534,294.806335 L -385.806702,26.531534"
+              class="id_SQL-05 id_SQL-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7007991"
+              d="M -383.761749,492.696655 L -418.178894,410.130280"
+              class="id_SQL-06 id_SQL-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5464739"
+              d="M -400.652039,510.937164 L -532.096375,467.653503"
+              class="id_SQL-06 id_SQL-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6624767"
+              d="M -387.441315,494.537231 L -512.244873,282.841553"
+              class="id_SQL-06 id_SQL-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.54991096"
+              d="M -362.256531,492.119781 L -243.874863,158.843353"
+              class="id_SQL-06 id_SQL-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.9103595"
+              d="M -374.576019,490.485413 L -397.410339,196.504669"
+              class="id_SQL-06 id_SQL-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6393862"
+              d="M -345.166840,507.663757 L -7.318546,350.273712"
+              class="id_SQL-06 id_SQL-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="1.1142467"
+              d="M -461.268799,396.324127 L -535.135193,442.195099"
+              class="id_SQL-07 id_SQL-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7925983"
+              d="M -453.171417,350.448822 L -508.347626,280.180023"
+              class="id_SQL-07 id_SQL-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.8271233"
+              d="M -410.114075,350.399170 L -255.446548,152.486664"
+              class="id_SQL-07 id_SQL-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.55808496"
+              d="M -438.999359,343.786346 L -517.650757,-19.437334"
+              class="id_SQL-07 id_SQL-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6495838"
+              d="M -426.873352,343.318573 L -406.726105,196.231598"
+              class="id_SQL-07 id_SQL-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6237452"
+              d="M -396.857300,374.596100 L -10.706703,337.812012"
+              class="id_SQL-07 id_SQL-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.60868055"
+              d="M -425.091400,343.609772 L -366.659241,36.225754"
+              class="id_SQL-07 id_SQL-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.54587257"
+              d="M -399.305359,364.673157 L 254.281586,96.941658"
+              class="id_SQL-07 id_ALG-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6910919"
+              d="M -556.421021,428.210693 L -535.501953,287.377502"
+              class="id_SQL-08 id_SQL-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7225515"
+              d="M -539.686646,436.521149 L -258.885651,149.477158"
+              class="id_SQL-08 id_SQL-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5659213"
+              d="M -546.801941,431.347443 L -421.093140,191.636414"
+              class="id_SQL-08 id_SQL-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5986364"
+              d="M -531.227966,451.928101 L -10.059654,342.053741"
+              class="id_SQL-08 id_SQL-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5481616"
+              d="M -548.719055,430.426392 L -374.960754,33.654949"
+              class="id_SQL-08 id_SQL-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.66722596"
+              d="M -497.777039,237.928833 L -267.774780,136.639130"
+              class="id_SQL-09 id_SQL-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5568929"
+              d="M -529.526794,216.733368 L -524.509460,-18.777061"
+              class="id_SQL-09 id_SQL-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7316988"
+              d="M -502.099487,230.627945 L -435.474915,179.528793"
+              class="id_SQL-09 id_SQL-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6722257"
+              d="M -510.462006,222.770355 L -381.035950,30.317074"
+              class="id_SQL-09 id_SQL-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5744223"
+              d="M -500.544342,232.822983 L 6.236790,-98.132599"
+              class="id_SQL-09 id_ALG-02" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6269536"
+              d="M -494.777313,251.289368 L 211.821808,232.288483"
+              class="id_SQL-09 id_ALG-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.67222196"
+              d="M -265.822052,99.582092 L -498.331024,-33.581696"
+              class="id_SQL-10 id_SQL-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6332173"
+              d="M -270.523499,127.833588 L -357.878296,144.662369"
+              class="id_SQL-10 id_SQL-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.57263666"
+              d="M -198.448853,146.386414 L -2.070698,309.855957"
+              class="id_SQL-10 id_SQL-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7084257"
+              d="M -255.976608,88.024216 L -450.501190,-152.625580"
+              class="id_SQL-10 id_SQL-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.63975143"
+              d="M -260.060791,91.809845 L -331.246613,24.739395"
+              class="id_SQL-10 id_SQL-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.56914914"
+              d="M -199.306717,92.705490 L 10.019320,-93.181015"
+              class="id_SQL-10 id_ALG-02" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.58034724"
+              d="M -197.122589,95.383430 L 175.172638,-183.084244"
+              class="id_SQL-10 id_ALG-04" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.61379355"
+              d="M -189.069855,116.533768 L 68.700371,94.472328"
+              class="id_SQL-10 id_ALG-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.67982787"
+              d="M -203.674301,88.464912 L 159.903748,-346.135406"
+              class="id_SQL-10 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.67023927"
+              d="M -508.513123,-23.099699 L -423.607513,115.650497"
+              class="id_SQL-11 id_SQL-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.67413044"
+              d="M -495.543610,-40.219494 L -396.693237,-12.327765"
+              class="id_SQL-11 id_SQL-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5603523"
+              d="M -497.378052,-61.043003 L -46.986263,-279.021851"
+              class="id_SQL-11 id_ALG-03" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5776432"
+              d="M -495.096893,-54.413803 L 168.682770,-197.342361"
+              class="id_SQL-11 id_ALG-04" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6100436"
+              d="M -497.183441,-60.632843 L 148.533279,-360.946381"
+              class="id_SQL-11 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5571075"
+              d="M -360.550354,169.976242 L -7.864418,319.360565"
+              class="id_SQL-12 id_SQL-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.60896325"
+              d="M -409.474670,110.095016 L -461.647400,-147.380051"
+              class="id_SQL-12 id_SQL-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.71264803"
+              d="M -389.507629,110.707108 L -369.427917,35.593426"
+              class="id_SQL-12 id_SQL-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.575754"
+              d="M -357.116699,154.481308 L 367.683380,180.220703"
+              class="id_SQL-12 id_ALG-01" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5547299"
+              d="M -357.406830,158.190186 L 212.059235,227.227417"
+              class="id_SQL-12 id_ALG-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.57520795"
+              d="M -357.406189,147.675415 L 68.863388,96.050171"
+              class="id_SQL-12 id_ALG-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.55581766"
+              d="M -368.379089,123.614563 L 155.612976,-350.263794"
+              class="id_SQL-12 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.74083704"
+              d="M -1.545429,309.238464 L -330.203827,23.587168"
+              class="id_SQL-13 id_SQL-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5932654"
+              d="M 28.382904,296.166138 L 40.267914,-79.008774"
+              class="id_SQL-13 id_ALG-02" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.76865953"
+              d="M 54.696209,307.916016 L 262.421265,109.484055"
+              class="id_SQL-13 id_ALG-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5683457"
+              d="M 42.786488,299.495209 L 183.763199,-13.987972"
+              class="id_SQL-13 id_ALG-06" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7031707"
+              d="M 39.912586,298.340973 L 98.568840,133.158142"
+              class="id_SQL-13 id_ALG-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6151569"
+              d="M 55.965878,309.312927 L 419.988953,-5.424086"
+              class="id_SQL-13 id_ALG-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.83616465"
+              d="M 49.085835,303.085449 L 323.783997,-87.093155"
+              class="id_SQL-13 id_ALG-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6337847"
+              d="M 51.537422,304.964752 L 455.638397,-180.073608"
+              class="id_SQL-13 id_ALG-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.59618723"
+              d="M 60.698711,316.185730 L 453.416107,105.099831"
+              class="id_SQL-13 id_ALG-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6428903"
+              d="M -453.010712,-150.832993 L -380.020172,-34.603443"
+              class="id_SQL-14 id_SQL-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.55651206"
+              d="M -441.835083,-165.796906 L 451.095459,84.117065"
+              class="id_SQL-14 id_ALG-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5822649"
+              d="M -322.318573,-12.863323 L 1.119583,-109.174629"
+              class="id_SQL-15 id_ALG-02" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5484888"
+              d="M -329.931183,-26.896111 L -42.154076,-271.609650"
+              class="id_SQL-15 id_ALG-03" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5535957"
+              d="M -321.022949,3.113433 L 251.605484,76.567871"
+              class="id_SQL-15 id_ALG-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.59250826"
+              d="M -320.809540,-4.611486 L 165.668411,-39.863327"
+              class="id_SQL-15 id_ALG-06" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6183413"
+              d="M -321.426819,5.611827 L 69.373604,81.967949"
+              class="id_SQL-15 id_ALG-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.65608543"
+              d="M 374.112122,163.745575 L 73.679871,-93.740753"
+              class="id_ALG-01 id_ALG-02" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6564115"
+              d="M 382.630280,157.140488 L 220.757553,-172.129669"
+              class="id_ALG-01 id_ALG-04" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7487488"
+              d="M 375.190277,162.561172 L 320.453400,109.654526"
+              class="id_ALG-01 id_ALG-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5463912"
+              d="M 376.674652,161.139008 L 216.848602,-19.039085"
+              class="id_ALG-01 id_ALG-06" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.779851"
+              d="M 369.080627,189.757813 L 278.744019,220.341354"
+              class="id_ALG-01 id_ALG-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.83262676"
+              d="M 368.959015,172.952240 L 156.631195,104.477219"
+              class="id_ALG-01 id_ALG-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5982495"
+              d="M 390.250122,154.724075 L 352.978790,-80.316452"
+              class="id_ALG-01 id_ALG-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.59531087"
+              d="M 410.614594,159.827652 L 563.925476,-42.525108"
+              class="id_ALG-01 id_ALG-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5851331"
+              d="M 385.162170,156.053726 L 202.295715,-338.800049"
+              class="id_ALG-01 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7351219"
+              d="M 28.356678,-161.341492 L -4.583113,-261.068298"
+              class="id_ALG-02 id_ALG-03" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.78873354"
+              d="M 74.399330,-94.603157 L 260.279419,56.322601"
+              class="id_ALG-02 id_ALG-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.87630427"
+              d="M 79.217575,-102.000885 L 168.965485,-56.116905"
+              class="id_ALG-02 id_ALG-06" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7214704"
+              d="M 62.805069,-84.692368 L 228.933151,201.631729"
+              class="id_ALG-02 id_ALG-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.8156272"
+              d="M 55.209763,-81.238197 L 99.136467,47.891178"
+              class="id_ALG-02 id_ALG-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6421952"
+              d="M 82.702316,-111.458458 L 413.283875,-32.854679"
+              class="id_ALG-02 id_ALG-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.71863914"
+              d="M 83.847542,-121.017326 L 306.867493,-119.893219"
+              class="id_ALG-02 id_ALG-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5662671"
+              d="M 83.096191,-129.164856 L 444.867249,-198.349304"
+              class="id_ALG-02 id_ALG-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5640109"
+              d="M 83.632324,-116.966217 L 552.213257,-69.424316"
+              class="id_ALG-02 id_ALG-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.67600125"
+              d="M 62.402676,-157.998657 L 166.309006,-341.699463"
+              class="id_ALG-02 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.57064503"
+              d="M -4.420913,-261.122314 L 99.306839,47.833599"
+              class="id_ALG-03 id_ALG-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.68568856"
+              d="M 14.612866,-276.597748 L 416.684875,-41.334534"
+              class="id_ALG-03 id_ALG-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6555996"
+              d="M 15.932748,-279.077026 L 310.818481,-136.997223"
+              class="id_ALG-03 id_ALG-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6858532"
+              d="M 18.823906,-287.947968 L 444.821869,-209.934692"
+              class="id_ALG-03 id_ALG-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.55789274"
+              d="M 19.171173,-298.192688 L 453.057831,-347.587646"
+              class="id_ALG-03 id_ALG-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6452537"
+              d="M 16.695358,-307.708160 L 147.847717,-362.500153"
+              class="id_ALG-03 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6842317"
+              d="M 215.215500,-169.943893 L 279.841858,43.178623"
+              class="id_ALG-04 id_ALG-05" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.64030343"
+              d="M 208.048874,-168.530289 L 242.921051,197.144714"
+              class="id_ALG-04 id_ALG-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7943012"
+              d="M 193.780106,-169.984589 L 126.934975,47.478657"
+              class="id_ALG-04 id_ALG-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.67537683"
+              d="M 233.913834,-183.027679 L 418.651672,-44.292637"
+              class="id_ALG-04 id_ALG-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.69103265"
+              d="M 236.030685,-186.172440 L 312.556274,-140.217194"
+              class="id_ALG-04 id_ALG-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6027093"
+              d="M 241.268341,-204.959595 L 444.306976,-204.356689"
+              class="id_ALG-04 id_ALG-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6758224"
+              d="M 236.967148,-222.309616 L 455.803223,-338.749268"
+              class="id_ALG-04 id_ALG-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5947668"
+              d="M 239.017059,-192.411362 L 553.897705,-76.730301"
+              class="id_ALG-04 id_ALG-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7753905"
+              d="M 200.966202,-241.595856 L 191.632401,-336.347351"
+              class="id_ALG-04 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7729315"
+              d="M 266.999512,49.780090 L 215.176422,-17.657824"
+              class="id_ALG-05 id_ALG-06" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.8563846"
+              d="M 279.854218,120.200813 L 256.149017,198.465439"
+              class="id_ALG-05 id_ALG-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.9754533"
+              d="M 251.329132,83.707100 L 158.753006,88.358376"
+              class="id_ALG-05 id_ALG-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.8301321"
+              d="M 324.379639,58.460377 L 418.125854,-7.804403"
+              class="id_ALG-05 id_ALG-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.9915867"
+              d="M 302.159943,42.879387 L 336.192688,-81.243515"
+              class="id_ALG-05 id_ALG-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7392602"
+              d="M 313.317108,47.862209 L 458.736694,-177.797791"
+              class="id_ALG-05 id_ALG-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.60968"
+              d="M 331.701996,83.848099 L 450.091064,90.212791"
+              class="id_ALG-05 id_ALG-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6539764"
+              d="M 327.370361,63.411678 L 555.327820,-52.796345"
+              class="id_ALG-05 id_ALG-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.62105674"
+              d="M 282.651093,42.436378 L 196.880280,-337.195282"
+              class="id_ALG-05 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.70447487"
+              d="M 201.920059,-11.775301 L 240.027496,197.545349"
+              class="id_ALG-06 id_ALG-07" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.81881016"
+              d="M 180.100983,-15.941433 L 137.550217,52.319035"
+              class="id_ALG-06 id_ALG-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.56684124"
+              d="M 227.146713,-40.048794 L 412.511597,-27.740437"
+              class="id_ALG-06 id_ALG-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7202238"
+              d="M 223.781693,-56.224113 L 311.308441,-101.405251"
+              class="id_ALG-06 id_ALG-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.57150453"
+              d="M 223.050354,-57.558937 L 448.561646,-188.457550"
+              class="id_ALG-06 id_ALG-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.57349235"
+              d="M 195.580765,-72.892700 L 188.569290,-336.155914"
+              class="id_ALG-06 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="1.1206801"
+              d="M 222.620331,206.336960 L 144.614288,123.486313"
+              class="id_ALG-07 id_ALG-08" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7374366"
+              d="M 267.110413,204.092865 L 424.565063,-1.107784"
+              class="id_ALG-07 id_ALG-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7378929"
+              d="M 255.649536,198.318268 L 335.757202,-81.365585"
+              class="id_ALG-07 id_ALG-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5895798"
+              d="M 275.639893,213.644073 L 454.092102,106.287643"
+              class="id_ALG-07 id_ALG-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6073499"
+              d="M 271.905090,208.559097 L 559.601624,-46.528133"
+              class="id_ALG-07 id_ALG-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.63945276"
+              d="M 242.890656,197.147644 L 191.537323,-336.338074"
+              class="id_ALG-07 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.8489426"
+              d="M 156.239548,75.609138 L 414.207794,-15.381907"
+              class="id_ALG-08 id_ALG-09" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.9471011"
+              d="M 147.182892,60.383842 L 317.136658,-92.982849"
+              class="id_ALG-08 id_ALG-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.65795225"
+              d="M 148.672852,62.121586 L 451.377777,-184.382202"
+              class="id_ALG-08 id_ALG-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.65078515"
+              d="M 158.809662,90.760185 L 450.050476,91.643272"
+              class="id_ALG-08 id_ALG-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.73595047"
+              d="M 156.468567,76.274933 L 553.614014,-56.878654"
+              class="id_ALG-08 id_ALG-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6466307"
+              d="M 120.675323,46.032848 L 180.772720,-336.660034"
+              class="id_ALG-08 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="1.0254096"
+              d="M 421.211609,-47.284691 L 375.319916,-91.901360"
+              class="id_ALG-09 id_ALG-10" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6959638"
+              d="M 448.951080,-56.173267 L 470.176575,-173.283249"
+              class="id_ALG-09 id_ALG-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7538079"
+              d="M 473.151825,-34.420292 L 553.274719,-57.957844"
+              class="id_ALG-09 id_ALG-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.65026134"
+              d="M 425.248505,-50.777275 L 212.593567,-344.299072"
+              class="id_ALG-09 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.8018552"
+              d="M 380.080719,-141.543884 L 449.457336,-187.006409"
+              class="id_ALG-10 id_ALG-11" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.54787374"
+              d="M 366.415009,-154.364059 L 465.448456,-328.837250"
+              class="id_ALG-10 id_ALG-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.66369283"
+              d="M 367.797791,-85.842705 L 463.371460,67.750305"
+              class="id_ALG-10 id_ALG-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.70277256"
+              d="M 385.617676,-110.885185 L 552.800293,-73.017822"
+              class="id_ALG-10 id_ALG-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.6130652"
+              d="M 325.867584,-153.662872 L 209.878815,-342.485657"
+              class="id_ALG-10 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.80840963"
+              d="M 476.198944,-235.745239 L 477.361969,-325.609192"
+              class="id_ALG-11 id_ALG-12" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.63535374"
+              d="M 476.057495,-172.779648 L 478.053619,63.488060"
+              class="id_ALG-11 id_ALG-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7723217"
+              d="M 495.007935,-179.322998 L 563.732178,-90.128639"
+              class="id_ALG-11 id_ALG-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.81347674"
+              d="M 477.716858,-325.607147 L 478.253265,63.487076"
+              class="id_ALG-12 id_ALG-13" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.69750804"
+              d="M 486.229248,-327.127380 L 571.685059,-94.517616"
+              class="id_ALG-12 id_ALG-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5623664"
+              d="M 453.018585,-352.825043 L 230.114624,-374.822754"
+              class="id_ALG-12 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.7200352"
+              d="M 493.782043,68.113922 L 565.585510,-41.353809"
+              class="id_ALG-13 id_ALG-14" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.5608514"
+              d="M 463.447662,67.703049 L 209.973679,-342.544098"
+              class="id_ALG-13 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+        <path fill="none" stroke-width="0.59356713"
+              d="M 558.536377,-85.002686 L 221.048203,-352.397308"
+              class="id_ALG-14 id_ALG-15" stroke-opacity="0.54901963"
+              stroke="#d0d0d0"/>
+    </g>
+    <g id="nodes">
+        <circle fill-opacity="1.0" fill="#2a78d6" r="21.64684" cx="-110.83844"
+                class="id_PY-01" cy="-691.5678" stroke="#153c6b"
+                stroke-opacity="1.0" stroke-width="3.7646675"/>
+        <circle fill-opacity="1.0" fill="#2a78d6" r="34.08019" cx="-402.60443"
+                class="id_PY-02" cy="-565.4292" stroke="#153c6b"
+                stroke-opacity="1.0" stroke-width="5.926989"/>
+        <circle fill-opacity="1.0" fill="#2a78d6" r="28.121298" cx="-365.15405"
+                class="id_PY-03" cy="-314.19983" stroke="#153c6b"
+                stroke-opacity="1.0" stroke-width="4.8906603"/>
+        <circle fill-opacity="1.0" fill="#2a78d6" r="25.87338" cx="-121.034195"
+                class="id_PY-04" cy="-552.7296" stroke="#153c6b"
+                stroke-opacity="1.0" stroke-width="4.499718"/>
+        <circle fill-opacity="1.0" fill="#2a78d6" r="31.20773" cx="-174.324"
+                class="id_PY-05" cy="-339.59058" stroke="#153c6b"
+                stroke-opacity="1.0" stroke-width="5.427431"/>
+        <circle fill-opacity="1.0" fill="#2a78d6" r="44.16" cx="-226.60878"
+                class="id_PY-06" cy="-126.3028" stroke="#153c6b"
+                stroke-opacity="1.0" stroke-width="7.68"/>
+        <circle fill-opacity="1.0" fill="#2a78d6" r="24.06058" cx="-500.93503"
+                class="id_PY-07" cy="-451.30923" stroke="#153c6b"
+                stroke-opacity="1.0" stroke-width="4.1844482"/>
+        <circle fill-opacity="1.0" fill="#2a78d6" r="18.03436" cx="-111.29432"
+                class="id_PY-08" cy="-429.58163" stroke="#153c6b"
+                stroke-opacity="1.0" stroke-width="3.1364105"/>
+        <circle fill-opacity="1.0" fill="#2a78d6" r="20.40495" cx="-553.5906"
+                class="id_PY-09" cy="-705.2075" stroke="#153c6b"
+                stroke-opacity="1.0" stroke-width="3.5486867"/>
+        <circle fill-opacity="1.0" fill="#2a78d6" r="28.225939" cx="-553.98364"
+                class="id_PY-10" cy="-333.8064" stroke="#153c6b"
+                stroke-opacity="1.0" stroke-width="4.908859"/>
+        <circle fill-opacity="1.0" fill="#2a78d6" r="36.951416" cx="-293.92404"
+                class="id_PY-11" cy="-472.5157" stroke="#153c6b"
+                stroke-opacity="1.0" stroke-width="6.426333"/>
+        <circle fill-opacity="1.0" fill="#2a78d6" r="27.534992" cx="-290.11523"
+                class="id_PY-12" cy="-700.8505" stroke="#153c6b"
+                stroke-opacity="1.0" stroke-width="4.7886944"/>
+        <circle fill-opacity="1.0" fill="#2a78d6" r="19.269083" cx="-398.94397"
+                class="id_PY-13" cy="-812.2618" stroke="#153c6b"
+                stroke-opacity="1.0" stroke-width="3.351145"/>
+        <circle fill-opacity="1.0" fill="#2a78d6" r="16.56" cx="-688.72046"
+                class="id_PY-14" cy="-459.5674" stroke="#153c6b"
+                stroke-opacity="1.0" stroke-width="2.8799999"/>
+        <circle fill-opacity="1.0" fill="#2a78d6" r="25.726467" cx="8.572852"
+                class="id_PY-15" cy="-497.5066" stroke="#153c6b"
+                stroke-opacity="1.0" stroke-width="4.474168"/>
+        <circle fill-opacity="1.0" fill="#eda100" r="33.54197" cx="-276.20926"
+                class="id_SQL-01" cy="400.77847" stroke="#765000"
+                stroke-opacity="1.0" stroke-width="5.833386"/>
+        <circle fill-opacity="1.0" fill="#eda100" r="39.229214" cx="-141.07155"
+                class="id_SQL-02" cy="270.1679" stroke="#765000"
+                stroke-opacity="1.0" stroke-width="6.8224716"/>
+        <circle fill-opacity="1.0" fill="#eda100" r="34.599186" cx="-596.73376"
+                class="id_SQL-03" cy="94.80215" stroke="#765000"
+                stroke-opacity="1.0" stroke-width="6.0172496"/>
+        <circle fill-opacity="1.0" fill="#eda100" r="25.653152" cx="-492.34622"
+                class="id_SQL-04" cy="565.8086" stroke="#765000"
+                stroke-opacity="1.0" stroke-width="4.4614177"/>
+        <circle fill-opacity="1.0" fill="#eda100" r="30.732277" cx="-658.22986"
+                class="id_SQL-05" cy="319.25986" stroke="#765000"
+                stroke-opacity="1.0" stroke-width="5.3447437"/>
+        <circle fill-opacity="1.0" fill="#eda100" r="27.499119" cx="-372.26132"
+                class="id_SQL-06" cy="520.286" stroke="#765000"
+                stroke-opacity="1.0" stroke-width="4.7824554"/>
+        <circle fill-opacity="1.0" fill="#eda100" r="32.118195" cx="-431.61105"
+                class="id_SQL-07" cy="377.90668" stroke="#765000"
+                stroke-opacity="1.0" stroke-width="5.5857725"/>
+        <circle fill-opacity="1.0" fill="#eda100" r="27.872225" cx="-560.87225"
+                class="id_SQL-08" cy="458.1778" stroke="#765000"
+                stroke-opacity="1.0" stroke-width="4.8473434"/>
+        <circle fill-opacity="1.0" fill="#eda100" r="32.67733" cx="-530.2833"
+                class="id_SQL-09" cy="252.24414" stroke="#765000"
+                stroke-opacity="1.0" stroke-width="5.683014"/>
+        <circle fill-opacity="1.0" fill="#eda100" r="37.879627" cx="-230.0934"
+                class="id_SQL-10" cy="120.04479" stroke="#765000"
+                stroke-opacity="1.0" stroke-width="6.587761"/>
+        <circle fill-opacity="1.0" fill="#eda100" r="27.089575" cx="-523.8823"
+                class="id_SQL-11" cy="-48.215572" stroke="#765000"
+                stroke-opacity="1.0" stroke-width="4.7112303"/>
+        <circle fill-opacity="1.0" fill="#eda100" r="40.20927" cx="-400.7949"
+                class="id_SQL-12" cy="152.93019" stroke="#765000"
+                stroke-opacity="1.0" stroke-width="6.9929166"/>
+        <circle fill-opacity="1.0" fill="#eda100" r="35.011654" cx="27.177944"
+                class="id_SQL-13" cy="334.2032" stroke="#765000"
+                stroke-opacity="1.0" stroke-width="6.088983"/>
+        <circle fill-opacity="1.0" fill="#eda100" r="23.845348" cx="-466.79477"
+                class="id_SQL-14" cy="-172.78264" stroke="#765000"
+                stroke-opacity="1.0" stroke-width="4.147017"/>
+        <circle fill-opacity="1.0" fill="#eda100" r="35.622387" cx="-359.42825"
+                class="id_SQL-15" cy="-1.8130424" stroke="#765000"
+                stroke-opacity="1.0" stroke-width="6.1951976"/>
+        <circle fill-opacity="1.0" fill="#008300" r="24.635223" cx="394.44394"
+                class="id_ALG-01" cy="181.17104" stroke="#004100"
+                stroke-opacity="1.0" stroke-width="4.2843866"/>
+        <circle fill-opacity="1.0" fill="#008300" r="38.863235" cx="41.60543"
+                class="id_ALG-02" cy="-121.23024" stroke="#004100"
+                stroke-opacity="1.0" stroke-width="6.758824"/>
+        <circle fill-opacity="1.0" fill="#2a78d6" r="32.14062" cx="-15.540078"
+                class="id_ALG-03" cy="-294.24106" stroke="#153c6b"
+                stroke-opacity="1.0" stroke-width="5.5896735"/>
+        <circle fill-opacity="1.0" fill="#008300" r="33.767746" cx="204.56444"
+                class="id_ALG-04" cy="-205.06859" stroke="#004100"
+                stroke-opacity="1.0" stroke-width="5.872651"/>
+        <circle fill-opacity="1.0" fill="#008300" r="37.021526" cx="291.51923"
+                class="id_ALG-05" cy="81.68784" stroke="#004100"
+                stroke-opacity="1.0" stroke-width="6.4385266"/>
+        <circle fill-opacity="1.0" fill="#008300" r="28.348234" cx="196.40112"
+                class="id_ALG-06" cy="-42.090324" stroke="#004100"
+                stroke-opacity="1.0" stroke-width="4.9301276"/>
+        <circle fill-opacity="1.0" fill="#008300" r="31.624987" cx="246.18437"
+                class="id_ALG-07" cy="231.36446" stroke="#004100"
+                stroke-opacity="1.0" stroke-width="5.4999976"/>
+        <circle fill-opacity="1.0" fill="#008300" r="41.525997" cx="113.67291"
+                class="id_ALG-08" cy="90.62332" stroke="#004100"
+                stroke-opacity="1.0" stroke-width="7.221912"/>
+        <circle fill-opacity="1.0" fill="#008300" r="28.503645" cx="443.42575"
+                class="id_ALG-09" cy="-25.687716" stroke="#004100"
+                stroke-opacity="1.0" stroke-width="4.9571557"/>
+        <circle fill-opacity="1.0" fill="#008300" r="36.678394" cx="346.7348"
+                class="id_ALG-10" cy="-119.692276" stroke="#004100"
+                stroke-opacity="1.0" stroke-width="6.3788514"/>
+        <circle fill-opacity="1.0" fill="#008300" r="28.965897" cx="475.7915"
+                class="id_ALG-11" cy="-204.2632" stroke="#004100"
+                stroke-opacity="1.0" stroke-width="5.037547"/>
+        <circle fill-opacity="1.0" fill="#008300" r="22.801182" cx="477.68268"
+                class="id_ALG-12" cy="-350.39102" stroke="#004100"
+                stroke-opacity="1.0" stroke-width="3.9654229"/>
+        <circle fill-opacity="1.0" fill="#008300" r="25.982506" cx="478.2922"
+                class="id_ALG-13" cy="91.728905" stroke="#004100"
+                stroke-opacity="1.0" stroke-width="4.5186963"/>
+        <circle fill-opacity="1.0" fill="#008300" r="27.557968" cx="582.0146"
+                class="id_ALG-14" cy="-66.400696" stroke="#004100"
+                stroke-opacity="1.0" stroke-width="4.79269"/>
+        <circle fill-opacity="1.0" fill="#008300" r="39.463142" cx="187.42728"
+                class="id_ALG-15" cy="-379.03543" stroke="#004100"
+                stroke-opacity="1.0" stroke-width="6.863155"/>
+    </g>
+    <g id="node-labels-outline">
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_PY-02" x="-402.60443" stroke-linejoin="round"
+              y="-560.1418" font-size="16">
+            PY-02: Изменяемые и неизменяемые типы
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_PY-05" x="-174.324" stroke-linejoin="round"
+              y="-334.30316" font-size="16">
+            PY-05: Хешируемость ключей словаря
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_PY-06" x="-226.60878" stroke-linejoin="round"
+              y="-121.01538" font-size="16">
+            PY-06: Списковые включения
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_PY-07" x="-500.93503" stroke-linejoin="round"
+              y="-446.02182" font-size="16">
+            PY-07: Упаковка аргументов *args и **kwargs
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_PY-08" x="-111.29432" stroke-linejoin="round"
+              y="-424.29422" font-size="16">
+            PY-08: Блоки try/except/else/finally
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_PY-09" x="-553.5906" stroke-linejoin="round"
+              y="-699.9201" font-size="16">
+            PY-09: Протокол итератора
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_PY-10" x="-553.98364" stroke-linejoin="round"
+              y="-328.51898" font-size="16">
+            PY-10: Генераторы и yield
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_PY-11" x="-293.92404" stroke-linejoin="round"
+              y="-467.22827" font-size="16">
+            PY-11: Замыкания и nonlocal
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_PY-12" x="-290.11523" stroke-linejoin="round"
+              y="-695.5631" font-size="16">
+            PY-12: Декораторы и functools.wraps
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_PY-13" x="-398.94397" stroke-linejoin="round"
+              y="-806.97437" font-size="16">
+            PY-13: Менеджеры контекста with
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_PY-15" x="8.572852" stroke-linejoin="round"
+              y="-492.21918" font-size="16">
+            PY-15: Поверхностное и глубокое копирование
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_SQL-01" x="-276.20926" stroke-linejoin="round"
+              y="406.0659" font-size="16">
+            SQL-01: Фильтрация строк WHERE
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_SQL-02" x="-141.07155" stroke-linejoin="round"
+              y="275.45532" font-size="16">
+            SQL-02: Сортировка и ограничение ORDER BY и LIMIT
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_SQL-03" x="-596.73376" stroke-linejoin="round"
+              y="100.08957" font-size="16">
+            SQL-03: Первичный и внешний ключи
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_SQL-04" x="-492.34622" stroke-linejoin="round"
+              y="571.096" font-size="16">
+            SQL-04: Трёхзначная логика и NULL
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_SQL-05" x="-658.22986" stroke-linejoin="round"
+              y="324.54727" font-size="16">
+            SQL-05: Агрегатные функции и COUNT
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_SQL-06" x="-372.26132" stroke-linejoin="round"
+              y="525.5734" font-size="16">
+            SQL-06: Группировка GROUP BY и HAVING
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_SQL-07" x="-431.61105" stroke-linejoin="round"
+              y="383.1941" font-size="16">
+            SQL-07: Внутреннее соединение INNER JOIN
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_SQL-08" x="-560.87225" stroke-linejoin="round"
+              y="463.4652" font-size="16">
+            SQL-08: Внешнее соединение LEFT JOIN
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_SQL-10" x="-230.0934" stroke-linejoin="round"
+              y="125.332214" font-size="16">
+            SQL-10: Коррелированные подзапросы
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_SQL-11" x="-523.8823" stroke-linejoin="round"
+              y="-42.92815" font-size="16">
+            SQL-11: Обобщённые табличные выражения CTE
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_SQL-12" x="-400.7949" stroke-linejoin="round"
+              y="158.21762" font-size="16">
+            SQL-12: Оконные функции OVER и PARTITION BY
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_SQL-13" x="27.177944" stroke-linejoin="round"
+              y="339.4906" font-size="16">
+            SQL-13: B-tree индексы и порядок столбцов
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_SQL-14" x="-466.79477" stroke-linejoin="round"
+              y="-167.49521" font-size="16">
+            SQL-14: Изоляция транзакций в ACID
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_SQL-15" x="-359.42825" stroke-linejoin="round"
+              y="3.4743798" font-size="16">
+            SQL-15: Анализ плана выполнения EXPLAIN
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_ALG-01" x="394.44394" stroke-linejoin="round"
+              y="186.45847" font-size="16">
+            ALG-01: Асимптотическая сложность Big-O
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_ALG-03" x="-15.540078" stroke-linejoin="round"
+              y="-288.95364" font-size="16">
+            ALG-03: Стек и очередь
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_ALG-04" x="204.56444" stroke-linejoin="round"
+              y="-199.78116" font-size="16">
+            ALG-04: Рекурсия и базовый случай
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_ALG-08" x="113.67291" stroke-linejoin="round"
+              y="95.91074" font-size="16">
+            ALG-08: Быстрая сортировка Quick Sort
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_ALG-09" x="443.42575" stroke-linejoin="round"
+              y="-20.400293" font-size="16">
+            ALG-09: Двоичная куча Binary Heap
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_ALG-10" x="346.7348" stroke-linejoin="round"
+              y="-114.404854" font-size="16">
+            ALG-10: Двоичное дерево поиска BST
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_ALG-12" x="477.68268" stroke-linejoin="round"
+              y="-345.1036" font-size="16">
+            ALG-12: Поиск в глубину DFS и циклы
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_ALG-13" x="478.2922" stroke-linejoin="round"
+              y="97.01633" font-size="16">
+            ALG-13: Топологическая сортировка DAG
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_ALG-14" x="582.0146" stroke-linejoin="round"
+              y="-61.113274" font-size="16">
+            ALG-14: Алгоритм Дейкстры
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.25" font-family="Arial"
+              class="id_ALG-15" x="187.42728" stroke-linejoin="round"
+              y="-373.74802" font-size="16">
+            ALG-15: Динамическое программирование
+        </text>
+    </g>
+    <g id="node-labels">
+        <text font-size="16" x="-402.60443" y="-560.1418" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-02" font-weight="bold">
+            PY-02: Изменяемые и неизменяемые типы
+        </text>
+        <text font-size="16" x="-174.324" y="-334.30316" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-05" font-weight="bold">
+            PY-05: Хешируемость ключей словаря
+        </text>
+        <text font-size="16" x="-226.60878" y="-121.01538" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-06" font-weight="bold">
+            PY-06: Списковые включения
+        </text>
+        <text font-size="16" x="-500.93503" y="-446.02182" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-07" font-weight="bold">
+            PY-07: Упаковка аргументов *args и **kwargs
+        </text>
+        <text font-size="16" x="-111.29432" y="-424.29422" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-08" font-weight="bold">
+            PY-08: Блоки try/except/else/finally
+        </text>
+        <text font-size="16" x="-553.5906" y="-699.9201" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-09" font-weight="bold">
+            PY-09: Протокол итератора
+        </text>
+        <text font-size="16" x="-553.98364" y="-328.51898" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-10" font-weight="bold">
+            PY-10: Генераторы и yield
+        </text>
+        <text font-size="16" x="-293.92404" y="-467.22827" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-11" font-weight="bold">
+            PY-11: Замыкания и nonlocal
+        </text>
+        <text font-size="16" x="-290.11523" y="-695.5631" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-12" font-weight="bold">
+            PY-12: Декораторы и functools.wraps
+        </text>
+        <text font-size="16" x="-398.94397" y="-806.97437" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-13" font-weight="bold">
+            PY-13: Менеджеры контекста with
+        </text>
+        <text font-size="16" x="8.572852" y="-492.21918" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-15" font-weight="bold">
+            PY-15: Поверхностное и глубокое копирование
+        </text>
+        <text font-size="16" x="-276.20926" y="406.0659" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_SQL-01" font-weight="bold">
+            SQL-01: Фильтрация строк WHERE
+        </text>
+        <text font-size="16" x="-141.07155" y="275.45532" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_SQL-02" font-weight="bold">
+            SQL-02: Сортировка и ограничение ORDER BY и LIMIT
+        </text>
+        <text font-size="16" x="-596.73376" y="100.08957" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_SQL-03" font-weight="bold">
+            SQL-03: Первичный и внешний ключи
+        </text>
+        <text font-size="16" x="-492.34622" y="571.096" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_SQL-04" font-weight="bold">
+            SQL-04: Трёхзначная логика и NULL
+        </text>
+        <text font-size="16" x="-658.22986" y="324.54727" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_SQL-05" font-weight="bold">
+            SQL-05: Агрегатные функции и COUNT
+        </text>
+        <text font-size="16" x="-372.26132" y="525.5734" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_SQL-06" font-weight="bold">
+            SQL-06: Группировка GROUP BY и HAVING
+        </text>
+        <text font-size="16" x="-431.61105" y="383.1941" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_SQL-07" font-weight="bold">
+            SQL-07: Внутреннее соединение INNER JOIN
+        </text>
+        <text font-size="16" x="-560.87225" y="463.4652" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_SQL-08" font-weight="bold">
+            SQL-08: Внешнее соединение LEFT JOIN
+        </text>
+        <text font-size="16" x="-230.0934" y="125.332214" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_SQL-10" font-weight="bold">
+            SQL-10: Коррелированные подзапросы
+        </text>
+        <text font-size="16" x="-523.8823" y="-42.92815" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_SQL-11" font-weight="bold">
+            SQL-11: Обобщённые табличные выражения CTE
+        </text>
+        <text font-size="16" x="-400.7949" y="158.21762" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_SQL-12" font-weight="bold">
+            SQL-12: Оконные функции OVER и PARTITION BY
+        </text>
+        <text font-size="16" x="27.177944" y="339.4906" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_SQL-13" font-weight="bold">
+            SQL-13: B-tree индексы и порядок столбцов
+        </text>
+        <text font-size="16" x="-466.79477" y="-167.49521" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_SQL-14" font-weight="bold">
+            SQL-14: Изоляция транзакций в ACID
+        </text>
+        <text font-size="16" x="-359.42825" y="3.4743798" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_SQL-15" font-weight="bold">
+            SQL-15: Анализ плана выполнения EXPLAIN
+        </text>
+        <text font-size="16" x="394.44394" y="186.45847" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_ALG-01" font-weight="bold">
+            ALG-01: Асимптотическая сложность Big-O
+        </text>
+        <text font-size="16" x="-15.540078" y="-288.95364" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_ALG-03" font-weight="bold">
+            ALG-03: Стек и очередь
+        </text>
+        <text font-size="16" x="204.56444" y="-199.78116" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_ALG-04" font-weight="bold">
+            ALG-04: Рекурсия и базовый случай
+        </text>
+        <text font-size="16" x="113.67291" y="95.91074" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_ALG-08" font-weight="bold">
+            ALG-08: Быстрая сортировка Quick Sort
+        </text>
+        <text font-size="16" x="443.42575" y="-20.400293" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_ALG-09" font-weight="bold">
+            ALG-09: Двоичная куча Binary Heap
+        </text>
+        <text font-size="16" x="346.7348" y="-114.404854" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_ALG-10" font-weight="bold">
+            ALG-10: Двоичное дерево поиска BST
+        </text>
+        <text font-size="16" x="477.68268" y="-345.1036" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_ALG-12" font-weight="bold">
+            ALG-12: Поиск в глубину DFS и циклы
+        </text>
+        <text font-size="16" x="478.2922" y="97.01633" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_ALG-13" font-weight="bold">
+            ALG-13: Топологическая сортировка DAG
+        </text>
+        <text font-size="16" x="582.0146" y="-61.113274" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_ALG-14" font-weight="bold">
+            ALG-14: Алгоритм Дейкстры
+        </text>
+        <text font-size="16" x="187.42728" y="-373.74802" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_ALG-15" font-weight="bold">
+            ALG-15: Динамическое программирование
+        </text>
+    </g>
+</svg>

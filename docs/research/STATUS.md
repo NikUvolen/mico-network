@@ -4,26 +4,31 @@
 
 ## Текущий этап
 
-- **Этап:** P1.2 — Интеграция внешнего научного датасета (**завершён**).
-- **Следующий этап:** P2 — Построение графов и базовый сетевой анализ (ожидает согласования исследователем; **не начинать автоматически**, платные API-запросы не запускать до отдельного подтверждения).
+- **Этап:** P2–P4 — Векторные представления, семантические графы и сетевой анализ (**завершены**).
+- **Следующий этап:** P5 — Извлечение направленных учебных предпосылок с помощью LLM и контролируемая симуляция диагностики пробелов (ожидает согласования; **не начинать автоматически**).
 - **Дата обновления:** 2026-12-10
 - **Контрольный коммит P0:** `e95b3b290b6c49d3ea78c977f5c42b958b9c13bc`
 - **Контрольный коммит P1:** `3b0fc397479dcf13471d8e9aa8e9b37f9f120194`
+- **Контрольный коммит P1.2:** `5c0d050caad57f34af985f2f5e69c59cb93c198b`
+- **Контрольный коммит P2:** `ba7e4748be130bec1fa348d61a1f4db290a4da4b`
+- **Контрольный коммит P3:** `eafad80193bc958e01813238e3de7d4c59145dc3`
 
-## Состояние этапа P1.2
+## Состояние этапов P2–P4
 
-- **Внешний научный benchmark (`data/external/al-cpl/` и `data/processed/al_cpl/`):**
-  - Выбран **AL-CPL Dataset** (`harrylclc/AL-CPL-dataset`, commit `11397eaa3ea01c5e06fefcfc1c02a84f21164081`, лицензия `CC BY-NC-SA 4.0`).
-  - LectureBank (`Yale-LILY/LectureBank`, commit `b237565...`) отклонён как основной эталон из-за отсутствия файла лицензии в репозитории, 6 циклов / 12 двунаправленных рёбер (`is_DAG=False`), 410 дубликатов, 4 противоречий и 829 строк с несуществующими ID `210..211`.
-  - Импорт выполнен скриптом `src/mico_network/import_alcpl.py` без изменения исходных меток; зафиксированы SHA-256 контрольные суммы (`data/external/al-cpl/checksums.sha256`, `METADATA.json`).
-  - Основной домен для быстрого эксперимента — `data_mining` (120 понятий, 826 пар: 292 `positive` [112 прямых, 180 транзитивных] и 534 `negative` [292 обратных, 242 независимых]; `is_DAG=True`, 0 дубликатов/петель/противоречий).
-  - Сформированы сплиты (`seed=42`, без пересечения по неупорядоченным парам `{A, B}`): `data_mining_dev_fast.csv` (120 пар), `data_mining_eval_fast.csv` (238 пар), `data_mining_dev_full.csv` (251 пара), `data_mining_eval_full.csv` (575 пар).
-- **Прикладной датасет MICO (`data/raw/cards.csv` + `data/reference/`):** сохранён полностью без удаления артефактов P1 (45 русскоязычных карточек, предварительная разметка `preliminary_agent`).
-- **Модели для P2–P3 (Cloud.ru API и локальные):**
-  - `TF-IDF` (локально), `intfloat/multilingual-e5-small` (локально);
-  - `Qwen/Qwen3-Embedding-0.6B` (`0,854 ₽` / 1M входных), `openai/gpt-oss-120b` (`15,86 ₽` / 1M входных, `61,00 ₽` / 1M выходных), `deepseek-ai/DeepSeek-V4-Pro` (`183,00 ₽` / 1M входных, `732,00 ₽` / 1M выходных).
-  - Сравнение и оценка стоимости зафиксированы в `docs/references/external-benchmarks.md`.
-- **Тесты (`uv run pytest -v`):** 10 passed (`test_smoke.py`, `test_dataset.py`, `test_external_alcpl.py`).
+- **P2 (Векторизация — `experiments/run_p2.py`):**
+  - Реализованы и проверены `TF-IDF`, `intfloat/multilingual-e5-small` (локально, префикс `query: `, L2-нормирование) и `Qwen/Qwen3-Embedding-0.6B` (Cloud.ru API, L2-нормирование).
+  - Матрицы сходства сохранены в `outputs/metrics/similarity/` и `outputs/embeddings/` (отдельно для MICO 45×45 и AL-CPL Data Mining 120×120); проверены симметричность, диагональ 1.0, отсутствие NaN/Inf.
+  - Фактические расходы Cloud.ru API (smoke + MICO + AL-CPL): `0.003875 ₽` (лимит этапа — `5.00 ₽`; запросы к GPT-OSS и DeepSeek не выполнялись).
+- **P3 (Семантические графы — `experiments/run_p3.py`):**
+  - Зафиксированы сплиты MICO (`semantic_dev.csv`: 21 пара, `semantic_eval.csv`: 30 пар) и контрольные суммы (`data/processed/input_checksums.json`).
+  - Построены графы `threshold`, `union_knn`, `mutual_knn`, `hybrid_knn_threshold` (параметры подобраны только на `semantic_dev`).
+  - На `semantic_eval` (предварительная разметка): лучший результат `Qwen3-Embedding-0.6B` `union_knn (k=5)` и `hybrid (k=5, tau=0.34)` (`eval_f1 = 0.9302`, `Precision = 0.9524`, `Recall = 0.9091`; у `hybrid` меньше рёбер: 147 против 151 и против 320 у `threshold`).
+  - На AL-CPL Data Mining выполнен отдельный анализ сходства относительно учебных предпосылок: ROC-AUC (`all_positive` vs `independent_negative`) составил `0.5138` (TF-IDF), `0.4685` (E5), `0.4824` (Qwen3), при этом прямые предпосылки имеют более высокое среднее сходство, чем транзитивные (`+0.1368` на Qwen3).
+- **P4 (Сетевой анализ и визуализация Gephi — `experiments/run_p4.py` + Gephi MCP):**
+  - Рассчитаны все сетевые метрики (`p4_mico_network_metrics.csv`, `p4_alcpl_semantic_network_metrics.csv`, `p4_alcpl_reference_dag_metrics.json`, `p4_top_central_nodes.json`). Кратчайшие пути для betweenness рассчитывались по топологии (`weight=None`), без использования сходства как расстояния.
+  - Louvain (5 `seed` = 42..46): на MICO `Qwen3-Embedding-0.6B threshold` достиг `ARI = 0.9325`, `NMI = 0.9250`, устойчивость `1.0000`; `Qwen3 hybrid` — `ARI = 0.8129`, `NMI = 0.8411`. В Gephi `gephi_community_stability` на `qwen3_hybrid` дал `mean_stability = 0.8007` (5 устойчивых ядер, 86.7% узлов).
+  - Построены и визуально проверены проекты Gephi (`p4_mico_networks.gephi`, `p4_alcpl_dag.gephi`), экспортированы PNG и SVG в `outputs/figures/` (включая транзитивно редуцированный эталонный DAG AL-CPL из всех 120 вершин и 112 рёбер).
+- **Тесты (`uv run pytest -v`):** см. актуальный статус (16 тестов: `test_smoke.py`, `test_dataset.py`, `test_external_alcpl.py`, `test_p2_p4.py`).
 
 ## Состояние окружения
 
@@ -72,13 +77,15 @@
 ```bash
 uv sync
 uv run python -m mico_network.import_alcpl
+uv run python experiments/run_p2.py
+uv run python experiments/run_p3.py
+uv run python experiments/run_p4.py
 uv run pytest -v
 ```
 
 ## Ограничения и заметки для следующего агента
 
-- Не начинать этап P2 (реализацию embeddings, сетевых алгоритмов и симуляции) до утверждения исследователем методологии и ручной проверки разметки в `data/reference/`.
-- До отдельного согласования не запускать платные запросы Cloud.ru API; ключи передавать только через переменные окружения (`CLOUDRU_API_KEY`), с кэшированием (`outputs/cache/`), лимитом `max_tokens` и учётом бюджета.
+- Не начинать этап P5 (LLM-извлечение предпосылок и симуляцию диагностики пробелов) без отдельного согласования с пользователем.
+- Никогда не выводить содержимое `.env` / `CLOUDRU_API_KEY`; запросы к GPT-OSS и DeepSeek разрешены только на следующем этапе P5 с контролем бюджета.
 - Метаданные `topic` и `difficulty` не должны автоматически попадать во входной текст моделей семантического анализа.
-- Не скачивать крупные веса моделей без предварительного обоснования.
 - При работе с Gephi MCP всегда проверять `gephi_health_check` и `gephi_get_project_info`, чтобы не затронуть пользовательские проекты.

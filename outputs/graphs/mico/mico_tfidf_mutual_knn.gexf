@@ -8,6 +8,9 @@
       <attribute id="0" title="concept" type="string" />
       <attribute id="1" title="topic" type="string" />
       <attribute id="2" title="difficulty" type="string" />
+      <attribute id="3" title="louvain_community" type="string" />
+      <attribute id="4" title="pagerank" type="double" />
+      <attribute id="5" title="betweenness" type="double" />
     </attributes>
     <nodes>
       <node id="PY-01" label="PY-01: Динамическая типизация">
@@ -15,6 +18,9 @@
           <attvalue for="0" value="Динамическая типизация" />
           <attvalue for="1" value="Python" />
           <attvalue for="2" value="basic" />
+          <attvalue for="3" value="C2" />
+          <attvalue for="4" value="0.021183558427774148" />
+          <attvalue for="5" value="0.07788188438294144" />
         </attvalues>
       </node>
       <node id="PY-02" label="PY-02: Изменяемые и неизменяемые типы">
@@ -22,6 +28,9 @@
           <attvalue for="0" value="Изменяемые и неизменяемые типы" />
           <attvalue for="1" value="Python" />
           <attvalue for="2" value="basic" />
+          <attvalue for="3" value="C2" />
+          <attvalue for="4" value="0.02442609227468284" />
+          <attvalue for="5" value="0.041756472913978195" />
         </attvalues>
       </node>
       <node id="PY-03" label="PY-03: Срезы последовательностей">
@@ -29,6 +38,9 @@
           <attvalue for="0" value="Срезы последовательностей" />
           <attvalue for="1" value="Python" />
           <attvalue for="2" value="basic" />
+          <attvalue for="3" value="C3" />
+          <attvalue for="4" value="0.00569488492649756" />
+          <attvalue for="5" value="0.0" />
         </attvalues>
       </node>
       <node id="PY-04" label="PY-04: Область видимости LEGB">
@@ -36,6 +48,9 @@
           <attvalue for="0" value="Область видимости LEGB" />
           <attvalue for="1" value="Python" />
           <attvalue for="2" value="basic" />
+          <attvalue for="3" value="C2" />
+          <attvalue for="4" value="0.019136403018142078" />
+          <attvalue for="5" value="0.038979114613364084" />
         </attvalues>
       </node>
       <node id="PY-05" label="PY-05: Хешируемость ключей словаря">
@@ -43,6 +58,9 @@
           <attvalue for="0" value="Хешируемость ключей словаря" />
           <attvalue for="1" value="Python" />
           <attvalue for="2" value="basic" />
+          <attvalue for="3" value="C0" />
+          <attvalue for="4" value="0.026931342516864618" />
+          <attvalue for="5" value="0.09018619388598247" />
         </attvalues>
       </node>
       <node id="PY-06" label="PY-06: Списковые включения">
@@ -50,6 +68,9 @@
           <attvalue for="0" value="Списковые включения" />
           <attvalue for="1" value="Python" />
           <attvalue for="2" value="intermediate" />
+          <attvalue for="3" value="C1" />
+          <attvalue for="4" value="0.009239705786586394" />
+          <attvalue for="5" value="0.005746417665022316" />
         </attvalues>
       </node>
       <node id="PY-07" label="PY-07: Упаковка аргументов *args и **kwargs">
@@ -57,6 +78,9 @@
           <attvalue for="0" value="Упаковка аргументов *args и **kwargs" />
           <attvalue for="1" value="Python" />
           <attvalue for="2" value="intermediate" />
+          <attvalue for="3" value="C4" />
+          <attvalue for="4" value="0.0034642032332563516" />
+          <attvalue for="5" value="0.0" />
         </attvalues>
       </node>
       <node id="PY-08" label="PY-08: Блоки try/except/else/finally">
@@ -64,6 +88,9 @@
           <attvalue for="0" value="Блоки try/except/else/finally" />
           <attvalue for="1" value="Python" />
           <attvalue for="2" value="intermediate" />
+          <attvalue for="3" value="C0" />
+          <attvalue for="4" value="0.007154537013246863" />
+          <attvalue for="5" value="0.0" />
         </attvalues>
       </node>
       <node id="PY-09" label="PY-09: Протокол итератора">
@@ -71,6 +98,9 @@
           <attvalue for="0" value="Протокол итератора" />
           <attvalue for="1" value="Python" />
           <attvalue for="2" value="intermediate" />
+          <attvalue for="3" value="C1" />
+          <attvalue for="4" value="0.0163897186146933" />
+          <attvalue for="5" value="0.01554883629407942" />
         </attvalues>
       </node>
       <node id="PY-10" label="PY-10: Генераторы и yield">
@@ -78,6 +108,9 @@
           <attvalue for="0" value="Генераторы и yield" />
           <attvalue for="1" value="Python" />
           <attvalue for="2" value="intermediate" />
+          <attvalue for="3" value="C5" />
+          <attvalue for="4" value="0.024719950419837565" />
+          <attvalue for="5" value="0.04338838575096504" />
         </attvalues>
       </node>
       <node id="PY-11" label="PY-11: Замыкания и nonlocal">
@@ -85,6 +118,9 @@
           <attvalue for="0" value="Замыкания и nonlocal" />
           <attvalue for="1" value="Python" />
           <attvalue for="2" value="advanced" />
+          <attvalue for="3" value="C2" />
+          <attvalue for="4" value="0.020379468552143405" />
+          <attvalue for="5" value="0.05560814273816389" />
         </attvalues>
       </node>
       <node id="PY-12" label="PY-12: Декораторы и functools.wraps">
@@ -92,6 +128,9 @@
           <attvalue for="0" value="Декораторы и functools.wraps" />
           <attvalue for="1" value="Python" />
           <attvalue for="2" value="advanced" />
+          <attvalue for="3" value="C2" />
+          <attvalue for="4" value="0.008203244410780314" />
+          <attvalue for="5" value="0.0" />
         </attvalues>
       </node>
       <node id="PY-13" label="PY-13: Менеджеры контекста with">
@@ -99,6 +138,9 @@
           <attvalue for="0" value="Менеджеры контекста with" />
           <attvalue for="1" value="Python" />
           <attvalue for="2" value="advanced" />
+          <attvalue for="3" value="C1" />
+          <attvalue for="4" value="0.02406347776578847" />
+          <attvalue for="5" value="0.07468247925436086" />
         </attvalues>
       </node>
       <node id="PY-14" label="PY-14: Глобальная блокировка интерпретатора GIL">
@@ -106,6 +148,9 @@
           <attvalue for="0" value="Глобальная блокировка интерпретатора GIL" />
           <attvalue for="1" value="Python" />
           <attvalue for="2" value="advanced" />
+          <attvalue for="3" value="C5" />
+          <attvalue for="4" value="0.01023418382358807" />
+          <attvalue for="5" value="0.015697674418604653" />
         </attvalues>
       </node>
       <node id="PY-15" label="PY-15: Поверхностное и глубокое копирование">
@@ -113,6 +158,9 @@
           <attvalue for="0" value="Поверхностное и глубокое копирование" />
           <attvalue for="1" value="Python" />
           <attvalue for="2" value="advanced" />
+          <attvalue for="3" value="C2" />
+          <attvalue for="4" value="0.0252948655683314" />
+          <attvalue for="5" value="0.03014580263523182" />
         </attvalues>
       </node>
       <node id="SQL-01" label="SQL-01: Фильтрация строк WHERE">
@@ -120,6 +168,9 @@
           <attvalue for="0" value="Фильтрация строк WHERE" />
           <attvalue for="1" value="SQL" />
           <attvalue for="2" value="basic" />
+          <attvalue for="3" value="C5" />
+          <attvalue for="4" value="0.03221500897148305" />
+          <attvalue for="5" value="0.07963742858034614" />
         </attvalues>
       </node>
       <node id="SQL-02" label="SQL-02: Сортировка и ограничение ORDER BY и LIMIT">
@@ -127,6 +178,9 @@
           <attvalue for="0" value="Сортировка и ограничение ORDER BY и LIMIT" />
           <attvalue for="1" value="SQL" />
           <attvalue for="2" value="basic" />
+          <attvalue for="3" value="C5" />
+          <attvalue for="4" value="0.023788562213165186" />
+          <attvalue for="5" value="0.02140111180808856" />
         </attvalues>
       </node>
       <node id="SQL-03" label="SQL-03: Первичный и внешний ключи">
@@ -134,6 +188,9 @@
           <attvalue for="0" value="Первичный и внешний ключи" />
           <attvalue for="1" value="SQL" />
           <attvalue for="2" value="basic" />
+          <attvalue for="3" value="C2" />
+          <attvalue for="4" value="0.022074098870327897" />
+          <attvalue for="5" value="0.02803289616186023" />
         </attvalues>
       </node>
       <node id="SQL-04" label="SQL-04: Трёхзначная логика и NULL">
@@ -141,6 +198,9 @@
           <attvalue for="0" value="Трёхзначная логика и NULL" />
           <attvalue for="1" value="SQL" />
           <attvalue for="2" value="basic" />
+          <attvalue for="3" value="C3" />
+          <attvalue for="4" value="0.01629217118042279" />
+          <attvalue for="5" value="0.004256015302526931" />
         </attvalues>
       </node>
       <node id="SQL-05" label="SQL-05: Агрегатные функции и COUNT">
@@ -148,6 +208,9 @@
           <attvalue for="0" value="Агрегатные функции и COUNT" />
           <attvalue for="1" value="SQL" />
           <attvalue for="2" value="basic" />
+          <attvalue for="3" value="C3" />
+          <attvalue for="4" value="0.03325174427002971" />
+          <attvalue for="5" value="0.07816393730770052" />
         </attvalues>
       </node>
       <node id="SQL-06" label="SQL-06: Группировка GROUP BY и HAVING">
@@ -155,6 +218,9 @@
           <attvalue for="0" value="Группировка GROUP BY и HAVING" />
           <attvalue for="1" value="SQL" />
           <attvalue for="2" value="intermediate" />
+          <attvalue for="3" value="C5" />
+          <attvalue for="4" value="0.0401506234104446" />
+          <attvalue for="5" value="0.015096789515394162" />
         </attvalues>
       </node>
       <node id="SQL-07" label="SQL-07: Внутреннее соединение INNER JOIN">
@@ -162,6 +228,9 @@
           <attvalue for="0" value="Внутреннее соединение INNER JOIN" />
           <attvalue for="1" value="SQL" />
           <attvalue for="2" value="intermediate" />
+          <attvalue for="3" value="C3" />
+          <attvalue for="4" value="0.02657438281274932" />
+          <attvalue for="5" value="0.059519195275009235" />
         </attvalues>
       </node>
       <node id="SQL-08" label="SQL-08: Внешнее соединение LEFT JOIN">
@@ -169,6 +238,9 @@
           <attvalue for="0" value="Внешнее соединение LEFT JOIN" />
           <attvalue for="1" value="SQL" />
           <attvalue for="2" value="intermediate" />
+          <attvalue for="3" value="C3" />
+          <attvalue for="4" value="0.0397888014303212" />
+          <attvalue for="5" value="0.06851602707839494" />
         </attvalues>
       </node>
       <node id="SQL-09" label="SQL-09: Объединение UNION и UNION ALL">
@@ -176,6 +248,9 @@
           <attvalue for="0" value="Объединение UNION и UNION ALL" />
           <attvalue for="1" value="SQL" />
           <attvalue for="2" value="intermediate" />
+          <attvalue for="3" value="C3" />
+          <attvalue for="4" value="0.022025934196153663" />
+          <attvalue for="5" value="0.021799961255563795" />
         </attvalues>
       </node>
       <node id="SQL-10" label="SQL-10: Коррелированные подзапросы">
@@ -183,6 +258,9 @@
           <attvalue for="0" value="Коррелированные подзапросы" />
           <attvalue for="1" value="SQL" />
           <attvalue for="2" value="intermediate" />
+          <attvalue for="3" value="C5" />
+          <attvalue for="4" value="0.0279810539382242" />
+          <attvalue for="5" value="0.05684827857132297" />
         </attvalues>
       </node>
       <node id="SQL-11" label="SQL-11: Обобщённые табличные выражения CTE">
@@ -190,6 +268,9 @@
           <attvalue for="0" value="Обобщённые табличные выражения CTE" />
           <attvalue for="1" value="SQL" />
           <attvalue for="2" value="advanced" />
+          <attvalue for="3" value="C1" />
+          <attvalue for="4" value="0.023870776208202143" />
+          <attvalue for="5" value="0.03664170865545073" />
         </attvalues>
       </node>
       <node id="SQL-12" label="SQL-12: Оконные функции OVER и PARTITION BY">
@@ -197,6 +278,9 @@
           <attvalue for="0" value="Оконные функции OVER и PARTITION BY" />
           <attvalue for="1" value="SQL" />
           <attvalue for="2" value="advanced" />
+          <attvalue for="3" value="C5" />
+          <attvalue for="4" value="0.038889198798050854" />
+          <attvalue for="5" value="0.026874643444410887" />
         </attvalues>
       </node>
       <node id="SQL-13" label="SQL-13: B-tree индексы и порядок столбцов">
@@ -204,6 +288,9 @@
           <attvalue for="0" value="B-tree индексы и порядок столбцов" />
           <attvalue for="1" value="SQL" />
           <attvalue for="2" value="advanced" />
+          <attvalue for="3" value="C5" />
+          <attvalue for="4" value="0.02957420746618701" />
+          <attvalue for="5" value="0.07051601499275917" />
         </attvalues>
       </node>
       <node id="SQL-14" label="SQL-14: Изоляция транзакций в ACID">
@@ -211,6 +298,9 @@
           <attvalue for="0" value="Изоляция транзакций в ACID" />
           <attvalue for="1" value="SQL" />
           <attvalue for="2" value="advanced" />
+          <attvalue for="3" value="C6" />
+          <attvalue for="4" value="0.0034642032332563516" />
+          <attvalue for="5" value="0.0" />
         </attvalues>
       </node>
       <node id="SQL-15" label="SQL-15: Анализ плана выполнения EXPLAIN">
@@ -218,6 +308,9 @@
           <attvalue for="0" value="Анализ плана выполнения EXPLAIN" />
           <attvalue for="1" value="SQL" />
           <attvalue for="2" value="advanced" />
+          <attvalue for="3" value="C3" />
+          <attvalue for="4" value="0.01834354500579876" />
+          <attvalue for="5" value="0.05329907348934832" />
         </attvalues>
       </node>
       <node id="ALG-01" label="ALG-01: Асимптотическая сложность Big-O">
@@ -225,6 +318,9 @@
           <attvalue for="0" value="Асимптотическая сложность Big-O" />
           <attvalue for="1" value="Алгоритмы и структуры данных" />
           <attvalue for="2" value="basic" />
+          <attvalue for="3" value="C0" />
+          <attvalue for="4" value="0.02123335927313449" />
+          <attvalue for="5" value="0.05980019217334227" />
         </attvalues>
       </node>
       <node id="ALG-02" label="ALG-02: Массив и связный список">
@@ -232,6 +328,9 @@
           <attvalue for="0" value="Массив и связный список" />
           <attvalue for="1" value="Алгоритмы и структуры данных" />
           <attvalue for="2" value="basic" />
+          <attvalue for="3" value="C0" />
+          <attvalue for="4" value="0.020797769411019164" />
+          <attvalue for="5" value="0.03262708046006143" />
         </attvalues>
       </node>
       <node id="ALG-03" label="ALG-03: Стек и очередь">
@@ -239,6 +338,9 @@
           <attvalue for="0" value="Стек и очередь" />
           <attvalue for="1" value="Алгоритмы и структуры данных" />
           <attvalue for="2" value="basic" />
+          <attvalue for="3" value="C1" />
+          <attvalue for="4" value="0.025245705705402566" />
+          <attvalue for="5" value="0.0540520731324114" />
         </attvalues>
       </node>
       <node id="ALG-04" label="ALG-04: Рекурсия и базовый случай">
@@ -246,6 +348,9 @@
           <attvalue for="0" value="Рекурсия и базовый случай" />
           <attvalue for="1" value="Алгоритмы и структуры данных" />
           <attvalue for="2" value="basic" />
+          <attvalue for="3" value="C1" />
+          <attvalue for="4" value="0.015827549543029083" />
+          <attvalue for="5" value="0.04042559801016462" />
         </attvalues>
       </node>
       <node id="ALG-05" label="ALG-05: Бинарный поиск">
@@ -253,6 +358,9 @@
           <attvalue for="0" value="Бинарный поиск" />
           <attvalue for="1" value="Алгоритмы и структуры данных" />
           <attvalue for="2" value="basic" />
+          <attvalue for="3" value="C0" />
+          <attvalue for="4" value="0.030736019302923998" />
+          <attvalue for="5" value="0.045882599899513224" />
         </attvalues>
       </node>
       <node id="ALG-06" label="ALG-06: Хеш-таблица и разрешение коллизий">
@@ -260,6 +368,9 @@
           <attvalue for="0" value="Хеш-таблица и разрешение коллизий" />
           <attvalue for="1" value="Алгоритмы и структуры данных" />
           <attvalue for="2" value="intermediate" />
+          <attvalue for="3" value="C0" />
+          <attvalue for="4" value="0.019015053005700805" />
+          <attvalue for="5" value="0.011023947863271329" />
         </attvalues>
       </node>
       <node id="ALG-07" label="ALG-07: Сортировка слиянием Merge Sort">
@@ -267,6 +378,9 @@
           <attvalue for="0" value="Сортировка слиянием Merge Sort" />
           <attvalue for="1" value="Алгоритмы и структуры данных" />
           <attvalue for="2" value="intermediate" />
+          <attvalue for="3" value="C0" />
+          <attvalue for="4" value="0.03189201505292763" />
+          <attvalue for="5" value="0.07507474907052075" />
         </attvalues>
       </node>
       <node id="ALG-08" label="ALG-08: Быстрая сортировка Quick Sort">
@@ -274,6 +388,9 @@
           <attvalue for="0" value="Быстрая сортировка Quick Sort" />
           <attvalue for="1" value="Алгоритмы и структуры данных" />
           <attvalue for="2" value="intermediate" />
+          <attvalue for="3" value="C0" />
+          <attvalue for="4" value="0.03045604346255351" />
+          <attvalue for="5" value="0.02496327668103567" />
         </attvalues>
       </node>
       <node id="ALG-09" label="ALG-09: Двоичная куча Binary Heap">
@@ -281,6 +398,9 @@
           <attvalue for="0" value="Двоичная куча Binary Heap" />
           <attvalue for="1" value="Алгоритмы и структуры данных" />
           <attvalue for="2" value="intermediate" />
+          <attvalue for="3" value="C0" />
+          <attvalue for="4" value="0.027812955320430034" />
+          <attvalue for="5" value="0.05468550711679677" />
         </attvalues>
       </node>
       <node id="ALG-10" label="ALG-10: Двоичное дерево поиска BST">
@@ -288,6 +408,9 @@
           <attvalue for="0" value="Двоичное дерево поиска BST" />
           <attvalue for="1" value="Алгоритмы и структуры данных" />
           <attvalue for="2" value="intermediate" />
+          <attvalue for="3" value="C0" />
+          <attvalue for="4" value="0.024128479969910178" />
+          <attvalue for="5" value="0.060305052006954754" />
         </attvalues>
       </node>
       <node id="ALG-11" label="ALG-11: Поиск в ширину BFS">
@@ -295,6 +418,9 @@
           <attvalue for="0" value="Поиск в ширину BFS" />
           <attvalue for="1" value="Алгоритмы и структуры данных" />
           <attvalue for="2" value="advanced" />
+          <attvalue for="3" value="C1" />
+          <attvalue for="4" value="0.030099375693447145" />
+          <attvalue for="5" value="0.07071350073464237" />
         </attvalues>
       </node>
       <node id="ALG-12" label="ALG-12: Поиск в глубину DFS и циклы">
@@ -302,6 +428,9 @@
           <attvalue for="0" value="Поиск в глубину DFS и циклы" />
           <attvalue for="1" value="Алгоритмы и структуры данных" />
           <attvalue for="2" value="advanced" />
+          <attvalue for="3" value="C1" />
+          <attvalue for="4" value="0.013007635987517868" />
+          <attvalue for="5" value="0.00538354351779299" />
         </attvalues>
       </node>
       <node id="ALG-13" label="ALG-13: Топологическая сортировка DAG">
@@ -309,6 +438,9 @@
           <attvalue for="0" value="Топологическая сортировка DAG" />
           <attvalue for="1" value="Алгоритмы и структуры данных" />
           <attvalue for="2" value="advanced" />
+          <attvalue for="3" value="C1" />
+          <attvalue for="4" value="0.01698046928410325" />
+          <attvalue for="5" value="0.02484418036743618" />
         </attvalues>
       </node>
       <node id="ALG-14" label="ALG-14: Алгоритм Дейкстры">
@@ -316,6 +448,9 @@
           <attvalue for="0" value="Алгоритм Дейкстры" />
           <attvalue for="1" value="Алгоритмы и структуры данных" />
           <attvalue for="2" value="advanced" />
+          <attvalue for="3" value="C1" />
+          <attvalue for="4" value="0.02876219730876022" />
+          <attvalue for="5" value="0.06425793492389686" />
         </attvalues>
       </node>
       <node id="ALG-15" label="ALG-15: Динамическое программирование">
@@ -323,6 +458,9 @@
           <attvalue for="0" value="Динамическое программирование" />
           <attvalue for="1" value="Алгоритмы и структуры данных" />
           <attvalue for="2" value="advanced" />
+          <attvalue for="3" value="C1" />
+          <attvalue for="4" value="0.01920542332211007" />
+          <attvalue for="5" value="0.0331781385164049" />
         </attvalues>
       </node>
     </nodes>

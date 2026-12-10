@@ -1,0 +1,731 @@
+{
+  "mico_tfidf_threshold": {
+    "top_pagerank": [
+      {
+        "id": "SQL-05",
+        "concept": "Агрегатные функции и COUNT",
+        "score": 0.0357
+      },
+      {
+        "id": "SQL-13",
+        "concept": "B-tree индексы и порядок столбцов",
+        "score": 0.0342
+      },
+      {
+        "id": "SQL-10",
+        "concept": "Коррелированные подзапросы",
+        "score": 0.0339
+      },
+      {
+        "id": "SQL-12",
+        "concept": "Оконные функции OVER и PARTITION BY",
+        "score": 0.0338
+      },
+      {
+        "id": "PY-10",
+        "concept": "Генераторы и yield",
+        "score": 0.0324
+      }
+    ],
+    "top_betweenness": [
+      {
+        "id": "PY-10",
+        "concept": "Генераторы и yield",
+        "score": 0.0397
+      },
+      {
+        "id": "SQL-13",
+        "concept": "B-tree индексы и порядок столбцов",
+        "score": 0.0376
+      },
+      {
+        "id": "ALG-11",
+        "concept": "Поиск в ширину BFS",
+        "score": 0.0368
+      },
+      {
+        "id": "PY-14",
+        "concept": "Глобальная блокировка интерпретатора GIL",
+        "score": 0.0299
+      },
+      {
+        "id": "ALG-09",
+        "concept": "Двоичная куча Binary Heap",
+        "score": 0.029
+      }
+    ]
+  },
+  "mico_tfidf_union_knn": {
+    "top_pagerank": [
+      {
+        "id": "SQL-10",
+        "concept": "Коррелированные подзапросы",
+        "score": 0.0416
+      },
+      {
+        "id": "SQL-05",
+        "concept": "Агрегатные функции и COUNT",
+        "score": 0.0396
+      },
+      {
+        "id": "SQL-12",
+        "concept": "Оконные функции OVER и PARTITION BY",
+        "score": 0.0365
+      },
+      {
+        "id": "SQL-06",
+        "concept": "Группировка GROUP BY и HAVING",
+        "score": 0.0351
+      },
+      {
+        "id": "SQL-01",
+        "concept": "Фильтрация строк WHERE",
+        "score": 0.0316
+      }
+    ],
+    "top_betweenness": [
+      {
+        "id": "SQL-10",
+        "concept": "Коррелированные подзапросы",
+        "score": 0.1096
+      },
+      {
+        "id": "PY-05",
+        "concept": "Хешируемость ключей словаря",
+        "score": 0.0771
+      },
+      {
+        "id": "SQL-05",
+        "concept": "Агрегатные функции и COUNT",
+        "score": 0.0766
+      },
+      {
+        "id": "PY-10",
+        "concept": "Генераторы и yield",
+        "score": 0.0762
+      },
+      {
+        "id": "ALG-02",
+        "concept": "Массив и связный список",
+        "score": 0.0561
+      }
+    ]
+  },
+  "mico_tfidf_mutual_knn": {
+    "top_pagerank": [
+      {
+        "id": "SQL-06",
+        "concept": "Группировка GROUP BY и HAVING",
+        "score": 0.0402
+      },
+      {
+        "id": "SQL-08",
+        "concept": "Внешнее соединение LEFT JOIN",
+        "score": 0.0398
+      },
+      {
+        "id": "SQL-12",
+        "concept": "Оконные функции OVER и PARTITION BY",
+        "score": 0.0389
+      },
+      {
+        "id": "SQL-05",
+        "concept": "Агрегатные функции и COUNT",
+        "score": 0.0333
+      },
+      {
+        "id": "SQL-01",
+        "concept": "Фильтрация строк WHERE",
+        "score": 0.0322
+      }
+    ],
+    "top_betweenness": [
+      {
+        "id": "PY-05",
+        "concept": "Хешируемость ключей словаря",
+        "score": 0.0902
+      },
+      {
+        "id": "SQL-01",
+        "concept": "Фильтрация строк WHERE",
+        "score": 0.0796
+      },
+      {
+        "id": "SQL-05",
+        "concept": "Агрегатные функции и COUNT",
+        "score": 0.0782
+      },
+      {
+        "id": "PY-01",
+        "concept": "Динамическая типизация",
+        "score": 0.0779
+      },
+      {
+        "id": "ALG-07",
+        "concept": "Сортировка слиянием Merge Sort",
+        "score": 0.0751
+      }
+    ]
+  },
+  "mico_tfidf_hybrid_knn_threshold": {
+    "top_pagerank": [
+      {
+        "id": "SQL-10",
+        "concept": "Коррелированные подзапросы",
+        "score": 0.0428
+      },
+      {
+        "id": "SQL-05",
+        "concept": "Агрегатные функции и COUNT",
+        "score": 0.0427
+      },
+      {
+        "id": "SQL-06",
+        "concept": "Группировка GROUP BY и HAVING",
+        "score": 0.0402
+      },
+      {
+        "id": "SQL-12",
+        "concept": "Оконные функции OVER и PARTITION BY",
+        "score": 0.0387
+      },
+      {
+        "id": "SQL-08",
+        "concept": "Внешнее соединение LEFT JOIN",
+        "score": 0.0358
+      }
+    ],
+    "top_betweenness": [
+      {
+        "id": "SQL-10",
+        "concept": "Коррелированные подзапросы",
+        "score": 0.1369
+      },
+      {
+        "id": "PY-05",
+        "concept": "Хешируемость ключей словаря",
+        "score": 0.1125
+      },
+      {
+        "id": "SQL-05",
+        "concept": "Агрегатные функции и COUNT",
+        "score": 0.0898
+      },
+      {
+        "id": "ALG-02",
+        "concept": "Массив и связный список",
+        "score": 0.0893
+      },
+      {
+        "id": "SQL-13",
+        "concept": "B-tree индексы и порядок столбцов",
+        "score": 0.0774
+      }
+    ]
+  },
+  "mico_e5_small_threshold": {
+    "top_pagerank": [
+      {
+        "id": "PY-10",
+        "concept": "Генераторы и yield",
+        "score": 0.0331
+      },
+      {
+        "id": "ALG-02",
+        "concept": "Массив и связный список",
+        "score": 0.033
+      },
+      {
+        "id": "SQL-13",
+        "concept": "B-tree индексы и порядок столбцов",
+        "score": 0.0321
+      },
+      {
+        "id": "PY-04",
+        "concept": "Область видимости LEGB",
+        "score": 0.0307
+      },
+      {
+        "id": "ALG-08",
+        "concept": "Быстрая сортировка Quick Sort",
+        "score": 0.028
+      }
+    ],
+    "top_betweenness": [
+      {
+        "id": "PY-10",
+        "concept": "Генераторы и yield",
+        "score": 0.0372
+      },
+      {
+        "id": "PY-04",
+        "concept": "Область видимости LEGB",
+        "score": 0.0337
+      },
+      {
+        "id": "ALG-02",
+        "concept": "Массив и связный список",
+        "score": 0.0294
+      },
+      {
+        "id": "SQL-13",
+        "concept": "B-tree индексы и порядок столбцов",
+        "score": 0.0244
+      },
+      {
+        "id": "SQL-10",
+        "concept": "Коррелированные подзапросы",
+        "score": 0.0195
+      }
+    ]
+  },
+  "mico_e5_small_union_knn": {
+    "top_pagerank": [
+      {
+        "id": "ALG-02",
+        "concept": "Массив и связный список",
+        "score": 0.0443
+      },
+      {
+        "id": "SQL-10",
+        "concept": "Коррелированные подзапросы",
+        "score": 0.0354
+      },
+      {
+        "id": "PY-10",
+        "concept": "Генераторы и yield",
+        "score": 0.035
+      },
+      {
+        "id": "ALG-14",
+        "concept": "Алгоритм Дейкстры",
+        "score": 0.0347
+      },
+      {
+        "id": "SQL-13",
+        "concept": "B-tree индексы и порядок столбцов",
+        "score": 0.0311
+      }
+    ],
+    "top_betweenness": [
+      {
+        "id": "ALG-02",
+        "concept": "Массив и связный список",
+        "score": 0.153
+      },
+      {
+        "id": "ALG-14",
+        "concept": "Алгоритм Дейкстры",
+        "score": 0.1088
+      },
+      {
+        "id": "PY-10",
+        "concept": "Генераторы и yield",
+        "score": 0.1083
+      },
+      {
+        "id": "SQL-10",
+        "concept": "Коррелированные подзапросы",
+        "score": 0.0974
+      },
+      {
+        "id": "SQL-13",
+        "concept": "B-tree индексы и порядок столбцов",
+        "score": 0.0784
+      }
+    ]
+  },
+  "mico_e5_small_mutual_knn": {
+    "top_pagerank": [
+      {
+        "id": "PY-09",
+        "concept": "Протокол итератора",
+        "score": 0.0345
+      },
+      {
+        "id": "ALG-14",
+        "concept": "Алгоритм Дейкстры",
+        "score": 0.0343
+      },
+      {
+        "id": "PY-04",
+        "concept": "Область видимости LEGB",
+        "score": 0.0328
+      },
+      {
+        "id": "PY-10",
+        "concept": "Генераторы и yield",
+        "score": 0.0315
+      },
+      {
+        "id": "SQL-10",
+        "concept": "Коррелированные подзапросы",
+        "score": 0.0313
+      }
+    ],
+    "top_betweenness": [
+      {
+        "id": "ALG-14",
+        "concept": "Алгоритм Дейкстры",
+        "score": 0.2053
+      },
+      {
+        "id": "PY-10",
+        "concept": "Генераторы и yield",
+        "score": 0.189
+      },
+      {
+        "id": "ALG-02",
+        "concept": "Массив и связный список",
+        "score": 0.1714
+      },
+      {
+        "id": "SQL-13",
+        "concept": "B-tree индексы и порядок столбцов",
+        "score": 0.1451
+      },
+      {
+        "id": "PY-02",
+        "concept": "Изменяемые и неизменяемые типы",
+        "score": 0.1415
+      }
+    ]
+  },
+  "mico_e5_small_hybrid_knn_threshold": {
+    "top_pagerank": [
+      {
+        "id": "ALG-14",
+        "concept": "Алгоритм Дейкстры",
+        "score": 0.045
+      },
+      {
+        "id": "ALG-02",
+        "concept": "Массив и связный список",
+        "score": 0.0392
+      },
+      {
+        "id": "SQL-10",
+        "concept": "Коррелированные подзапросы",
+        "score": 0.0369
+      },
+      {
+        "id": "SQL-06",
+        "concept": "Группировка GROUP BY и HAVING",
+        "score": 0.0353
+      },
+      {
+        "id": "ALG-01",
+        "concept": "Асимптотическая сложность Big-O",
+        "score": 0.0342
+      }
+    ],
+    "top_betweenness": [
+      {
+        "id": "ALG-14",
+        "concept": "Алгоритм Дейкстры",
+        "score": 0.2646
+      },
+      {
+        "id": "ALG-02",
+        "concept": "Массив и связный список",
+        "score": 0.1602
+      },
+      {
+        "id": "PY-12",
+        "concept": "Декораторы и functools.wraps",
+        "score": 0.1375
+      },
+      {
+        "id": "PY-09",
+        "concept": "Протокол итератора",
+        "score": 0.115
+      },
+      {
+        "id": "ALG-10",
+        "concept": "Двоичное дерево поиска BST",
+        "score": 0.1148
+      }
+    ]
+  },
+  "mico_qwen3_embedding_threshold": {
+    "top_pagerank": [
+      {
+        "id": "PY-06",
+        "concept": "Списковые включения",
+        "score": 0.0374
+      },
+      {
+        "id": "ALG-08",
+        "concept": "Быстрая сортировка Quick Sort",
+        "score": 0.0345
+      },
+      {
+        "id": "SQL-12",
+        "concept": "Оконные функции OVER и PARTITION BY",
+        "score": 0.0331
+      },
+      {
+        "id": "ALG-15",
+        "concept": "Динамическое программирование",
+        "score": 0.0323
+      },
+      {
+        "id": "SQL-02",
+        "concept": "Сортировка и ограничение ORDER BY и LIMIT",
+        "score": 0.032
+      }
+    ],
+    "top_betweenness": [
+      {
+        "id": "PY-06",
+        "concept": "Списковые включения",
+        "score": 0.0682
+      },
+      {
+        "id": "PY-11",
+        "concept": "Замыкания и nonlocal",
+        "score": 0.0601
+      },
+      {
+        "id": "ALG-15",
+        "concept": "Динамическое программирование",
+        "score": 0.0596
+      },
+      {
+        "id": "SQL-12",
+        "concept": "Оконные функции OVER и PARTITION BY",
+        "score": 0.0519
+      },
+      {
+        "id": "SQL-02",
+        "concept": "Сортировка и ограничение ORDER BY и LIMIT",
+        "score": 0.0453
+      }
+    ]
+  },
+  "mico_qwen3_embedding_union_knn": {
+    "top_pagerank": [
+      {
+        "id": "ALG-10",
+        "concept": "Двоичное дерево поиска BST",
+        "score": 0.0363
+      },
+      {
+        "id": "ALG-08",
+        "concept": "Быстрая сортировка Quick Sort",
+        "score": 0.0351
+      },
+      {
+        "id": "ALG-02",
+        "concept": "Массив и связный список",
+        "score": 0.0344
+      },
+      {
+        "id": "PY-11",
+        "concept": "Замыкания и nonlocal",
+        "score": 0.0339
+      },
+      {
+        "id": "ALG-05",
+        "concept": "Бинарный поиск",
+        "score": 0.0336
+      }
+    ],
+    "top_betweenness": [
+      {
+        "id": "PY-06",
+        "concept": "Списковые включения",
+        "score": 0.1195
+      },
+      {
+        "id": "ALG-02",
+        "concept": "Массив и связный список",
+        "score": 0.1061
+      },
+      {
+        "id": "SQL-10",
+        "concept": "Коррелированные подзапросы",
+        "score": 0.1024
+      },
+      {
+        "id": "PY-11",
+        "concept": "Замыкания и nonlocal",
+        "score": 0.0703
+      },
+      {
+        "id": "ALG-04",
+        "concept": "Рекурсия и базовый случай",
+        "score": 0.0687
+      }
+    ]
+  },
+  "mico_qwen3_embedding_mutual_knn": {
+    "top_pagerank": [
+      {
+        "id": "ALG-08",
+        "concept": "Быстрая сортировка Quick Sort",
+        "score": 0.0329
+      },
+      {
+        "id": "SQL-07",
+        "concept": "Внутреннее соединение INNER JOIN",
+        "score": 0.0322
+      },
+      {
+        "id": "ALG-10",
+        "concept": "Двоичное дерево поиска BST",
+        "score": 0.0322
+      },
+      {
+        "id": "SQL-08",
+        "concept": "Внешнее соединение LEFT JOIN",
+        "score": 0.0309
+      },
+      {
+        "id": "SQL-01",
+        "concept": "Фильтрация строк WHERE",
+        "score": 0.0307
+      }
+    ],
+    "top_betweenness": [
+      {
+        "id": "PY-06",
+        "concept": "Списковые включения",
+        "score": 0.1914
+      },
+      {
+        "id": "ALG-12",
+        "concept": "Поиск в глубину DFS и циклы",
+        "score": 0.1311
+      },
+      {
+        "id": "SQL-01",
+        "concept": "Фильтрация строк WHERE",
+        "score": 0.1248
+      },
+      {
+        "id": "PY-11",
+        "concept": "Замыкания и nonlocal",
+        "score": 0.1166
+      },
+      {
+        "id": "SQL-10",
+        "concept": "Коррелированные подзапросы",
+        "score": 0.1138
+      }
+    ]
+  },
+  "mico_qwen3_embedding_hybrid_knn_threshold": {
+    "top_pagerank": [
+      {
+        "id": "ALG-10",
+        "concept": "Двоичное дерево поиска BST",
+        "score": 0.0366
+      },
+      {
+        "id": "ALG-08",
+        "concept": "Быстрая сортировка Quick Sort",
+        "score": 0.0354
+      },
+      {
+        "id": "PY-11",
+        "concept": "Замыкания и nonlocal",
+        "score": 0.0353
+      },
+      {
+        "id": "ALG-02",
+        "concept": "Массив и связный список",
+        "score": 0.0349
+      },
+      {
+        "id": "PY-06",
+        "concept": "Списковые включения",
+        "score": 0.0343
+      }
+    ],
+    "top_betweenness": [
+      {
+        "id": "PY-06",
+        "concept": "Списковые включения",
+        "score": 0.1283
+      },
+      {
+        "id": "ALG-02",
+        "concept": "Массив и связный список",
+        "score": 0.1177
+      },
+      {
+        "id": "SQL-10",
+        "concept": "Коррелированные подзапросы",
+        "score": 0.1136
+      },
+      {
+        "id": "PY-11",
+        "concept": "Замыкания и nonlocal",
+        "score": 0.0872
+      },
+      {
+        "id": "ALG-15",
+        "concept": "Динамическое программирование",
+        "score": 0.0648
+      }
+    ]
+  },
+  "alcpl_dm_reference_dag_tr": {
+    "representation_note": "Математически минимальное представление строгого частичного порядка (транзитивная редукция, 120 вершин, 112 рёбер).",
+    "top_pagerank": [
+      {
+        "id": "AL-DM-012",
+        "concept": "Bayesian network",
+        "score": 0.0317
+      },
+      {
+        "id": "AL-DM-031",
+        "concept": "Data mining",
+        "score": 0.0243
+      },
+      {
+        "id": "AL-DM-046",
+        "concept": "F1 score",
+        "score": 0.0221
+      },
+      {
+        "id": "AL-DM-112",
+        "concept": "Statistical hypothesis testing",
+        "score": 0.022
+      },
+      {
+        "id": "AL-DM-066",
+        "concept": "Level of measurement",
+        "score": 0.0215
+      }
+    ],
+    "top_betweenness": [
+      {
+        "id": "AL-DM-019",
+        "concept": "Cluster analysis",
+        "score": 0.0036
+      },
+      {
+        "id": "AL-DM-026",
+        "concept": "Correlation and dependence",
+        "score": 0.0021
+      },
+      {
+        "id": "AL-DM-112",
+        "concept": "Statistical hypothesis testing",
+        "score": 0.0021
+      },
+      {
+        "id": "AL-DM-071",
+        "concept": "Machine learning",
+        "score": 0.0018
+      },
+      {
+        "id": "AL-DM-024",
+        "concept": "Confidence interval",
+        "score": 0.0015
+      }
+    ]
+  }
+}

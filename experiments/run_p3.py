@@ -58,11 +58,11 @@ def _plot_mico_eval_bars(eval_df: pd.DataFrame, out_path: Path) -> None:
 
     ax.set_xticks(x)
     ax.set_xticklabels(["Threshold", "Union kNN", "Mutual kNN", "Hybrid (kNN+τ)"])
-    ax.set_ylim(0.0, 1.12)
+    ax.set_ylim(0.0, 1.18)
     ax.set_ylabel("F1 на отложенном подмножестве MICO eval")
     ax.set_title("P3: Качество восстановления размеченных семантических связей MICO (предварительно)")
     ax.grid(axis="y", alpha=0.25)
-    ax.legend()
+    ax.legend(loc="upper center", ncol=3, frameon=True)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(out_path, dpi=180)
     plt.close(fig)
