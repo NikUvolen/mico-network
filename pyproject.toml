@@ -1,0 +1,25 @@
+[project]
+name = "mico-network"
+version = "0.1.0"
+description = "Network analysis of study cards for knowledge gap detection in adaptive learning systems"
+readme = "README.md"
+authors = [
+    { name = "NikUvolen", email = "mixa2003777@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "networkx>=3.7",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pytest>=9.2.0",
+    "scikit-learn>=1.10.0",
+    "sentence-transformers>=6.3.0",
+]
+
+[project.scripts]
+mico-network = "mico_network:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"

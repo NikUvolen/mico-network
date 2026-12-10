@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gexf xmlns="http://gexf.net/1.3" version="1.3" xmlns:viz="http://gexf.net/1.3/viz" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://gexf.net/1.3 http://gexf.net/1.3/gexf.xsd">
+  <meta lastmodifieddate="2026-12-10">
+    <creator>Gephi 0.11.4</creator>
+    <title></title>
+    <description></description>
+  </meta>
+  <graph defaultedgetype="directed" mode="static">
+    <attributes class="node" mode="static">
+      <attribute id="topic" title="topic" type="string"/>
+      <attribute id="indegree" title="Входящая мощность" type="integer">
+        <default>0</default>
+      </attribute>
+      <attribute id="outdegree" title="Исходящая мощность" type="integer">
+        <default>0</default>
+      </attribute>
+      <attribute id="degree" title="Суммарная мощность" type="integer">
+        <default>0</default>
+      </attribute>
+      <attribute id="modularity_class" title="Modularity Class" type="integer">
+        <default>0</default>
+      </attribute>
+    </attributes>
+    <nodes>
+      <node id="c1" label="OSI Model">
+        <attvalues>
+          <attvalue for="topic" value="OSI"/>
+          <attvalue for="indegree" value="0"/>
+          <attvalue for="outdegree" value="1"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="modularity_class" value="0"/>
+        </attvalues>
+        <viz:size value="20.0"/>
+        <viz:position x="0.6294237" y="-53.756577"/>
+        <viz:color r="237" g="161" b="0"/>
+      </node>
+      <node id="c2" label="TCP/IP">
+        <attvalues>
+          <attvalue for="topic" value="OSI"/>
+          <attvalue for="indegree" value="1"/>
+          <attvalue for="outdegree" value="1"/>
+          <attvalue for="degree" value="2"/>
+          <attvalue for="modularity_class" value="0"/>
+        </attvalues>
+        <viz:size value="40.0"/>
+        <viz:position x="3.2925088" y="-42.96313"/>
+        <viz:color r="237" g="161" b="0"/>
+      </node>
+      <node id="c3" label="IPv4 Addressing">
+        <attvalues>
+          <attvalue for="topic" value="OSI"/>
+          <attvalue for="indegree" value="1"/>
+          <attvalue for="outdegree" value="2"/>
+          <attvalue for="degree" value="3"/>
+          <attvalue for="modularity_class" value="1"/>
+        </attvalues>
+        <viz:size value="60.0"/>
+        <viz:position x="7.9088373" y="-25.338097"/>
+        <viz:color r="42" g="120" b="214"/>
+      </node>
+      <node id="c4" label="Subnetting">
+        <attvalues>
+          <attvalue for="topic" value="Routing"/>
+          <attvalue for="indegree" value="1"/>
+          <attvalue for="outdegree" value="1"/>
+          <attvalue for="degree" value="2"/>
+          <attvalue for="modularity_class" value="1"/>
+        </attvalues>
+        <viz:size value="40.0"/>
+        <viz:position x="9.951658" y="-12.916804"/>
+        <viz:color r="42" g="120" b="214"/>
+      </node>
+      <node id="c5" label="Static Routing">
+        <attvalues>
+          <attvalue for="topic" value="Routing"/>
+          <attvalue for="indegree" value="2"/>
+          <attvalue for="outdegree" value="1"/>
+          <attvalue for="degree" value="3"/>
+          <attvalue for="modularity_class" value="1"/>
+        </attvalues>
+        <viz:size value="60.0"/>
+        <viz:position x="15.704297" y="-2.2748673"/>
+        <viz:color r="42" g="120" b="214"/>
+      </node>
+      <node id="c6" label="OSPF">
+        <attvalues>
+          <attvalue for="topic" value="Routing"/>
+          <attvalue for="indegree" value="1"/>
+          <attvalue for="outdegree" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="modularity_class" value="1"/>
+        </attvalues>
+        <viz:size value="20.0"/>
+        <viz:position x="21.1282" y="10.461821"/>
+        <viz:color r="42" g="120" b="214"/>
+      </node>
+    </nodes>
+    <edges>
+      <edge id="0" source="c1" target="c2"/>
+      <edge id="1" source="c2" target="c3"/>
+      <edge id="2" source="c3" target="c4"/>
+      <edge id="3" source="c4" target="c5" weight="0.9"/>
+      <edge id="4" source="c5" target="c6" weight="0.8"/>
+      <edge id="5" source="c3" target="c5" weight="0.6"/>
+    </edges>
+  </graph>
+</gexf>
