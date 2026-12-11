@@ -13,11 +13,11 @@
     "README.md": "4134756ab88207198fa392b22d77af4c665c50a82825eef28326de82e452eb07",
     "data/data_mining.pairs": "9b0d42ac047f7e4b09f77210afcce5b4639f026c608d31f1d49e71c6b718e5da",
     "data/geometry.pairs": "883d6fa4622de6c2fc4581b835e3e1d3ab7d1ad7df00728c070897a0d09ec12c",
-    "data/physics.pairs": "639070062f36c80e9393367f20f97e22b98ad3a36edbe36a5999ac30ddd13c4",
+    "data/physics.pairs": "639070062f36c80e9393367f20f97e22b98ad3a36edbe36a5999ac930ddd13c4",
     "data/precalculus.pairs": "20de87fbb394410c400871904d50cb723e5c88d31e12bdcc5919933478ba97cd",
-    "data/data_mining.preqs": "8dda7ec59e7199531baad22545d938acb840a20306ed769ae767e82dfb27d62de",
-    "data/geometry.preqs": "e45787dfe417035c72a2a9cfa984ee7b5193d7b1f27e43a6023b363c9c69c40",
-    "data/physics.preqs": "e1ce25603a7f3388ca2d7da034f7de223eb40e62591415525687718fc059643",
+    "data/data_mining.preqs": "8dda7ec59e7199531baad22545d938acb840a20306ed79ae767e82dfb27d62de",
+    "data/geometry.preqs": "e45787dfe417035c72a2a9cfa984ee7b75193d7b1f27e43a6023b363c9c69c40",
+    "data/physics.preqs": "e1ce25603a7f3388ca2d7da034f7de7223eb40e62591415525687718fc059643",
     "data/precalculus.preqs": "80f8034f323d7853cd1036108292572115ebfdb52de78beeee493a5ca15b3015"
   },
   "alternative_evaluated_and_rejected": {

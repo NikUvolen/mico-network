@@ -24,6 +24,7 @@ from mico_network.data_io import (
 )
 from mico_network.vectorization import (
     E5_MODEL_ID,
+    E5_REVISION,
     VectorizationResult,
     save_vectorization_artifacts,
     vectorize_e5_small,
@@ -106,7 +107,7 @@ def run_p2() -> dict[str, object]:
     alcpl_ids = list(dm_concepts_df["concept_id"])
     alcpl_texts = list(dm_concepts_df["concept_name"])
 
-    e5_model = SentenceTransformer(E5_MODEL_ID)
+    e5_model = SentenceTransformer(E5_MODEL_ID, revision=E5_REVISION)
     cloud_client = CloudRuEmbeddingClient(cache_dir=ROOT_DIR / "outputs/cache/cloudru_embeddings")
 
     embeddings_dir = ROOT_DIR / "outputs/embeddings"

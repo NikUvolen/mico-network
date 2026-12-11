@@ -15,6 +15,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from mico_network.cloudru_client import CloudRuEmbeddingClient
 
 E5_MODEL_ID = "intfloat/multilingual-e5-small"
+E5_REVISION = "614241f622f53c4eeff9890bdc4f31cfecc418b3"
 QWEN_MODEL_ID = "Qwen/Qwen3-Embedding-0.6B"
 
 
@@ -126,7 +127,7 @@ def vectorize_e5_small(
     t0 = time.perf_counter()
     # Official multilingual-e5-small symmetric STS/clustering specification uses 'query: ' prefix.
     prefixed = [f"query: {t}" for t in texts]
-    loaded_model = model or SentenceTransformer(E5_MODEL_ID)
+    loaded_model = model or SentenceTransformer(E5_MODEL_ID, revision=E5_REVISION)
     embeddings = loaded_model.encode(
         prefixed,
         batch_size=batch_size,
@@ -143,6 +144,7 @@ def vectorize_e5_small(
 
     params = {
         "model_id": E5_MODEL_ID,
+        "revision": getattr(loaded_model[0].auto_model.config, "_commit_hash", None),
         "prefix": "query: ",
         "normalize_embeddings": True,
         "dimension": int(embeddings.shape[1]),

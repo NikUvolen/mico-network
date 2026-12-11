@@ -10,7 +10,7 @@ from mico_network.data_io import (
     build_mico_card_texts,
     load_mico_cards,
 )
-from mico_network.graph_builder import build_semantic_graph
+from mico_network.graph_builder import build_semantic_graph, evaluate_graph_on_mico_pairs, tune_on_mico_dev
 from mico_network.network_analysis import compute_network_metrics, run_louvain_and_stability
 from mico_network.vectorization import validate_similarity_matrix
 
@@ -72,6 +72,21 @@ def test_graph_builders_invariants() -> None:
     for g in (g_thr, g_uknn, g_mknn, g_hyb):
         assert not g.is_directed()
         assert nx.number_of_selfloops(g) == 0
+
+
+def test_mico_tuning_is_independent_of_eval_pair_membership() -> None:
+    ids = ["A", "B", "C", "D"]
+    sim = np.eye(4)
+    sim[0, 1] = sim[1, 0] = 0.9
+    sim[2, 3] = sim[3, 2] = 0.6
+    dev = pd.DataFrame([{"card_a": "A", "card_b": "B", "label": "positive"}])
+    grid, winners = tune_on_mico_dev(sim, ids, dev, tau_grid=[0.5, 0.8], k_grid=[2])
+
+    dense = build_semantic_graph(sim, ids, "threshold", tau=0.5)
+    assert evaluate_graph_on_mico_pairs(dense, dev, {("A", "B")}).unlabeled_predicted == 1
+    assert evaluate_graph_on_mico_pairs(dense, dev, {("A", "B"), ("C", "D")}).unlabeled_predicted == 0
+    assert list(grid.loc[grid["builder"] == "threshold", "dev_f1"]) == [1, 1]
+    assert winners["threshold"]["tau"] == 0.8
 
 
 def test_louvain_and_metrics_deterministic_and_no_secret_leak() -> None:

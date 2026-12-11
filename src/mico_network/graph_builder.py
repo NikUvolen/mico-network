@@ -144,11 +144,13 @@ def tune_on_mico_dev(
     sim: np.ndarray,
     node_ids: list[str],
     dev_df: pd.DataFrame,
-    all_labeled_pairs: set[tuple[str, str]],
     tau_grid: list[float] | None = None,
     k_grid: list[int] | None = None,
 ) -> tuple[pd.DataFrame, dict[str, dict[str, object]]]:
     """Grid-search builder hyperparameters strictly on MICO dev split."""
+    dev_pairs = {
+        tuple(sorted((a, b))) for a, b in zip(dev_df["card_a"], dev_df["card_b"])
+    }
     if tau_grid is None:
         low_grid = [0.005, 0.01, 0.015, 0.02, 0.025, 0.03]
         tau_grid = low_grid + [round(float(x), 3) for x in np.arange(0.04, 0.941, 0.02)]
@@ -171,31 +173,31 @@ def tune_on_mico_dev(
             "dev_fn": metrics.fn,
             "dev_tn": metrics.tn,
             "total_edges": metrics.total_edges,
-            "unlabeled_predicted": metrics.unlabeled_predicted,
+            "outside_dev_predicted": metrics.unlabeled_predicted,
         }
         grid_rows.append(row)
 
     for tau in tau_grid:
         g = build_semantic_graph(sim, node_ids, "threshold", tau=tau)
-        m = evaluate_graph_on_mico_pairs(g, dev_df, all_labeled_pairs)
+        m = evaluate_graph_on_mico_pairs(g, dev_df, dev_pairs)
         _record("threshold", None, tau, m)
 
     for k in k_grid:
         for builder in ("union_knn", "mutual_knn"):
             g = build_semantic_graph(sim, node_ids, builder, k=k)
-            m = evaluate_graph_on_mico_pairs(g, dev_df, all_labeled_pairs)
+            m = evaluate_graph_on_mico_pairs(g, dev_df, dev_pairs)
             _record(builder, k, None, m)
 
         for tau in tau_grid:
             g = build_semantic_graph(sim, node_ids, "hybrid_knn_threshold", k=k, tau=tau)
-            m = evaluate_graph_on_mico_pairs(g, dev_df, all_labeled_pairs)
+            m = evaluate_graph_on_mico_pairs(g, dev_df, dev_pairs)
             _record("hybrid_knn_threshold", k, tau, m)
 
     grid_df = pd.DataFrame(grid_rows)
     for builder, group in grid_df.groupby("builder", sort=False):
-        # Deterministic selection: highest dev_f1, then dev_recall, then dev_precision, then fewer unlabeled edges
+        # Stable grid order resolves ties after dev metrics and edges outside dev.
         sorted_grp = group.sort_values(
-            by=["dev_f1", "dev_recall", "dev_precision", "unlabeled_predicted"],
+            by=["dev_f1", "dev_recall", "dev_precision", "outside_dev_predicted"],
             ascending=[False, False, False, True],
             kind="mergesort",
         )

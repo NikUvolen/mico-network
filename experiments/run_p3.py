@@ -154,7 +154,7 @@ def run_p3() -> dict[str, object]:
 
     for method in METHODS:
         sim = np.load(sim_dir / f"mico_{method}_similarity.npy")
-        grid_df, best_by_builder = tune_on_mico_dev(sim, mico_ids, dev_df, all_labeled_pairs)
+        grid_df, best_by_builder = tune_on_mico_dev(sim, mico_ids, dev_df)
         grid_df.insert(0, "method", method)
         dev_grid_frames.append(grid_df)
 
