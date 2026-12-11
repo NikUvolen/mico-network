@@ -1,7 +1,7 @@
 [project]
 name = "mico-network"
 version = "0.1.0"
-description = "Network analysis of study cards for knowledge gap detection in adaptive learning systems"
+description = "Network analysis of academic records in adaptive learning systems"
 readme = "README.md"
 authors = [
     { name = "NikUvolen", email = "mixa2003777@gmail.com" }
