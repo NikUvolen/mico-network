@@ -1,0 +1,203 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns:viz="http://www.gexf.net/1.2draft/viz" xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-12">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <nodes>
+      <node id="AL-DM-005" label="Anomaly detection">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-530.0" y="-285.0" z="0.0" />
+      </node>
+      <node id="AL-DM-007" label="Arithmetic mean">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-530.0" y="0.0" z="0.0" />
+      </node>
+      <node id="AL-DM-008" label="Artificial neural network">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="530.0" y="-95.0" z="0.0" />
+      </node>
+      <node id="AL-DM-009" label="Association rule learning">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-795.0" y="-95.0" z="0.0" />
+      </node>
+      <node id="AL-DM-011" label="Bayes' theorem">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-795.0" y="-190.0" z="0.0" />
+      </node>
+      <node id="AL-DM-012" label="Bayesian network">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-265.0" y="-285.0" z="0.0" />
+      </node>
+      <node id="AL-DM-014" label="Boosting (machine learning)">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-95.0" z="0.0" />
+      </node>
+      <node id="AL-DM-017" label="Central tendency">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-1060.0" y="-95.0" z="0.0" />
+      </node>
+      <node id="AL-DM-019" label="Cluster analysis">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-265.0" y="-190.0" z="0.0" />
+      </node>
+      <node id="AL-DM-021" label="Conditional independence">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-530.0" y="-190.0" z="0.0" />
+      </node>
+      <node id="AL-DM-022" label="Conditional probability">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-265.0" y="0.0" z="0.0" />
+      </node>
+      <node id="AL-DM-023" label="Conditional probability distribution">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-530.0" y="-95.0" z="0.0" />
+      </node>
+      <node id="AL-DM-024" label="Confidence interval">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="795.0" y="-190.0" z="0.0" />
+      </node>
+      <node id="AL-DM-026" label="Correlation and dependence">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-265.0" y="-95.0" z="0.0" />
+      </node>
+      <node id="AL-DM-031" label="Data mining">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-132.5" y="-380.0" z="0.0" />
+      </node>
+      <node id="AL-DM-036" label="Decision tree">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="795.0" y="-95.0" z="0.0" />
+      </node>
+      <node id="AL-DM-037" label="Decision tree learning">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="530.0" y="-190.0" z="0.0" />
+      </node>
+      <node id="AL-DM-046" label="F1 score">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-570.0" z="0.0" />
+      </node>
+      <node id="AL-DM-066" label="Level of measurement">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-190.0" z="0.0" />
+      </node>
+      <node id="AL-DM-067" label="Likelihood function">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="265.0" y="-190.0" z="0.0" />
+      </node>
+      <node id="AL-DM-071" label="Machine learning">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="0.0" z="0.0" />
+      </node>
+      <node id="AL-DM-083" label="Naive Bayes classifier">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-285.0" z="0.0" />
+      </node>
+      <node id="AL-DM-092" label="Precision and recall">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-475.0" z="0.0" />
+      </node>
+      <node id="AL-DM-099" label="Random forest">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="265.0" y="-285.0" z="0.0" />
+      </node>
+      <node id="AL-DM-101" label="Regression analysis">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="265.0" y="-95.0" z="0.0" />
+      </node>
+      <node id="AL-DM-102" label="Sample (statistics)">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="1060.0" y="-95.0" z="0.0" />
+      </node>
+      <node id="AL-DM-110" label="Statistical classification">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="265.0" y="0.0" z="0.0" />
+      </node>
+      <node id="AL-DM-112" label="Statistical hypothesis testing">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="530.0" y="-285.0" z="0.0" />
+      </node>
+      <node id="AL-DM-114" label="Statistical population">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="530.0" y="0.0" z="0.0" />
+      </node>
+      <node id="AL-DM-119" label="Type I and type II errors">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="132.5" y="-380.0" z="0.0" />
+      </node>
+    </nodes>
+    <edges>
+      <edge source="AL-DM-005" target="AL-DM-031" id="0" />
+      <edge source="AL-DM-007" target="AL-DM-017" id="1" />
+      <edge source="AL-DM-007" target="AL-DM-026" id="2" />
+      <edge source="AL-DM-007" target="AL-DM-101" id="3" />
+      <edge source="AL-DM-009" target="AL-DM-031" id="4" />
+      <edge source="AL-DM-011" target="AL-DM-012" id="5" />
+      <edge source="AL-DM-011" target="AL-DM-083" id="6" />
+      <edge source="AL-DM-017" target="AL-DM-066" id="7" />
+      <edge source="AL-DM-019" target="AL-DM-005" id="8" />
+      <edge source="AL-DM-021" target="AL-DM-012" id="9" />
+      <edge source="AL-DM-021" target="AL-DM-083" id="10" />
+      <edge source="AL-DM-022" target="AL-DM-009" id="11" />
+      <edge source="AL-DM-022" target="AL-DM-023" id="12" />
+      <edge source="AL-DM-022" target="AL-DM-036" id="13" />
+      <edge source="AL-DM-023" target="AL-DM-011" id="14" />
+      <edge source="AL-DM-023" target="AL-DM-021" id="15" />
+      <edge source="AL-DM-023" target="AL-DM-067" id="16" />
+      <edge source="AL-DM-024" target="AL-DM-112" id="17" />
+      <edge source="AL-DM-026" target="AL-DM-019" id="18" />
+      <edge source="AL-DM-026" target="AL-DM-083" id="19" />
+      <edge source="AL-DM-036" target="AL-DM-037" id="20" />
+      <edge source="AL-DM-037" target="AL-DM-099" id="21" />
+      <edge source="AL-DM-067" target="AL-DM-012" id="22" />
+      <edge source="AL-DM-067" target="AL-DM-083" id="23" />
+      <edge source="AL-DM-071" target="AL-DM-008" id="24" />
+      <edge source="AL-DM-071" target="AL-DM-012" id="25" />
+      <edge source="AL-DM-071" target="AL-DM-014" id="26" />
+      <edge source="AL-DM-071" target="AL-DM-037" id="27" />
+      <edge source="AL-DM-071" target="AL-DM-083" id="28" />
+      <edge source="AL-DM-092" target="AL-DM-046" id="29" />
+      <edge source="AL-DM-101" target="AL-DM-031" id="30" />
+      <edge source="AL-DM-102" target="AL-DM-024" id="31" />
+      <edge source="AL-DM-110" target="AL-DM-008" id="32" />
+      <edge source="AL-DM-110" target="AL-DM-031" id="33" />
+      <edge source="AL-DM-110" target="AL-DM-036" id="34" />
+      <edge source="AL-DM-110" target="AL-DM-083" id="35" />
+      <edge source="AL-DM-110" target="AL-DM-092" id="36" />
+      <edge source="AL-DM-112" target="AL-DM-031" id="37" />
+      <edge source="AL-DM-112" target="AL-DM-119" id="38" />
+      <edge source="AL-DM-114" target="AL-DM-102" id="39" />
+      <edge source="AL-DM-119" target="AL-DM-092" id="40" />
+    </edges>
+  </graph>
+</gexf>

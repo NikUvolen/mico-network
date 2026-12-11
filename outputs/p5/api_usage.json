@@ -1,0 +1,18 @@
+{
+  "attempts": 799,
+  "usage_received": 736,
+  "attempt_status": {
+    "valid": 735,
+    "transport_error": 56,
+    "403": 7,
+    "invalid_response": 1
+  },
+  "prompt_tokens": 218188,
+  "completion_tokens_including_reasoning": 88597,
+  "reasoning_tokens_reported": 42814,
+  "reasoning_breakdown_response_count": 736,
+  "visible_completion_tokens_reported": 45783,
+  "cost_rub_from_usage": 8.86487868,
+  "reserve_rub_without_usage": 3.35343108,
+  "median_valid_latency_sec": 1.0559261671733111
+}

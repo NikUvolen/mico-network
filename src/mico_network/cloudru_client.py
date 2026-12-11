@@ -26,6 +26,20 @@ class BudgetExceeded(RuntimeError):
     """The next request would exceed the authorized budget."""
 
 
+class CloudRuHTTPError(RuntimeError):
+    def __init__(self, status: int, detail: str = ""):
+        self.status = status
+        super().__init__(f"Cloud.ru API HTTP {status}" + (f": {detail}" if detail else ""))
+
+    @property
+    def retryable(self) -> bool:
+        return self.status in {429, 500, 502, 503, 504}
+
+
+class CloudRuConnectionError(RuntimeError):
+    pass
+
+
 class UsageLedger:
     """Persist each reservation before transmission and charge it until settled."""
 
@@ -141,6 +155,9 @@ class CloudRuClient:
             "Accept": "application/json",
         }
 
+    def _open(self, request: urllib.request.Request):
+        return urllib.request.urlopen(request, timeout=self.timeout_sec)
+
     def _request_json(self, path: str, payload: dict[str, object] | None = None,
                       *, reserve=None) -> tuple[dict, str | None]:
         url = f"{self.base_url}{path}"
@@ -152,21 +169,25 @@ class CloudRuClient:
             req = urllib.request.Request(url, data=data, headers=self._headers(), method=method)
             request_id = reserve() if reserve is not None else None
             try:
-                with urllib.request.urlopen(req, timeout=self.timeout_sec) as resp:
+                with self._open(req) as resp:
                     return json.loads(resp.read().decode("utf-8")), request_id
             except urllib.error.HTTPError as exc:
                 last_err = exc
-                if exc.code in {429, 500, 502, 503, 504} and attempt < self.max_retries:
+                detail = exc.read(2048).decode("utf-8", errors="replace")
+                if self.api_key:
+                    detail = detail.replace(self.api_key, "[redacted]")
+                error = CloudRuHTTPError(exc.code, " ".join(detail.split())[:300])
+                exc.close()
+                if error.retryable and attempt < self.max_retries:
                     time.sleep(1.5 * attempt)
                     continue
-                body = exc.read().decode("utf-8", errors="replace")[:300]
-                raise RuntimeError(f"Cloud.ru API HTTP {exc.code}: {body}") from exc
+                raise error from None
             except (urllib.error.URLError, TimeoutError) as exc:
                 last_err = exc
                 if attempt < self.max_retries:
                     time.sleep(1.5 * attempt)
                     continue
-                raise RuntimeError(f"Cloud.ru API connection error: {exc}") from exc
+                raise CloudRuConnectionError(f"Cloud.ru API connection error: {exc}") from exc
 
         raise RuntimeError(f"Cloud.ru API failed after {self.max_retries} attempts: {last_err}")
 

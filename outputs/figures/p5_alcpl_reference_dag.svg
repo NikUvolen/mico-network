@@ -1,0 +1,798 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+    "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" >
+<svg contentScriptType="text/ecmascript" width="2255.6084"
+     xmlns:xlink="http://www.w3.org/1999/xlink" zoomAndPan="magnify"
+     contentStyleType="text/css"
+     viewBox="-1124.911377 -9.199955 2255.608398 588.399902" height="588.3999"
+     preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"
+     version="1.1">
+    <g id="edges">
+        <path fill="none" stroke-width="1.6"
+              d="M -522.219116,286.859589 L -148.061737,376.280853"
+              class="id_AL-DM-005 id_AL-DM-031" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -537.874512,1.411467 L -1044.250977,92.177063"
+              class="id_AL-DM-007 id_AL-DM-017" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -522.469299,2.699690 L -280.061432,89.600616"
+              class="id_AL-DM-007 id_AL-DM-026" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -522.056519,0.949222 L 249.113022,93.101555"
+              class="id_AL-DM-007 id_AL-DM-101" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -787.651123,98.161392 L -147.197693,373.677216"
+              class="id_AL-DM-009 id_AL-DM-031" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -787.125488,191.411469 L -280.748993,282.177063"
+              class="id_AL-DM-011 id_AL-DM-012" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -787.056519,190.949219 L -15.886972,283.101563"
+              class="id_AL-DM-011 id_AL-DM-083" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -1052.031982,95.714119 L -15.936127,188.571762"
+              class="id_AL-DM-017 id_AL-DM-066" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -272.530701,192.699692 L -514.938599,279.600616"
+              class="id_AL-DM-019 id_AL-DM-005" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -522.469299,192.699692 L -280.061432,279.600616"
+              class="id_AL-DM-021 id_AL-DM-012" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -522.125488,191.411469 L -15.749002,282.177063"
+              class="id_AL-DM-021 id_AL-DM-083" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -272.530701,2.699690 L -514.938599,89.600616"
+              class="id_AL-DM-022 id_AL-DM-023" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -272.874512,1.411467 L -779.250977,92.177063"
+              class="id_AL-DM-022 id_AL-DM-009" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -257.031921,0.714119 L 779.063843,93.571762"
+              class="id_AL-DM-022 id_AL-DM-036" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -522.056519,95.949219 L 249.113022,188.101563"
+              class="id_AL-DM-023 id_AL-DM-067" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -530.000000,103.000000 L -530.000000,174.000000"
+              class="id_AL-DM-023 id_AL-DM-021" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -537.530701,97.699692 L -779.938599,184.600616"
+              class="id_AL-DM-023 id_AL-DM-011" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 787.469299,192.699692 L 545.061401,279.600616"
+              class="id_AL-DM-024 id_AL-DM-112" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -258.498444,99.661499 L -13.003139,275.677002"
+              class="id_AL-DM-026 id_AL-DM-083" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -265.000000,103.000000 L -265.000000,174.000000"
+              class="id_AL-DM-026 id_AL-DM-019" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 787.469299,97.699692 L 545.061401,184.600616"
+              class="id_AL-DM-036 id_AL-DM-037" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 522.469299,192.699692 L 280.061432,279.600616"
+              class="id_AL-DM-037 id_AL-DM-099" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 257.125488,191.411469 L -249.250992,282.177063"
+              class="id_AL-DM-067 id_AL-DM-012" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 257.469299,192.699692 L 15.061431,279.600616"
+              class="id_AL-DM-067 id_AL-DM-083" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 0.000000,8.000000 L 0.000000,269.000000"
+              class="id_AL-DM-071 id_AL-DM-083" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -5.447550,5.858686 L -254.104904,273.282623"
+              class="id_AL-DM-071 id_AL-DM-012" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 0.000000,8.000000 L 0.000000,79.000000"
+              class="id_AL-DM-071 id_AL-DM-014" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 7.530716,2.699690 L 514.938599,184.600616"
+              class="id_AL-DM-071 id_AL-DM-037" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 7.874500,1.411467 L 514.250977,92.177063"
+              class="id_AL-DM-071 id_AL-DM-008" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 0.000000,483.000000 L 0.000000,554.000000"
+              class="id_AL-DM-092 id_AL-DM-046" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 258.498444,99.661499 L -119.496864,370.677002"
+              class="id_AL-DM-101 id_AL-DM-031" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 1052.469238,97.699692 L 810.061401,184.600616"
+              class="id_AL-DM-102 id_AL-DM-024" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 259.552460,5.858686 L 10.895100,273.282623"
+              class="id_AL-DM-110 id_AL-DM-083" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 272.874512,1.411467 L 779.250977,92.177063"
+              class="id_AL-DM-110 id_AL-DM-036" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 259.217285,5.528130 L -120.934570,368.943756"
+              class="id_AL-DM-110 id_AL-DM-031" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 272.530701,2.699690 L 514.938599,89.600616"
+              class="id_AL-DM-110 id_AL-DM-008" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 261.102386,6.986310 L 7.795250,461.027374"
+              class="id_AL-DM-110 id_AL-DM-092" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 522.080994,286.135559 L -116.662003,377.728882"
+              class="id_AL-DM-112 id_AL-DM-031" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 522.219116,286.859589 L 148.061737,376.280853"
+              class="id_AL-DM-112 id_AL-DM-119" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 537.874512,1.411467 L 1044.250977,92.177063"
+              class="id_AL-DM-114 id_AL-DM-102" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 125.998428,384.661499 L 13.003139,465.677002"
+              class="id_AL-DM-119 id_AL-DM-092" stroke-opacity="0.75686276"
+              stroke="#46788e"/>
+    </g>
+    <g id="arrows">
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-005 id_AL-DM-031"
+                  points="-140.280869,378.140411 -148.991531,380.171295 -147.131943,372.390411"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-007 id_AL-DM-017"
+                  points="-1052.125488,93.588531 -1044.956665,88.239815 -1043.545288,96.114311"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-007 id_AL-DM-026"
+                  points="-272.530701,92.300308 -281.411285,93.365974 -278.711578,85.835258"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-007 id_AL-DM-101"
+                  points="257.056519,94.050781 248.638412,97.073296 249.587631,89.129814"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-009 id_AL-DM-031"
+                  points="-139.848846,376.838623 -148.778381,377.351654 -145.617004,370.002777"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-011 id_AL-DM-012"
+                  points="-272.874512,283.588531 -281.454712,286.114319 -280.043274,278.239807"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-011 id_AL-DM-083"
+                  points="-7.943486,284.050781 -16.361584,287.073303 -15.412361,279.129822"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-017 id_AL-DM-066"
+                  points="-7.968063,189.285889 -16.293186,192.555786 -15.579067,184.587738"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-019 id_AL-DM-005"
+                  points="-522.469299,282.300323 -516.288452,275.835266 -513.588745,283.365967"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-021 id_AL-DM-012"
+                  points="-272.530701,282.300323 -281.411285,283.365967 -278.711578,275.835266"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-021 id_AL-DM-083"
+                  points="-7.874501,283.588531 -16.454735,286.114319 -15.043268,278.239807"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-022 id_AL-DM-023"
+                  points="-522.469299,92.300308 -516.288452,85.835258 -513.588745,93.365974"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-022 id_AL-DM-009"
+                  points="-787.125488,93.588531 -779.956726,88.239815 -778.545227,96.114311"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-022 id_AL-DM-036"
+                  points="787.031921,94.285881 778.706787,97.555794 779.420898,89.587730"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-023 id_AL-DM-067"
+                  points="257.056519,189.050781 248.638412,192.073303 249.587631,184.129822"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-023 id_AL-DM-021"
+                  points="-530.000000,182.000000 -534.000000,174.000000 -526.000000,174.000000"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-023 id_AL-DM-011"
+                  points="-787.469299,187.300308 -781.288452,180.835266 -778.588745,188.365967"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-024 id_AL-DM-112"
+                  points="537.530701,282.300323 543.711548,275.835266 546.411255,283.365967"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-026 id_AL-DM-083"
+                  points="-6.501569,280.338501 -15.333890,278.927795 -10.672387,272.426208"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-026 id_AL-DM-019"
+                  points="-265.000000,182.000000 -269.000000,174.000000 -261.000000,174.000000"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-036 id_AL-DM-037"
+                  points="537.530701,187.300308 543.711548,180.835266 546.411255,188.365967"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-037 id_AL-DM-099"
+                  points="272.530701,282.300323 278.711578,275.835266 281.411285,283.365967"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-067 id_AL-DM-012"
+                  points="-257.125488,283.588531 -249.956726,278.239807 -248.545258,286.114319"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-067 id_AL-DM-083"
+                  points="7.530715,282.300323 13.711586,275.835266 16.411276,283.365967"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-071 id_AL-DM-083"
+                  points="0.000000,277.000000 -4.000000,269.000000 4.000000,269.000000"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-071 id_AL-DM-012"
+                  points="-259.552460,279.141327 -257.034241,270.558838 -251.175568,276.006409"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-071 id_AL-DM-014"
+                  points="0.000000,87.000000 -4.000000,79.000000 4.000000,79.000000"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-071 id_AL-DM-037"
+                  points="522.469299,187.300308 513.588745,188.365967 516.288452,180.835266"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-071 id_AL-DM-008"
+                  points="522.125488,93.588531 513.545227,96.114311 514.956726,88.239815"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-092 id_AL-DM-046"
+                  points="0.000000,562.000000 -4.000000,554.000000 4.000000,554.000000"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-101 id_AL-DM-031"
+                  points="-125.998428,375.338501 -121.827614,367.426208 -117.166115,373.927795"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-102 id_AL-DM-024"
+                  points="802.530701,187.300308 808.711548,180.835266 811.411255,188.365967"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-110 id_AL-DM-083"
+                  points="5.447550,279.141327 7.965756,270.558838 13.824443,276.006409"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-110 id_AL-DM-036"
+                  points="787.125488,93.588531 778.545227,96.114311 779.956726,88.239815"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-110 id_AL-DM-031"
+                  points="-126.717285,374.471863 -123.698631,366.052399 -118.170509,371.835114"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-110 id_AL-DM-008"
+                  points="522.469299,92.300308 513.588745,93.365974 516.288452,85.835258"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-110 id_AL-DM-092"
+                  points="3.897625,468.013702 4.302096,459.078552 11.288404,462.976196"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-112 id_AL-DM-031"
+                  points="-124.581001,378.864441 -117.229782,373.769379 -116.094223,381.688385"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-112 id_AL-DM-119"
+                  points="140.280869,378.140411 147.131943,372.390411 148.991531,380.171295"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-114 id_AL-DM-102"
+                  points="1052.125488,93.588531 1043.545288,96.114311 1044.956665,88.239815"
+                  stroke="none"/>
+        <polyline fill="#46788e" fill-opacity="0.75686276"
+                  class="id_AL-DM-119 id_AL-DM-092"
+                  points="6.501569,470.338501 10.672387,462.426208 15.333890,468.927795"
+                  stroke="none"/>
+    </g>
+    <g id="nodes">
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-530.0"
+                class="id_AL-DM-005" cy="285.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-530.0"
+                class="id_AL-DM-007" cy="-0.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="530.0"
+                class="id_AL-DM-008" cy="95.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-795.0"
+                class="id_AL-DM-009" cy="95.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-795.0"
+                class="id_AL-DM-011" cy="190.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-265.0"
+                class="id_AL-DM-012" cy="285.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="0.0"
+                class="id_AL-DM-014" cy="95.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-1060.0"
+                class="id_AL-DM-017" cy="95.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-265.0"
+                class="id_AL-DM-019" cy="190.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-530.0"
+                class="id_AL-DM-021" cy="190.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-265.0"
+                class="id_AL-DM-022" cy="-0.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-530.0"
+                class="id_AL-DM-023" cy="95.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="795.0"
+                class="id_AL-DM-024" cy="190.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-265.0"
+                class="id_AL-DM-026" cy="95.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-132.5"
+                class="id_AL-DM-031" cy="380.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="795.0"
+                class="id_AL-DM-036" cy="95.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="530.0"
+                class="id_AL-DM-037" cy="190.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="0.0"
+                class="id_AL-DM-046" cy="570.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="0.0"
+                class="id_AL-DM-066" cy="190.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="265.0"
+                class="id_AL-DM-067" cy="190.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="0.0"
+                class="id_AL-DM-071" cy="-0.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="0.0"
+                class="id_AL-DM-083" cy="285.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="0.0"
+                class="id_AL-DM-092" cy="475.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="265.0"
+                class="id_AL-DM-099" cy="285.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="265.0"
+                class="id_AL-DM-101" cy="95.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="1060.0"
+                class="id_AL-DM-102" cy="95.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="265.0"
+                class="id_AL-DM-110" cy="-0.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="530.0"
+                class="id_AL-DM-112" cy="285.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="530.0"
+                class="id_AL-DM-114" cy="-0.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="132.5"
+                class="id_AL-DM-119" cy="380.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+    </g>
+    <g id="node-labels-outline">
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-005" x="-530.0" stroke-linejoin="round"
+              y="290.28558" font-size="16">
+            Anomaly detection
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-007" x="-530.0" stroke-linejoin="round"
+              y="5.2855787" font-size="16">
+            Arithmetic mean
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-008" x="530.0" stroke-linejoin="round"
+              y="100.285576" font-size="16">
+            Artificial neural network
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-009" x="-795.0" stroke-linejoin="round"
+              y="100.285576" font-size="16">
+            Association rule learning
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-011" x="-795.0" stroke-linejoin="round"
+              y="195.28558" font-size="16">
+            Bayes&apos; theorem
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-012" x="-265.0" stroke-linejoin="round"
+              y="290.28558" font-size="16">
+            Bayesian network
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-014" x="0.0" stroke-linejoin="round"
+              y="100.285576" font-size="16">
+            Boosting (machine learning)
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-017" x="-1060.0" stroke-linejoin="round"
+              y="100.285576" font-size="16">
+            Central tendency
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-019" x="-265.0" stroke-linejoin="round"
+              y="195.28558" font-size="16">
+            Cluster analysis
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-021" x="-530.0" stroke-linejoin="round"
+              y="195.28558" font-size="16">
+            Conditional independence
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-022" x="-265.0" stroke-linejoin="round"
+              y="5.2855787" font-size="16">
+            Conditional probability
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-023" x="-530.0" stroke-linejoin="round"
+              y="100.285576" font-size="16">
+            Conditional probability distribution
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-024" x="795.0" stroke-linejoin="round"
+              y="195.28558" font-size="16">
+            Confidence interval
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-026" x="-265.0" stroke-linejoin="round"
+              y="100.285576" font-size="16">
+            Correlation and dependence
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-031" x="-132.5" stroke-linejoin="round"
+              y="385.28558" font-size="16">
+            Data mining
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-036" x="795.0" stroke-linejoin="round"
+              y="100.285576" font-size="16">
+            Decision tree
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-037" x="530.0" stroke-linejoin="round"
+              y="195.28558" font-size="16">
+            Decision tree learning
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-046" x="0.0" stroke-linejoin="round" y="575.2856"
+              font-size="16">
+            F1 score
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-066" x="0.0" stroke-linejoin="round" y="195.28558"
+              font-size="16">
+            Level of measurement
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-067" x="265.0" stroke-linejoin="round"
+              y="195.28558" font-size="16">
+            Likelihood function
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-071" x="0.0" stroke-linejoin="round" y="5.2855787"
+              font-size="16">
+            Machine learning
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-083" x="0.0" stroke-linejoin="round" y="290.28558"
+              font-size="16">
+            Naive Bayes classifier
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-092" x="0.0" stroke-linejoin="round" y="480.28558"
+              font-size="16">
+            Precision and recall
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-099" x="265.0" stroke-linejoin="round"
+              y="290.28558" font-size="16">
+            Random forest
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-101" x="265.0" stroke-linejoin="round"
+              y="100.285576" font-size="16">
+            Regression analysis
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-102" x="1060.0" stroke-linejoin="round"
+              y="100.285576" font-size="16">
+            Sample (statistics)
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-110" x="265.0" stroke-linejoin="round"
+              y="5.2855787" font-size="16">
+            Statistical classification
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-112" x="530.0" stroke-linejoin="round"
+              y="290.28558" font-size="16">
+            Statistical hypothesis testing
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-114" x="530.0" stroke-linejoin="round"
+              y="5.2855787" font-size="16">
+            Statistical population
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-119" x="132.5" stroke-linejoin="round"
+              y="385.28558" font-size="16">
+            Type I and type II errors
+        </text>
+    </g>
+    <g id="node-labels">
+        <text font-size="16" x="-530.0" y="290.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-005" font-weight="bold">
+            Anomaly detection
+        </text>
+        <text font-size="16" x="-530.0" y="5.2855787" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-007" font-weight="bold">
+            Arithmetic mean
+        </text>
+        <text font-size="16" x="530.0" y="100.285576" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-008" font-weight="bold">
+            Artificial neural network
+        </text>
+        <text font-size="16" x="-795.0" y="100.285576" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-009" font-weight="bold">
+            Association rule learning
+        </text>
+        <text font-size="16" x="-795.0" y="195.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-011" font-weight="bold">
+            Bayes&apos; theorem
+        </text>
+        <text font-size="16" x="-265.0" y="290.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-012" font-weight="bold">
+            Bayesian network
+        </text>
+        <text font-size="16" x="0.0" y="100.285576" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-014" font-weight="bold">
+            Boosting (machine learning)
+        </text>
+        <text font-size="16" x="-1060.0" y="100.285576" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-017" font-weight="bold">
+            Central tendency
+        </text>
+        <text font-size="16" x="-265.0" y="195.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-019" font-weight="bold">
+            Cluster analysis
+        </text>
+        <text font-size="16" x="-530.0" y="195.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-021" font-weight="bold">
+            Conditional independence
+        </text>
+        <text font-size="16" x="-265.0" y="5.2855787" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-022" font-weight="bold">
+            Conditional probability
+        </text>
+        <text font-size="16" x="-530.0" y="100.285576" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-023" font-weight="bold">
+            Conditional probability distribution
+        </text>
+        <text font-size="16" x="795.0" y="195.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-024" font-weight="bold">
+            Confidence interval
+        </text>
+        <text font-size="16" x="-265.0" y="100.285576" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-026" font-weight="bold">
+            Correlation and dependence
+        </text>
+        <text font-size="16" x="-132.5" y="385.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-031" font-weight="bold">
+            Data mining
+        </text>
+        <text font-size="16" x="795.0" y="100.285576" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-036" font-weight="bold">
+            Decision tree
+        </text>
+        <text font-size="16" x="530.0" y="195.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-037" font-weight="bold">
+            Decision tree learning
+        </text>
+        <text font-size="16" x="0.0" y="575.2856" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-046" font-weight="bold">
+            F1 score
+        </text>
+        <text font-size="16" x="0.0" y="195.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-066" font-weight="bold">
+            Level of measurement
+        </text>
+        <text font-size="16" x="265.0" y="195.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-067" font-weight="bold">
+            Likelihood function
+        </text>
+        <text font-size="16" x="0.0" y="5.2855787" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-071" font-weight="bold">
+            Machine learning
+        </text>
+        <text font-size="16" x="0.0" y="290.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-083" font-weight="bold">
+            Naive Bayes classifier
+        </text>
+        <text font-size="16" x="0.0" y="480.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-092" font-weight="bold">
+            Precision and recall
+        </text>
+        <text font-size="16" x="265.0" y="290.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-099" font-weight="bold">
+            Random forest
+        </text>
+        <text font-size="16" x="265.0" y="100.285576" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-101" font-weight="bold">
+            Regression analysis
+        </text>
+        <text font-size="16" x="1060.0" y="100.285576" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-102" font-weight="bold">
+            Sample (statistics)
+        </text>
+        <text font-size="16" x="265.0" y="5.2855787" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-110" font-weight="bold">
+            Statistical classification
+        </text>
+        <text font-size="16" x="530.0" y="290.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-112" font-weight="bold">
+            Statistical hypothesis testing
+        </text>
+        <text font-size="16" x="530.0" y="5.2855787" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-114" font-weight="bold">
+            Statistical population
+        </text>
+        <text font-size="16" x="132.5" y="385.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-119" font-weight="bold">
+            Type I and type II errors
+        </text>
+    </g>
+</svg>

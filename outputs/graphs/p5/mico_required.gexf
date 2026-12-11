@@ -1,0 +1,162 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns:viz="http://www.gexf.net/1.2draft/viz" xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-12">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="0" title="strength" type="string" />
+      <attribute id="1" title="confidence" type="double" />
+      <attribute id="2" title="explanation" type="string" />
+    </attributes>
+    <nodes>
+      <node id="PY-01" label="Динамическая типизация">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-662.5" y="0.0" z="0.0" />
+      </node>
+      <node id="PY-02" label="Изменяемые и неизменяемые типы">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-397.5" y="-95.0" z="0.0" />
+      </node>
+      <node id="PY-03" label="Срезы последовательностей">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-397.5" y="0.0" z="0.0" />
+      </node>
+      <node id="PY-04" label="Область видимости LEGB">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-132.5" y="0.0" z="0.0" />
+      </node>
+      <node id="PY-05" label="Хешируемость ключей словаря">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-397.5" y="-190.0" z="0.0" />
+      </node>
+      <node id="PY-06" label="Списковые включения">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-132.5" y="-190.0" z="0.0" />
+      </node>
+      <node id="PY-07" label="Упаковка аргументов *args и **kwargs">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="132.5" y="0.0" z="0.0" />
+      </node>
+      <node id="PY-08" label="Блоки try/except/else/finally">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="397.5" y="0.0" z="0.0" />
+      </node>
+      <node id="PY-09" label="Протокол итератора">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-132.5" y="-95.0" z="0.0" />
+      </node>
+      <node id="PY-10" label="Генераторы и yield">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-285.0" z="0.0" />
+      </node>
+      <node id="PY-11" label="Замыкания и nonlocal">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="132.5" y="-95.0" z="0.0" />
+      </node>
+      <node id="PY-12" label="Декораторы и functools.wraps">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="132.5" y="-190.0" z="0.0" />
+      </node>
+      <node id="PY-13" label="Менеджеры контекста with">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="397.5" y="-95.0" z="0.0" />
+      </node>
+      <node id="PY-14" label="Глобальная блокировка интерпретатора GIL">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="662.5" y="0.0" z="0.0" />
+      </node>
+      <node id="PY-15" label="Поверхностное и глубокое копирование">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="397.5" y="-190.0" z="0.0" />
+      </node>
+    </nodes>
+    <edges>
+      <edge source="PY-01" target="PY-02" id="0">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="Понимание динамической типизации и привязки имён к объектам необходимо для осознания различий между изменяемыми и неизменяемыми типами." />
+        </attvalues>
+      </edge>
+      <edge source="PY-01" target="PY-05" id="1">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="Понимание динамической типизации и того, что тип привязан к объекту, необходимо для осознания, почему только неизменяемые (хешируемые) объекты могут использоваться в качестве ключей словаря." />
+        </attvalues>
+      </edge>
+      <edge source="PY-02" target="PY-05" id="2">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Понимание различия изменяемых и неизменяемых объектов необходимо, чтобы понять, почему только неизменяемые типы могут быть хешируемыми и использоваться в качестве ключей словаря." />
+        </attvalues>
+      </edge>
+      <edge source="PY-02" target="PY-15" id="3">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Понимание изменяемых и неизменяемых объектов необходимо, чтобы понять, как работают поверхностные и глубокие копии." />
+        </attvalues>
+      </edge>
+      <edge source="PY-04" target="PY-11" id="4">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Понимание порядка поиска имён по правилу LEGB необходимо для понимания замыканий и использования nonlocal." />
+        </attvalues>
+      </edge>
+      <edge source="PY-04" target="PY-12" id="5">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="Понимание правил LEGB необходимо для понимания замыканий, используемых в декораторах и functools.wraps." />
+        </attvalues>
+      </edge>
+      <edge source="PY-08" target="PY-13" id="6">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Понимание работы блоков else и finally в обработке исключений необходимо для понимания протокола __enter__/__exit__ менеджеров контекста." />
+        </attvalues>
+      </edge>
+      <edge source="PY-09" target="PY-06" id="7">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Понимание протокола итератора необходимо для понимания работы списковых включений, которые используют итерацию." />
+        </attvalues>
+      </edge>
+      <edge source="PY-09" target="PY-10" id="8">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Понимание протокола итератора необходимо, чтобы понять, как работает генератор, который реализует тот же протокол." />
+        </attvalues>
+      </edge>
+      <edge source="PY-11" target="PY-12" id="9">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Понимание замыканий и nonlocal необходимо для создания и понимания декораторов, которые реализуются как функции‑обёртки, использующие замыкание." />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

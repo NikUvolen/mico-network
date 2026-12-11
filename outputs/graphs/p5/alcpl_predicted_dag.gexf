@@ -1,0 +1,1203 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns:viz="http://www.gexf.net/1.2draft/viz" xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-12">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="0" title="strength" type="string" />
+      <attribute id="1" title="confidence" type="double" />
+      <attribute id="2" title="explanation" type="string" />
+    </attributes>
+    <nodes>
+      <node id="AL-DM-005" label="Anomaly detection">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-1140.0" z="0.0" />
+      </node>
+      <node id="AL-DM-007" label="Arithmetic mean">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="132.5" y="-190.0" z="0.0" />
+      </node>
+      <node id="AL-DM-008" label="Artificial neural network">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-132.5" y="-760.0" z="0.0" />
+      </node>
+      <node id="AL-DM-009" label="Association rule learning">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-530.0" y="-950.0" z="0.0" />
+      </node>
+      <node id="AL-DM-011" label="Bayes' theorem">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-380.0" z="0.0" />
+      </node>
+      <node id="AL-DM-012" label="Bayesian network">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-265.0" y="-950.0" z="0.0" />
+      </node>
+      <node id="AL-DM-014" label="Boosting (machine learning)">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-265.0" y="-1140.0" z="0.0" />
+      </node>
+      <node id="AL-DM-017" label="Central tendency">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-397.5" y="-285.0" z="0.0" />
+      </node>
+      <node id="AL-DM-019" label="Cluster analysis">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-950.0" z="0.0" />
+      </node>
+      <node id="AL-DM-021" label="Conditional independence">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-265.0" y="-380.0" z="0.0" />
+      </node>
+      <node id="AL-DM-022" label="Conditional probability">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-132.5" y="-95.0" z="0.0" />
+      </node>
+      <node id="AL-DM-023" label="Conditional probability distribution">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-132.5" y="-190.0" z="0.0" />
+      </node>
+      <node id="AL-DM-024" label="Confidence interval">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-132.5" y="-285.0" z="0.0" />
+      </node>
+      <node id="AL-DM-026" label="Correlation and dependence">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="132.5" y="-285.0" z="0.0" />
+      </node>
+      <node id="AL-DM-031" label="Data mining">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-855.0" z="0.0" />
+      </node>
+      <node id="AL-DM-036" label="Decision tree">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="265.0" y="-950.0" z="0.0" />
+      </node>
+      <node id="AL-DM-037" label="Decision tree learning">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-265.0" y="-1045.0" z="0.0" />
+      </node>
+      <node id="AL-DM-046" label="F1 score">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="265.0" y="-1045.0" z="0.0" />
+      </node>
+      <node id="AL-DM-066" label="Level of measurement">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-132.5" y="0.0" z="0.0" />
+      </node>
+      <node id="AL-DM-067" label="Likelihood function">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="397.5" y="-285.0" z="0.0" />
+      </node>
+      <node id="AL-DM-071" label="Machine learning">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-665.0" z="0.0" />
+      </node>
+      <node id="AL-DM-083" label="Naive Bayes classifier">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-1045.0" z="0.0" />
+      </node>
+      <node id="AL-DM-092" label="Precision and recall">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="530.0" y="-950.0" z="0.0" />
+      </node>
+      <node id="AL-DM-099" label="Random forest">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="265.0" y="-1140.0" z="0.0" />
+      </node>
+      <node id="AL-DM-101" label="Regression analysis">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-570.0" z="0.0" />
+      </node>
+      <node id="AL-DM-102" label="Sample (statistics)">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="132.5" y="-95.0" z="0.0" />
+      </node>
+      <node id="AL-DM-110" label="Statistical classification">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="132.5" y="-760.0" z="0.0" />
+      </node>
+      <node id="AL-DM-112" label="Statistical hypothesis testing">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="265.0" y="-380.0" z="0.0" />
+      </node>
+      <node id="AL-DM-114" label="Statistical population">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="132.5" y="0.0" z="0.0" />
+      </node>
+      <node id="AL-DM-119" label="Type I and type II errors">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-475.0" z="0.0" />
+      </node>
+    </nodes>
+    <edges>
+      <edge source="AL-DM-007" target="AL-DM-005" id="0">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Understanding the arithmetic mean is needed to grasp basic statistical thresholds used in anomaly detection." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-007" target="AL-DM-017" id="1">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.9" />
+          <attvalue for="2" value="Understanding the arithmetic mean provides a basic example of a measure of central tendency." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-007" target="AL-DM-024" id="2">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding confidence intervals relies on knowing how the arithmetic mean is used as a point estimate." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-007" target="AL-DM-026" id="3">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Understanding correlation and dependence relies on knowing how to compute and interpret the arithmetic mean of variables." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-007" target="AL-DM-101" id="4">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.8" />
+          <attvalue for="2" value="El cálculo de la media aritmética es útil para comprender los conceptos básicos de ajuste y error en el análisis de regresión." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-007" target="AL-DM-112" id="5">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.8" />
+          <attvalue for="2" value="了解算术平均数有助于理解假设检验中的均值检验和抽样分布。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-011" target="AL-DM-012" id="6">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Bayes' theorem provides the probabilistic foundation needed to understand Bayesian networks." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-011" target="AL-DM-083" id="7">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.99" />
+          <attvalue for="2" value="Understanding Bayes' theorem is necessary to grasp how the Naive Bayes classifier computes class probabilities." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-012" target="AL-DM-005" id="8">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.73" />
+          <attvalue for="2" value="Understanding Bayesian networks provides a probabilistic modeling foundation that aids many anomaly detection methods." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-012" target="AL-DM-083" id="9">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.7" />
+          <attvalue for="2" value="了解贝叶斯网络的条件独立和图结构有助于把朴素贝叶斯视为其特例。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-017" target="AL-DM-005" id="10">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding central tendency is needed to identify deviations that constitute anomalies." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-017" target="AL-DM-012" id="11">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.92" />
+          <attvalue for="2" value="了解中心趋势有助于理解贝叶斯网络所需的概率统计基础。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-017" target="AL-DM-071" id="12">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding central tendency is a fundamental statistical prerequisite for grasping machine learning concepts." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-021" target="AL-DM-012" id="13">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding conditional independence is essential before learning Bayesian networks." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-021" target="AL-DM-071" id="14">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.9" />
+          <attvalue for="2" value="Understanding conditional independence is needed to grasp many probabilistic machine learning models." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-021" target="AL-DM-083" id="15">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Naive Bayes relies on the assumption that features are conditionally independent given the class." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-021" target="AL-DM-110" id="16">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.85" />
+          <attvalue for="2" value="Conditional independence is needed to understand Naive Bayes, a common statistical classification method." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-022" target="AL-DM-005" id="17">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.8" />
+          <attvalue for="2" value="Understanding conditional probability aids in grasping probabilistic models used for anomaly detection." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-022" target="AL-DM-008" id="18">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.8" />
+          <attvalue for="2" value="Conditional probability provides a basis for understanding the probabilistic interpretations used in neural network training." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-022" target="AL-DM-009" id="19">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding conditional probability is needed to grasp the confidence metric in association rule learning." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-022" target="AL-DM-011" id="20">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.98" />
+          <attvalue for="2" value="Understanding conditional probability is necessary to derive and apply Bayes' theorem." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-022" target="AL-DM-012" id="21">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding conditional probability is essential before learning Bayesian networks." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-022" target="AL-DM-021" id="22">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding conditional probability is needed to grasp conditional independence." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-022" target="AL-DM-023" id="23">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Understanding conditional probability is needed to grasp conditional probability distributions." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-022" target="AL-DM-031" id="24">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.8" />
+          <attvalue for="2" value="Understanding conditional probability aids in grasping probabilistic models used in data mining." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-022" target="AL-DM-037" id="25">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.8" />
+          <attvalue for="2" value="Decision tree learning uses information gain, which relies on conditional probability to compute entropy." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-022" target="AL-DM-071" id="26">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Understanding conditional probability is essential for grasping probabilistic models and learning algorithms in machine learning." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-022" target="AL-DM-083" id="27">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.98" />
+          <attvalue for="2" value="Understanding conditional probability is needed to derive and apply the Bayes rule used in the Naive Bayes classifier." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-022" target="AL-DM-092" id="28">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.75" />
+          <attvalue for="2" value="Conditional probability provides the basis for interpreting precision and recall as conditional probabilities of correct classification." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-022" target="AL-DM-110" id="29">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.9" />
+          <attvalue for="2" value="Statistical classification methods often rely on conditional probability to model class likelihoods." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-022" target="AL-DM-112" id="30">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Understanding conditional probability is needed to grasp the concepts of statistical hypothesis testing." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-022" target="AL-DM-119" id="31">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Understanding Type I and Type II errors relies on conditional probability to compute error rates." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-023" target="AL-DM-005" id="32">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="Anomaly detection often relies on modeling conditional probability distributions to identify outliers." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-023" target="AL-DM-009" id="33">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding conditional probability distributions is needed to grasp the confidence and lift measures used in association rule learning." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-023" target="AL-DM-011" id="34">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding conditional probability distributions is needed to apply Bayes' theorem." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-023" target="AL-DM-012" id="35">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding conditional probability distributions is needed to define the local probability tables in a Bayesian network." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-023" target="AL-DM-021" id="36">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding conditional probability distributions is needed to grasp conditional independence." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-023" target="AL-DM-031" id="37">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.7" />
+          <attvalue for="2" value="了解条件概率分布有助于理解数据挖掘中的概率模型和推断。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-023" target="AL-DM-067" id="38">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.96" />
+          <attvalue for="2" value="Para entender la función de verosimilitud se necesita conocer primero la distribución de probabilidad condicional." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-023" target="AL-DM-071" id="39">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Understanding conditional probability distributions is essential for grasping the probabilistic foundations of machine learning." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-023" target="AL-DM-083" id="40">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Understanding conditional probability distributions is needed to grasp how Naive Bayes computes class probabilities." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-023" target="AL-DM-101" id="41">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.8" />
+          <attvalue for="2" value="Understanding conditional probability distributions provides the probabilistic foundation needed to grasp regression analysis concepts." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-023" target="AL-DM-110" id="42">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.9" />
+          <attvalue for="2" value="Statistical classification often relies on conditional probability distributions to model class‑conditional likelihoods." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-023" target="AL-DM-119" id="43">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.85" />
+          <attvalue for="2" value="理解 I 类和 II 类错误需要掌握条件概率分布的概念。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-024" target="AL-DM-112" id="44">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.7" />
+          <attvalue for="2" value="Understanding confidence intervals aids the interpretation and construction of hypothesis tests." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-026" target="AL-DM-005" id="45">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="Understanding correlation and dependence is needed to grasp how anomalies deviate from expected relationships." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-026" target="AL-DM-009" id="46">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding correlation and dependence is needed to grasp the concepts behind association rule learning." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-026" target="AL-DM-012" id="47">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding correlation and dependence is needed to grasp conditional independence in Bayesian networks." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-026" target="AL-DM-019" id="48">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.9" />
+          <attvalue for="2" value="了解相关性有助于进行聚类分析。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-026" target="AL-DM-021" id="49">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding correlation and dependence is needed before grasping conditional independence." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-026" target="AL-DM-083" id="50">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.82" />
+          <attvalue for="2" value="了解相关性和依赖性有助于理解朴素贝叶斯分类器中条件独立的假设。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-026" target="AL-DM-101" id="51">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="理解相关性和依赖性是进行回归分析的基本前提。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-026" target="AL-DM-112" id="52">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.73" />
+          <attvalue for="2" value="了解相关性和依赖性有助于理解统计假设检验中关于独立性和关联性的检验。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-031" target="AL-DM-005" id="53">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Anomaly detection is a specific technique that builds on general data mining concepts." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-031" target="AL-DM-009" id="54">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Data mining provides the foundational concepts and framework needed to understand association rule learning." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-031" target="AL-DM-012" id="55">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.7" />
+          <attvalue for="2" value="Understanding the broader concepts and tasks of data mining helps grasp the role and use of Bayesian networks." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-031" target="AL-DM-019" id="56">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.9" />
+          <attvalue for="2" value="Data mining provides the overall framework in which cluster analysis is applied." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-031" target="AL-DM-036" id="57">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Data mining provides the foundational concepts and context needed to understand decision tree algorithms." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-031" target="AL-DM-037" id="58">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.75" />
+          <attvalue for="2" value="Data mining provides the broader context and concepts that facilitate learning decision tree algorithms." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-031" target="AL-DM-046" id="59">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.9" />
+          <attvalue for="2" value="了解数据挖掘的分类模型和评估方法是理解F1分数的前提。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-031" target="AL-DM-083" id="60">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.75" />
+          <attvalue for="2" value="Data mining provides the context in which Naive Bayes is applied." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-031" target="AL-DM-092" id="61">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.92" />
+          <attvalue for="2" value="Data mining introduces classification and evaluation, which makes understanding precision and recall easier." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-031" target="AL-DM-099" id="62">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Data mining provides the foundational concepts and workflow needed to understand and apply the Random forest algorithm." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-036" target="AL-DM-014" id="63">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.85" />
+          <attvalue for="2" value="Understanding decision trees is needed to grasp how boosting ensembles combine weak tree learners." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-036" target="AL-DM-037" id="64">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding the structure of a decision tree is needed before learning how to train (learn) decision trees." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-036" target="AL-DM-099" id="65">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding decision trees is needed to grasp how random forests combine multiple trees." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-037" target="AL-DM-014" id="66">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="Understanding decision tree learning is needed to grasp how boosting combines weak learners such as decision trees." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-037" target="AL-DM-099" id="67">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Understanding decision tree learning is needed to grasp how random forests combine multiple trees." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-046" target="AL-DM-005" id="68">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.9" />
+          <attvalue for="2" value="Understanding the F1 score is needed to evaluate the performance of anomaly detection." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-066" target="AL-DM-007" id="69">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.9" />
+          <attvalue for="2" value="Understanding level of measurement is needed before learning arithmetic mean." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-066" target="AL-DM-017" id="70">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Understanding the level of measurement is needed to select appropriate measures of central tendency." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-066" target="AL-DM-019" id="71">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="Understanding levels of measurement is needed to choose appropriate similarity measures and clustering methods." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-066" target="AL-DM-022" id="72">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.82" />
+          <attvalue for="2" value="Understanding the level of measurement informs which probability models are appropriate, aiding the grasp of conditional probability." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-066" target="AL-DM-026" id="73">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Understanding the level of measurement is needed to know when correlation and dependence can be meaningfully applied." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-066" target="AL-DM-031" id="74">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="Understanding levels of measurement is needed to correctly interpret and preprocess data before applying data mining techniques." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-066" target="AL-DM-037" id="75">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="了解测量水平有助于在决策树学习中正确处理属性类型。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-066" target="AL-DM-101" id="76">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.85" />
+          <attvalue for="2" value="Knowing the level of measurement of variables guides the choice and interpretation of regression models." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-066" target="AL-DM-112" id="77">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.9" />
+          <attvalue for="2" value="Understanding levels of measurement is needed to select appropriate statistical hypothesis tests." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-067" target="AL-DM-005" id="78">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="了解似然函数是理解异常检测中基于概率模型的方法的前提。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-067" target="AL-DM-011" id="79">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Understanding the likelihood function is needed to apply Bayes' theorem." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-067" target="AL-DM-071" id="80">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="Understanding the likelihood function is essential for grasping probabilistic models and parameter estimation in machine learning." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-067" target="AL-DM-083" id="81">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Understanding the likelihood function is needed to formulate the Naive Bayes classifier." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-067" target="AL-DM-110" id="82">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.72" />
+          <attvalue for="2" value="了解似然函数有助于理解基于生成模型的统计分类方法，如朴素贝叶斯。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-067" target="AL-DM-112" id="83">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="Understanding the likelihood function is needed to formulate and evaluate statistical hypothesis tests, especially likelihood‑ratio tests." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-071" target="AL-DM-005" id="84">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding machine learning fundamentals is needed before learning anomaly detection techniques." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-071" target="AL-DM-008" id="85">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="了解机器学习的基本概念和方法是学习人工神经网络的前提。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-071" target="AL-DM-012" id="86">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="了解机器学习的基本概念有助于学习贝叶斯网络。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-071" target="AL-DM-014" id="87">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Boosting is an advanced machine‑learning technique that assumes prior knowledge of general machine‑learning concepts." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-071" target="AL-DM-036" id="88">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="了解机器学习的基本概念后才能学习决策树模型。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-071" target="AL-DM-037" id="89">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding general machine learning concepts is needed before learning decision tree algorithms." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-071" target="AL-DM-046" id="90">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Understanding machine learning provides the context needed to interpret the F1 score as an evaluation metric." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-071" target="AL-DM-083" id="91">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.8" />
+          <attvalue for="2" value="Naive Bayes는 머신러닝의 한 분류 알고리즘이므로 머신러닝의 기본 개념을 먼저 이해하면 학습이 용이합니다." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-071" target="AL-DM-092" id="92">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.85" />
+          <attvalue for="2" value="Understanding precision and recall requires prior knowledge of machine learning prediction tasks." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-071" target="AL-DM-099" id="93">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="了解机器学习的基本概念是理解随机森林算法的前提。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-071" target="AL-DM-110" id="94">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.92" />
+          <attvalue for="2" value="Statistical classification is a specific machine learning task, so understanding general machine learning concepts precedes learning classification." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-092" target="AL-DM-005" id="95">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.8" />
+          <attvalue for="2" value="了解精确率和召回率有助于评估异常检测的效果。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-092" target="AL-DM-046" id="96">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Precision and recall must be understood first to compute and interpret the F1 score." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-101" target="AL-DM-008" id="97">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Understanding regression analysis provides essential concepts of supervised learning and loss functions needed for artificial neural networks." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-101" target="AL-DM-031" id="98">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.7" />
+          <attvalue for="2" value="Understanding regression analysis provides a foundational statistical tool that facilitates learning data mining techniques." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-101" target="AL-DM-071" id="99">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding regression analysis provides essential statistical foundations for machine learning algorithms." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-101" target="AL-DM-099" id="100">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.85" />
+          <attvalue for="2" value="Regression analysis provides the statistical foundation needed to understand how random forests make predictions." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-005" id="101">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.8" />
+          <attvalue for="2" value="Understanding statistical samples provides the basis for recognizing normal patterns, which aids learning anomaly detection." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-007" id="102">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="了解样本的概念是计算和解释算术平均数的前提。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-009" id="103">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="了解统计抽样概念对于理解关联规则学习中的支持度和置信度是必要的。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-017" id="104">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="了解样本的概念后才能计算和解释中心趋势指标。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-019" id="105">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.9" />
+          <attvalue for="2" value="Understanding statistical samples is needed before applying cluster analysis." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-024" id="106">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Para comprender intervalos de confianza es necesario entender primero qué es una muestra." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-026" id="107">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.9" />
+          <attvalue for="2" value="Correlation and dependence are defined and estimated using a statistical sample." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-031" id="108">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.85" />
+          <attvalue for="2" value="Understanding statistical sampling aids comprehension of data mining processes." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-036" id="109">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.9" />
+          <attvalue for="2" value="A sample is needed to build and evaluate a decision tree." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-037" id="110">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="了解统计抽样的概念对于理解决策树学习中使用的训练样本是必要的。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-067" id="111">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding a sample is needed before defining a likelihood function." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-071" id="112">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Understanding statistical sampling is needed to grasp how machine learning models are trained on data." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-083" id="113">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.9" />
+          <attvalue for="2" value="Understanding statistical samples is required to grasp the Naive Bayes classifier." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-099" id="114">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding statistical sampling is needed to grasp how random forests use bootstrap samples." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-101" id="115">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.9" />
+          <attvalue for="2" value="Regression analysis requires understanding of statistical samples." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-110" id="116">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding what a sample is essential before learning how to build and evaluate statistical classification models." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-112" id="117">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Understanding what a sample is essential before performing statistical hypothesis testing." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-119" id="118">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.9" />
+          <attvalue for="2" value="Understanding Type I and Type II errors relies on knowledge of samples and sampling variability." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-110" target="AL-DM-014" id="119">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Statistical classification provides the fundamental concepts of class labels and error metrics that are needed to understand boosting algorithms." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-110" target="AL-DM-031" id="120">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.85" />
+          <attvalue for="2" value="Statistical classification is a fundamental technique needed to perform data mining tasks." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-110" target="AL-DM-036" id="121">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding the principles of statistical classification is needed before learning decision tree methods." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-110" target="AL-DM-037" id="122">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Statistical classification concepts must be understood before learning decision tree learning." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-110" target="AL-DM-092" id="123">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.92" />
+          <attvalue for="2" value="Statistical classification provides the context needed to understand precision and recall as evaluation measures." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-110" target="AL-DM-099" id="124">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Statistical classification concepts must be understood before learning the Random forest algorithm." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-112" target="AL-DM-005" id="125">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="Statistical hypothesis testing provides the fundamental framework for detecting anomalies." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-112" target="AL-DM-031" id="126">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="Statistical hypothesis testing provides essential concepts for evaluating patterns discovered in data mining." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-112" target="AL-DM-101" id="127">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Statistical hypothesis testing is needed to evaluate the significance of regression coefficients." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-112" target="AL-DM-119" id="128">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding statistical hypothesis testing is needed to define and interpret Type I and Type II errors." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-114" target="AL-DM-005" id="129">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="Understanding a statistical population is needed to define normal behavior before detecting anomalies." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-114" target="AL-DM-007" id="130">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding a statistical population is needed before defining its arithmetic mean." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-114" target="AL-DM-017" id="131">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="了解统计总体是理解集中趋势度量（如均值、中位数）的前提。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-114" target="AL-DM-021" id="132">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="了解统计总体是理解条件独立所需的概率分布概念的前提。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-114" target="AL-DM-024" id="133">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="Understanding a statistical population is needed to define and interpret confidence intervals." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-114" target="AL-DM-026" id="134">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="Understanding correlation and dependence requires first knowing what a statistical population is." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-114" target="AL-DM-071" id="135">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.9" />
+          <attvalue for="2" value="Understanding statistical populations is needed to grasp sampling, generalization, and evaluation in machine learning." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-114" target="AL-DM-083" id="136">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.85" />
+          <attvalue for="2" value="Understanding a statistical population provides the foundational probability concepts needed for the Naive Bayes classifier." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-114" target="AL-DM-101" id="137">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding the concept of a statistical population is needed to grasp regression analysis assumptions and interpretation." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-114" target="AL-DM-102" id="138">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="了解总体是理解抽样的前提" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-114" target="AL-DM-112" id="139">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding a statistical population is required before performing statistical hypothesis testing." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-114" target="AL-DM-119" id="140">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding a statistical population is needed to define null and alternative hypotheses, which underlie Type I and Type II error concepts." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-119" target="AL-DM-005" id="141">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.85" />
+          <attvalue for="2" value="Understanding Type I and Type II errors is needed to evaluate and interpret anomaly detection results." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-119" target="AL-DM-037" id="142">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.7" />
+          <attvalue for="2" value="了解 I 类和 II 类错误有助于在学习决策树时评估其分类错误率。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-119" target="AL-DM-046" id="143">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="了解 I 类和 II 类错误是理解精确率、召回率及其调和平均数 F1 分数的前提。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-119" target="AL-DM-071" id="144">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.7" />
+          <attvalue for="2" value="了解 I 类和 II 类错误有助于理解机器学习中的模型评估和统计显著性。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-119" target="AL-DM-083" id="145">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="了解第一类和第二类错误是评估朴素贝叶斯分类器性能的前提。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-119" target="AL-DM-101" id="146">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="理解 I 类和 II 类错误是进行回归分析中显著性检验的前提。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-119" target="AL-DM-110" id="147">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.93" />
+          <attvalue for="2" value="了解第一类和第二类错误是统计分类中评估误分类率的基础。" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

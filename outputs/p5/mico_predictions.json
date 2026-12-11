@@ -1,0 +1,1160 @@
+{
+  "config_sha256": "35db87efac312c1a729a19aa69fbccb978bb8b88a2f78127c460c1f077ba5913",
+  "predictions": [
+    {
+      "a": "PY-01",
+      "b": "PY-02",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "Понимание динамической типизации и привязки имён к объектам необходимо для осознания различий между изменяемыми и неизменяемыми типами."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-01",
+      "b": "PY-03",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание динамической типизации не требуется для изучения синтаксиса срезов последовательностей."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-01",
+      "b": "PY-04",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Понимание динамической типизации не требуется для изучения правила LEGB и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-01",
+      "b": "PY-05",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "Понимание динамической типизации и того, что тип привязан к объекту, необходимо для осознания, почему только неизменяемые (хешируемые) объекты могут использоваться в качестве ключей словаря."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-01",
+      "b": "PY-06",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание динамической типизации не является необходимым условием для изучения списковых включений."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-01",
+      "b": "PY-07",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание динамической типизации не требуется для освоения упаковки аргументов *args и **kwargs."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-01",
+      "b": "PY-08",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание динамической типизации не требуется для понимания работы блоков try/except/else/finally."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-01",
+      "b": "PY-09",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.85,
+        "explanation": "Понимание динамической типизации помогает понять, что итератор — это объект с методами __iter__ и __next__, а типы определяются объектами в памяти."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-01",
+      "b": "PY-10",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Понимание динамической типизации не является необходимым условием для изучения генераторов и оператора yield."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-01",
+      "b": "PY-11",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание динамической типизации не требуется для изучения замыканий и оператора nonlocal."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-01",
+      "b": "PY-12",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание динамической типизации не является обязательным предшествующим знанием для использования декораторов и functools.wraps."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-01",
+      "b": "PY-13",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Понимание динамической типизации не является обязательным предшествующим знанием для изучения менеджеров контекста with."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-01",
+      "b": "PY-14",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание динамической типизации не требуется для изучения GIL, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-01",
+      "b": "PY-15",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание динамической типизации не является необходимым условием для изучения поверхностного и глубокого копирования."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-02",
+      "b": "PY-03",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание изменяемости объектов не требуется для освоения синтаксиса срезов."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-02",
+      "b": "PY-04",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание изменяемых и неизменяемых типов не требуется для изучения правила LEGB и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-02",
+      "b": "PY-05",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Понимание различия изменяемых и неизменяемых объектов необходимо, чтобы понять, почему только неизменяемые типы могут быть хешируемыми и использоваться в качестве ключей словаря."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-02",
+      "b": "PY-06",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Знание о mutability не является обязательным для понимания списковых включений."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-02",
+      "b": "PY-07",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание изменяемых и неизменяемых типов не требуется для освоения *args и **kwargs."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-02",
+      "b": "PY-08",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание изменяемых и неизменяемых типов не требуется для понимания работы блоков try/except/else/finally."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-02",
+      "b": "PY-09",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание изменяемых и неизменяемых типов не требуется для изучения протокола итератора."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-02",
+      "b": "PY-10",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Понимание изменяемых и неизменяемых типов не является обязательным для изучения генераторов и yield."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-02",
+      "b": "PY-11",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Знание о mutability не является обязательным для понимания замыканий и оператора nonlocal."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-02",
+      "b": "PY-12",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание изменяемых и неизменяемых типов не является необходимым для понимания декораторов и functools.wraps."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-02",
+      "b": "PY-13",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Понимание изменяемых и неизменяемых типов не является обязательным для изучения менеджеров контекста."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-02",
+      "b": "PY-14",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание изменяемых и неизменяемых типов не является необходимым для изучения GIL и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-02",
+      "b": "PY-15",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Понимание изменяемых и неизменяемых объектов необходимо, чтобы понять, как работают поверхностные и глубокие копии."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-03",
+      "b": "PY-04",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание срезов последовательностей не требует знания правила поиска имён LEGB, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-03",
+      "b": "PY-05",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание срезов последовательностей не требуется для понимания хешируемости ключей словаря и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-03",
+      "b": "PY-06",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание срезов не требуется для освоения списковых включений, они независимы."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-03",
+      "b": "PY-07",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Срезы последовательностей и упаковка аргументов относятся к разным аспектам Python и не требуют предварительного знания друг друга."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-03",
+      "b": "PY-08",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание срезов последовательностей не требуется для изучения блоков try/except/else/finally и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-03",
+      "b": "PY-09",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Понимание срезов не требует знания протокола итератора, а лишь индексации и шагов."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-03",
+      "b": "PY-10",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Знание срезов не является обязательным предшествующим для понимания генераторов и yield."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-03",
+      "b": "PY-11",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Понимание срезов последовательностей не требуется для изучения замыканий и оператора nonlocal, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-03",
+      "b": "PY-12",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Знание срезов последовательностей не требуется для понимания декораторов и functools.wraps, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-03",
+      "b": "PY-13",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Понимание срезов последовательностей не требуется для изучения менеджеров контекста with."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-03",
+      "b": "PY-14",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание срезов последовательностей не требуется для изучения GIL и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-03",
+      "b": "PY-15",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание срезов последовательностей не является обязательным предшествующим знанием для различения поверхностного и глубокого копирования."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-04",
+      "b": "PY-05",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание правила LEGB не требуется для понимания хешируемости ключей словаря."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-04",
+      "b": "PY-06",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.7,
+        "explanation": "Понимание правила LEGB не является обязательным для изучения списковых включений, хотя знание областей видимости может облегчить их использование."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-04",
+      "b": "PY-07",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание правила LEGB не требуется для изучения *args и **kwargs, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-04",
+      "b": "PY-08",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание правила LEGB не требуется для изучения блоков try/except/else/finally и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-04",
+      "b": "PY-09",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание правила LEGB не требуется для понимания протокола итератора."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-04",
+      "b": "PY-10",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание правила LEGB не требуется для понимания генераторов и yield, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-04",
+      "b": "PY-11",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Понимание порядка поиска имён по правилу LEGB необходимо для понимания замыканий и использования nonlocal."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-04",
+      "b": "PY-12",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "Понимание правил LEGB необходимо для понимания замыканий, используемых в декораторах и functools.wraps."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-04",
+      "b": "PY-13",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание правила LEGB не требуется для изучения протокола менеджеров контекста with."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-04",
+      "b": "PY-14",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание правила LEGB не требуется для изучения GIL и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-04",
+      "b": "PY-15",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание правила LEGB не требуется для изучения различий между copy.copy и copy.deepcopy."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-05",
+      "b": "PY-06",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание хешируемости ключей словаря не требуется для освоения списковых включений, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-05",
+      "b": "PY-07",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание хешируемости ключей словаря не требуется для понимания *args и **kwargs."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-05",
+      "b": "PY-08",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание хешируемости ключей словаря не требует знания блоков try/except/else/finally и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-05",
+      "b": "PY-09",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание хешируемости ключей словаря не требуется для изучения протокола итератора."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-05",
+      "b": "PY-10",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Понимание хешируемости ключей словаря не требуется для изучения генераторов и yield, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-05",
+      "b": "PY-11",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание хешируемости ключей словаря не требуется для изучения замыканий и оператора nonlocal, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-05",
+      "b": "PY-12",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание хешируемости ключей словаря не требуется для понимания применения @functools.wraps в декораторах."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-05",
+      "b": "PY-13",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание хешируемости ключей словаря не требуется для изучения протокола менеджера контекста with."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-05",
+      "b": "PY-14",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание хешируемости ключей словаря не требуется для изучения GIL и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-05",
+      "b": "PY-15",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание хешируемости ключей словаря не требуется для изучения различий между поверхностным и глубоким копированием."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-06",
+      "b": "PY-07",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Списковые включения и упаковка аргументов относятся к разным конструкциям и не зависят друг от друга для понимания."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-06",
+      "b": "PY-08",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Списковые включения и блоки обработки исключений относятся к разным конструкциям и не требуют знания друг друга."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-06",
+      "b": "PY-09",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Понимание протокола итератора необходимо для понимания работы списковых включений, которые используют итерацию."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-06",
+      "b": "PY-10",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.9,
+        "explanation": "Понимание списковых включений вводит синтаксис и концепцию итерации, что облегчает изучение генераторов и оператора yield."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-06",
+      "b": "PY-11",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Списковые включения и замыкания относятся к разным аспектам Python и не требуют предшествующего знания друг друга."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-06",
+      "b": "PY-12",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Понимание списковых включений не требуется для понимания декораторов и functools.wraps."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-06",
+      "b": "PY-13",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание списковых включений не требуется для изучения менеджеров контекста и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-06",
+      "b": "PY-14",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание списковых включений не требуется для изучения GIL и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-06",
+      "b": "PY-15",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание списковых включений не является обязательным для изучения поверхностного и глубокого копирования, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-07",
+      "b": "PY-08",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание *args и **kwargs не требуется для изучения блоков try/except/else/finally и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-07",
+      "b": "PY-09",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание *args и **kwargs не требуется для изучения протокола итератора и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-07",
+      "b": "PY-10",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание *args и **kwargs не является обязательным для изучения генераторов и оператора yield."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-07",
+      "b": "PY-11",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Знание *args и **kwargs не является необходимым для понимания замыканий и оператора nonlocal."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-07",
+      "b": "PY-12",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Понимание *args и **kwargs не является обязательным для понимания назначения functools.wraps в декораторах."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-07",
+      "b": "PY-13",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Знание *args и **kwargs не является обязательным предшествующим для понимания менеджеров контекста with."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-07",
+      "b": "PY-14",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Знание *args и **kwargs не является обязательным для понимания работы GIL, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-07",
+      "b": "PY-15",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Знание *args и **kwargs не требуется для понимания различий между copy.copy и copy.deepcopy."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-08",
+      "b": "PY-09",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Знание блоков try/except/else/finally не требуется для понимания протокола итератора и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-08",
+      "b": "PY-10",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Знание блоков обработки исключений не требуется для понимания генераторов и yield, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-08",
+      "b": "PY-11",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Знание блоков обработки исключений не требуется для понимания замыканий и оператора nonlocal, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-08",
+      "b": "PY-12",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Знание блоков try/except/else/finally не требуется для понимания декораторов и functools.wraps."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-08",
+      "b": "PY-13",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Понимание работы блоков else и finally в обработке исключений необходимо для понимания протокола __enter__/__exit__ менеджеров контекста."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-08",
+      "b": "PY-14",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание конструкции try/except/else/finally не требуется для изучения работы GIL в CPython."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-08",
+      "b": "PY-15",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Знание блоков обработки исключений не требуется для понимания различий между поверхностным и глубоким копированием."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-09",
+      "b": "PY-10",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Понимание протокола итератора необходимо, чтобы понять, как работает генератор, который реализует тот же протокол."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-09",
+      "b": "PY-11",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Знание протокола итератора не требуется для понимания замыканий и оператора nonlocal, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-09",
+      "b": "PY-12",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Знание протокола итератора не требуется для понимания назначения functools.wraps в декораторах."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-09",
+      "b": "PY-13",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Знание протокола итератора не требуется для понимания протокола менеджера контекста."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-09",
+      "b": "PY-14",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Знание протокола итератора не требуется для понимания работы GIL и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-09",
+      "b": "PY-15",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Знание протокола итератора не требуется для понимания различий между copy.copy и copy.deepcopy."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-10",
+      "b": "PY-11",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание генераторов с yield не требует знания замыканий и оператора nonlocal."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-10",
+      "b": "PY-12",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание генераторов и yield не требуется для понимания декораторов и functools.wraps, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-10",
+      "b": "PY-13",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание генераторов с yield не требует знания менеджеров контекста with, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-10",
+      "b": "PY-14",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание генераторов не требуется для изучения GIL и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-10",
+      "b": "PY-15",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание генераторов и yield не требуется для изучения поверхностного и глубокого копирования, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-11",
+      "b": "PY-12",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Понимание замыканий и nonlocal необходимо для создания и понимания декораторов, которые реализуются как функции‑обёртки, использующие замыкание."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-11",
+      "b": "PY-13",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание замыканий и nonlocal не требуется для изучения менеджеров контекста with."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-11",
+      "b": "PY-14",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание замыканий и оператора nonlocal не требуется для изучения GIL и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-11",
+      "b": "PY-15",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание замыканий и nonlocal не требуется для различения поверхностного и глубокого копирования, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-12",
+      "b": "PY-13",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание декораторов и functools.wraps не требует знания менеджеров контекста with."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-12",
+      "b": "PY-14",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Понимание декораторов и functools.wraps не требует знания о GIL, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-12",
+      "b": "PY-15",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание декораторов с functools.wraps не требует знания различий между copy.copy и copy.deepcopy."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-13",
+      "b": "PY-14",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Понимание менеджеров контекста не требует знания GIL, и наоборот."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-13",
+      "b": "PY-15",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание менеджеров контекста не требует знания различий между поверхностным и глубоким копированием."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "PY-14",
+      "b": "PY-15",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Понимание GIL не требуется для различения поверхностного и глубокого копирования, и наоборот."
+      },
+      "attempts": 1
+    }
+  ]
+}

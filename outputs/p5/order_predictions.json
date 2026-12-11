@@ -1,0 +1,137 @@
+{
+  "config_sha256": "35db87efac312c1a729a19aa69fbccb978bb8b88a2f78127c460c1f077ba5913",
+  "predictions": [
+    {
+      "a": "AL-DM-096",
+      "b": "AL-DM-004",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Pruning decision trees and alpha–beta pruning are distinct techniques in different domains and do not depend on each other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-005",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.7,
+        "explanation": "Cluster analysis provides a basis for defining normal groups, which aids the understanding of anomaly detection."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-065",
+      "b": "AL-DM-007",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "El cálculo del promedio es necesario para comprender el método de mínimos cuadrados."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-066",
+      "b": "AL-DM-007",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "了解测量水平后才能判断算术平均数的适用条件。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-089",
+      "b": "AL-DM-007",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "了解算术平均是理解泊松回归中均值概念的前提。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-052",
+      "b": "AL-DM-008",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Genetic algorithms and artificial neural networks are separate learning methods without a required prerequisite relationship."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-011",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.98,
+        "explanation": "Understanding conditional probability distributions is needed to derive and apply Bayes' theorem."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-028",
+      "b": "AL-DM-019",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding the general concepts of cluster analysis is needed before learning the specific DBSCAN algorithm."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-108",
+      "b": "AL-DM-019",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Cluster analysis provides the general concepts and goals that are needed to understand the specific method of spectral clustering."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-067",
+      "b": "AL-DM-022",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding conditional probability is needed to grasp the concept of a likelihood function."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-090",
+      "b": "AL-DM-051",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Positive and negative predictive values are classification performance metrics, while gain in information retrieval is a separate relevance weighting concept, with no direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-113",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Statistical hypothesis testing relies on understanding statistical models to formulate null and alternative hypotheses."
+      },
+      "attempts": 1
+    }
+  ]
+}

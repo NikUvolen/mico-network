@@ -1,0 +1,4790 @@
+{
+  "config_sha256": "35db87efac312c1a729a19aa69fbccb978bb8b88a2f78127c460c1f077ba5913",
+  "predictions": [
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-007",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.95,
+        "explanation": "Understanding the arithmetic mean is needed to grasp basic statistical thresholds used in anomaly detection."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-008",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Anomaly detection does not require prior knowledge of artificial neural networks, nor vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-009",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Anomaly detection and association rule learning are independent techniques without a clear learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-011",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Anomaly detection does not require prior knowledge of Bayes' theorem, though Bayesian methods can be applied."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-012",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.73,
+        "explanation": "Understanding Bayesian networks provides a probabilistic modeling foundation that aids many anomaly detection methods."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-014",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Anomaly detection does not require prior knowledge of boosting, nor does boosting depend on anomaly detection."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-017",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding central tendency is needed to identify deviations that constitute anomalies."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-019",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Anomaly detection does not require prior knowledge of cluster analysis."
+      },
+      "attempts": 3
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-021",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Anomaly detection does not require prior knowledge of conditional independence."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-022",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.8,
+        "explanation": "Understanding conditional probability aids in grasping probabilistic models used for anomaly detection."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-023",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "Anomaly detection often relies on modeling conditional probability distributions to identify outliers."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-024",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.7,
+        "explanation": "Anomaly detection does not require prior knowledge of confidence intervals, though familiarity with them can be helpful."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-026",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "Understanding correlation and dependence is needed to grasp how anomalies deviate from expected relationships."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-031",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Anomaly detection is a specific technique that builds on general data mining concepts."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-036",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Anomaly detection does not require prior knowledge of decision trees, nor vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-037",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Anomaly detection does not require prior knowledge of decision tree learning, nor vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-046",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "Understanding the F1 score is needed to evaluate the performance of anomaly detection."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.7,
+        "explanation": "Understanding levels of measurement is not a prerequisite for learning anomaly detection."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "了解似然函数是理解异常检测中基于概率模型的方法的前提。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding machine learning fundamentals is needed before learning anomaly detection techniques."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Anomaly detection does not require prior knowledge of the Naive Bayes classifier."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.8,
+        "explanation": "了解精确率和召回率有助于评估异常检测的效果。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Anomaly detection does not require prior knowledge of random forest, nor does random forest depend on anomaly detection."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Anomaly detection does not require prior knowledge of regression analysis, nor does regression analysis depend on anomaly detection."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.8,
+        "explanation": "Understanding statistical samples provides the basis for recognizing normal patterns, which aids learning anomaly detection."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Anomaly detection and statistical classification are distinct topics with no direct prerequisite relationship."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "Statistical hypothesis testing provides the fundamental framework for detecting anomalies."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "Understanding a statistical population is needed to define normal behavior before detecting anomalies."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.85,
+        "explanation": "Understanding Type I and Type II errors is needed to evaluate and interpret anomaly detection results."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-008",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Understanding arithmetic mean is not required to learn artificial neural networks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-009",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "El promedio aritmético no es necesario para aprender reglas de asociación."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-011",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "El cálculo de la media aritmética no es necesario para comprender el teorema de Bayes."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-012",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding the arithmetic mean is not required to learn Bayesian networks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-014",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "El cálculo de la media aritmética no es un requisito previo para entender el boosting en aprendizaje automático."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-017",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.9,
+        "explanation": "Understanding the arithmetic mean provides a basic example of a measure of central tendency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-019",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding the arithmetic mean is not required to learn cluster analysis."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-021",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "El cálculo de la media aritmética no es necesario ni facilita directamente la comprensión de la independencia condicional."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-022",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "No clear prerequisite relationship between arithmetic mean and conditional probability."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-023",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Knowing the arithmetic mean is not required to understand conditional probability distributions."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-024",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding confidence intervals relies on knowing how the arithmetic mean is used as a point estimate."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-026",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding correlation and dependence relies on knowing how to compute and interpret the arithmetic mean of variables."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-031",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.7,
+        "explanation": "Understanding the arithmetic mean is helpful but not required as a prerequisite for learning data mining."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-036",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "El cálculo de la media aritmética no es necesario para comprender los árboles de decisión."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-037",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "El cálculo de la media aritmética no es necesario para comprender el aprendizaje de árboles de decisión."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-046",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Calculating the F1 score relies on precision and recall, not on the arithmetic mean."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "Understanding level of measurement is needed before learning arithmetic mean."
+      },
+      "attempts": 2
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.78,
+        "explanation": "El cálculo de la media aritmética no es un requisito necesario para comprender la función de verosimilitud."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "El cálculo de la media aritmética no es un requisito necesario para aprender conceptos de aprendizaje automático."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding the arithmetic mean is not required to learn how a Naive Bayes classifier works."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Knowing how to compute an arithmetic mean is not a prerequisite for understanding precision and recall."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Knowing the arithmetic mean is not a prerequisite for learning random forest algorithms."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.8,
+        "explanation": "El cálculo de la media aritmética es útil para comprender los conceptos básicos de ajuste y error en el análisis de regresión."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "了解样本的概念是计算和解释算术平均数的前提。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "El cálculo de la media aritmética no es un requisito previo para la clasificación estadística."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.8,
+        "explanation": "了解算术平均数有助于理解假设检验中的均值检验和抽样分布。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding a statistical population is needed before defining its arithmetic mean."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding arithmetic mean is not required to grasp Type I and Type II errors in hypothesis testing."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-009",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Artificial neural networks and association rule learning are independent techniques without a learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-011",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Artificial neural networks and Bayes' theorem are independent concepts without a direct learning prerequisite relationship."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-012",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Artificial neural networks and Bayesian networks are distinct modeling approaches without a required learning order."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-014",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Boosting can be learned without prior knowledge of artificial neural networks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-017",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Understanding central tendency is not a prerequisite for learning artificial neural networks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-019",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Artificial neural networks and cluster analysis are independent topics with no direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-021",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding conditional independence is not required to learn artificial neural networks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-022",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.8,
+        "explanation": "Conditional probability provides a basis for understanding the probabilistic interpretations used in neural network training."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-023",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.82,
+        "explanation": "Learning artificial neural networks does not require prior knowledge of conditional probability distributions."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-024",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding artificial neural networks does not require knowledge of confidence intervals, and vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-026",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Correlation and dependence are basic statistical concepts, but they are not required prerequisites for learning artificial neural networks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-031",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Artificial neural networks are a specific technique that can be applied in data mining, but they are not required to learn data mining fundamentals."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-036",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Artificial neural networks and decision trees are independent learning topics without a prerequisite relationship."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-037",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Artificial neural networks and decision tree learning are independent modeling techniques without a prerequisite relationship."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-046",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding F1 score does not require prior knowledge of artificial neural networks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding levels of measurement is not required to learn artificial neural networks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.78,
+        "explanation": "Artificial neural network와 Likelihood function 사이에 명확한 학습 선후 관계는 없습니다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "了解机器学习的基本概念和方法是学习人工神经网络的前提。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding an artificial neural network is not required to learn a Naive Bayes classifier, nor vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Precision and recall are evaluation metrics that can be applied to any classifier, including neural networks, but they do not require prior knowledge of artificial neural networks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Artificial neural networks and random forests are independent machine learning models without a learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding regression analysis provides essential concepts of supervised learning and loss functions needed for artificial neural networks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding statistical samples is not a required prerequisite for learning artificial neural networks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.78,
+        "explanation": "Artificial neural network와 Statistical classification은 서로 필요조건이 아니라 별개의 주제이다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Artificial neural networks and statistical hypothesis testing are independent topics without a direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Learning about artificial neural networks does not require prior knowledge of statistical populations."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding Type I and Type II errors does not require knowledge of artificial neural networks, nor vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-011",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Association rule learning does not require Bayes' theorem, and Bayes' theorem is not needed to understand association rules."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-012",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Association rule learning and Bayesian networks are separate techniques without a direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-014",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Association rule learning and boosting are distinct techniques with no direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-017",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding central tendency is not required to learn association rule learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-019",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Association rule learning and cluster analysis are independent data mining techniques without a direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-021",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Learning association rule mining does not require prior knowledge of conditional independence."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-022",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding conditional probability is needed to grasp the confidence metric in association rule learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-023",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding conditional probability distributions is needed to grasp the confidence and lift measures used in association rule learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-024",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Association rule learning does not require knowledge of confidence intervals, and vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-026",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding correlation and dependence is needed to grasp the concepts behind association rule learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-031",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Data mining provides the foundational concepts and framework needed to understand association rule learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-036",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Association rule learning and decision trees are independent techniques without a required learning order."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-037",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Association rule learning and decision tree learning are independent techniques without a required learning order."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-046",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Association rule learning and F1 score are unrelated concepts; one does not need to be learned before the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Level of measurement is not required to understand association rule learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Association rule learning does not require understanding likelihood functions, and vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Association rule learning is a specific technique inside machine learning, not a prerequisite for learning machine learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Association rule learning and Naive Bayes classifier are independent techniques without a clear learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Learning association rule mining does not require prior knowledge of precision and recall, and vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Association rule learning and Random forest are independent techniques without a required learning order."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Association rule learning and regression analysis are independent techniques without a clear learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "了解统计抽样概念对于理解关联规则学习中的支持度和置信度是必要的。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Association rule learning and statistical classification are separate data‑mining tasks without a clear prerequisite relationship."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Learning association rule mining does not require prior knowledge of statistical hypothesis testing."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Learning association rule learning does not require prior understanding of statistical population."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-009",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Association rule learning does not require knowledge of Type I and Type II errors."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-012",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Bayes' theorem provides the probabilistic foundation needed to understand Bayesian networks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-014",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Bayes' theorem is not required to understand the concept of boosting in machine learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-017",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Bayes' theorem and central tendency are unrelated concepts with no prerequisite relationship."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-019",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Bayes' theorem is not required to understand cluster analysis."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-021",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Understanding Bayes' theorem does not require prior knowledge of conditional independence, nor does conditional independence depend on Bayes' theorem."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-022",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.98,
+        "explanation": "Understanding conditional probability is necessary to derive and apply Bayes' theorem."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-023",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding conditional probability distributions is needed to apply Bayes' theorem."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-024",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Bayes' theorem is not required to understand confidence intervals."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-026",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Bayes' theorem is not required to understand correlation and dependence."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-031",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Bayes' theorem is useful in data mining but not a required prerequisite to begin learning data mining."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-036",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Decision trees can be learned without prior knowledge of Bayes' theorem."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-037",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Bayes' theorem is not required to understand decision tree learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-046",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Bayes' theorem is not required to understand or compute the F1 score."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding levels of measurement is not required to grasp Bayes' theorem."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding the likelihood function is needed to apply Bayes' theorem."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.82,
+        "explanation": "Bayes' theorem is useful for understanding probabilistic models in machine learning but is not a required prerequisite for learning machine learning overall."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.99,
+        "explanation": "Understanding Bayes' theorem is necessary to grasp how the Naive Bayes classifier computes class probabilities."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding Bayes' theorem is not required to learn precision and recall, which are separate evaluation metrics."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Bayes' theorem and Random Forest belong to different methodological families and one is not required to understand the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Bayes' theorem is not required to understand regression analysis."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.93,
+        "explanation": "Bayes' theorem와 표본 개념은 직접적인 학습 선후 관계가 없습니다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Bayes' theorem is not required to learn statistical classification."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Bayes' theorem is not required to understand frequentist statistical hypothesis testing, though it can be useful for Bayesian approaches."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Bayes' theorem와 통계 모집단 사이에 학습 선후 관계는 없습니다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Bayes' theorem is not required to understand Type I and Type II errors in hypothesis testing."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-014",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Bayesian networks and boosting are independent concepts without a learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-017",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.92,
+        "explanation": "了解中心趋势有助于理解贝叶斯网络所需的概率统计基础。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-019",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding Bayesian networks is not required to learn cluster analysis, and vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-021",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding conditional independence is essential before learning Bayesian networks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-022",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding conditional probability is essential before learning Bayesian networks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-023",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding conditional probability distributions is needed to define the local probability tables in a Bayesian network."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-024",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Bayesian network과 confidence interval은 각각 확률 그래프와 통계 구간으로, 직접적인 학습 선후 관계가 없습니다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-026",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding correlation and dependence is needed to grasp conditional independence in Bayesian networks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-031",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.7,
+        "explanation": "Understanding the broader concepts and tasks of data mining helps grasp the role and use of Bayesian networks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-036",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Decision trees and Bayesian networks are independent topics."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-037",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Bayesian network과 Decision tree learning은 서로 학습에 선행 필요성이 없는 별개의 기법이다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-046",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Understanding Bayesian networks is not required to compute or interpret the F1 score."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding levels of measurement is not required to learn Bayesian networks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.78,
+        "explanation": "Bayesian network과 likelihood function은 서로 필요조건이 아니라 별개의 개념이다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.93,
+        "explanation": "了解机器学习的基本概念有助于学习贝叶斯网络。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.7,
+        "explanation": "了解贝叶斯网络的条件独立和图结构有助于把朴素贝叶斯视为其特例。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding Bayesian networks does not require knowledge of precision and recall, nor vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding Bayesian networks is not required to learn Random Forests, nor vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Regression analysis can be learned without prior knowledge of Bayesian networks, and Bayesian networks do not require regression analysis."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Understanding Bayesian networks does not require prior knowledge of statistical sampling."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Bayesian networks are not required to learn statistical classification, and classification does not depend on them."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Bayesian networks and statistical hypothesis testing are separate topics with no direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Bayesian network과 Statistical population 사이에 학습 선후 관계는 없습니다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Bayesian networks and Type I/II errors belong to different topics without a direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-017",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.78,
+        "explanation": "Boosting과 중앙 경향성은 학습 순서에 직접적인 종속성이 없습니다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-019",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Boosting과 군집 분석은 서로 다른 학습 패러다임이며 직접적인 학습 선행 관계가 없습니다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-021",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Boosting does not require understanding conditional independence, and conditional independence is not needed to learn boosting."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-022",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Boosting does not require understanding conditional probability as a prerequisite."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-023",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.78,
+        "explanation": "Boosting을 이해하는 데 조건부 확률 분포가 필수는 아니다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-024",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Boosting is an ensemble learning technique, while confidence intervals are a statistical inference tool; neither concept requires knowledge of the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-026",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Boosting does not require prior knowledge of correlation and dependence, and the concepts are not a prerequisite for each other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-031",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Boosting은 데이터 마이닝을 이해하는 데 필수가 아니다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-036",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.85,
+        "explanation": "Understanding decision trees is needed to grasp how boosting ensembles combine weak tree learners."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-037",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "Understanding decision tree learning is needed to grasp how boosting combines weak learners such as decision trees."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-046",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Boosting과 F1 점수는 학습 순서에 직접적인 선후 관계가 없습니다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Understanding levels of measurement is not required to learn boosting, and boosting does not depend on that concept."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.78,
+        "explanation": "Boosting does not require understanding likelihood functions."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Boosting is an advanced machine‑learning technique that assumes prior knowledge of general machine‑learning concepts."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Boosting does not require knowledge of Naive Bayes, and Naive Bayes does not depend on boosting concepts."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Boosting algorithms can be studied without prior knowledge of precision and recall, as they are evaluation metrics rather than foundational concepts for boosting."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Boosting and Random Forest are separate ensemble techniques; learning one is not required to understand the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Boosting and regression analysis are distinct topics; knowing regression analysis is not required to learn boosting."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Boosting does not fundamentally depend on understanding statistical sampling concepts."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Statistical classification provides the fundamental concepts of class labels and error metrics that are needed to understand boosting algorithms."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Boosting does not require understanding statistical hypothesis testing, nor does hypothesis testing depend on boosting."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Boosting과 통계적 모집단은 학습 순서에 직접적인 선후 관계가 없습니다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Boosting does not require prior knowledge of Type I and Type II errors."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-019",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Central tendency is not required to understand cluster analysis."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-021",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Central tendency does not need to be known to understand conditional independence."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-022",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding central tendency is not required to grasp conditional probability."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-023",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding conditional probability distributions does not require knowledge of central tendency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-024",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Understanding confidence intervals does not require prior knowledge of central tendency, though both relate to descriptive statistics."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-026",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Central tendency is not required to understand correlation and dependence."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-031",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Understanding central tendency is not required before learning data mining."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-036",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Central tendency measures are not required to understand decision trees."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-037",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Central tendency is a basic statistical concept, while decision tree learning does not require it as a prerequisite."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-046",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.93,
+        "explanation": "Understanding central tendency is not required to compute or interpret the F1 score."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding the level of measurement is needed to select appropriate measures of central tendency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding central tendency is not required to grasp the concept of a likelihood function."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding central tendency is a fundamental statistical prerequisite for grasping machine learning concepts."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding central tendency is not required to learn how a Naive Bayes classifier works."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Central tendency is not required to understand precision and recall."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Understanding central tendency is not a required prerequisite for learning random forest."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.82,
+        "explanation": "Understanding central tendency is not required to learn regression analysis, though it may be helpful."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.93,
+        "explanation": "了解样本的概念后才能计算和解释中心趋势指标。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding central tendency is not required to learn statistical classification."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding central tendency is not required to learn statistical hypothesis testing."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "了解统计总体是理解集中趋势度量（如均值、中位数）的前提。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-017",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Knowledge of central tendency is not required to understand Type I and Type II errors in hypothesis testing."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-021",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Cluster analysis does not require understanding conditional independence, and vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-022",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Cluster analysis does not require understanding conditional probability."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-023",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Cluster analysis can be performed without prior knowledge of conditional probability distributions, and the latter is not a required prerequisite."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-024",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Cluster analysis does not require knowledge of confidence intervals, and vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-026",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.9,
+        "explanation": "了解相关性有助于进行聚类分析。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-031",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "Data mining provides the overall framework in which cluster analysis is applied."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-036",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Cluster analysis and decision trees are separate techniques without a direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-037",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Cluster analysis and decision tree learning are independent techniques without a direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-046",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Cluster analysis does not require understanding the F1 score, and the F1 score is not needed to perform clustering."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "Understanding levels of measurement is needed to choose appropriate similarity measures and clustering methods."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Cluster analysis can be learned without prior knowledge of likelihood functions."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Cluster analysis is a specific technique within machine learning, not a prerequisite for understanding machine learning as a whole."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Cluster analysis and Naive Bayes classifier are independent topics with no prerequisite relationship."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Cluster analysis and precision/recall are unrelated concepts; one does not need to learn the other first."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Cluster analysis is an unsupervised technique, while Random Forest is a supervised ensemble method; learning one is not required to understand the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Cluster analysis and regression analysis are independent topics."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "Understanding statistical samples is needed before applying cluster analysis."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Cluster analysis and statistical classification are distinct techniques without a direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Cluster analysis and statistical hypothesis testing are distinct topics without a direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Cluster analysis does not require prior understanding of a statistical population, nor does a statistical population depend on cluster analysis."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Cluster analysis does not require knowledge of Type I and Type II errors."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-022",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding conditional probability is needed to grasp conditional independence."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-023",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding conditional probability distributions is needed to grasp conditional independence."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-024",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Conditional independence and confidence intervals belong to different statistical concepts without a direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-026",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding correlation and dependence is needed before grasping conditional independence."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-031",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Conditional independence is not a required prerequisite for learning data mining."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-036",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Conditional independence is not a prerequisite for learning decision trees."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-037",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Conditional independence is not required to understand decision tree learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-046",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Conditional independence and F1 score are unrelated concepts without a learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Conditional independence와 Level of measurement은 학습 의존성이 없습니다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Conditional independence and likelihood function are separate concepts without a direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "Understanding conditional independence is needed to grasp many probabilistic machine learning models."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Naive Bayes relies on the assumption that features are conditionally independent given the class."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Conditional independence is a probabilistic concept, while precision and recall are classification evaluation metrics, and neither requires understanding the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Conditional independence is not a prerequisite for understanding random forests."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Conditional independence is not required to learn regression analysis."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Conditional independence can be studied without prior knowledge of statistical sampling."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.85,
+        "explanation": "Conditional independence is needed to understand Naive Bayes, a common statistical classification method."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.7,
+        "explanation": "Conditional independence is not a required prerequisite for understanding statistical hypothesis testing."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "了解统计总体是理解条件独立所需的概率分布概念的前提。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Conditional independence and Type I/II errors are unrelated concepts in statistical inference."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-023",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding conditional probability is needed to grasp conditional probability distributions."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-024",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Conditional probability is not required to construct or interpret confidence intervals."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-026",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Conditional probability is not required to define or compute correlation and dependence."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-031",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.8,
+        "explanation": "Understanding conditional probability aids in grasping probabilistic models used in data mining."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-036",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Conditional probability is not required to learn decision trees."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-037",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.8,
+        "explanation": "Decision tree learning uses information gain, which relies on conditional probability to compute entropy."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-046",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding the F1 score does not require knowledge of conditional probability."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.82,
+        "explanation": "Understanding the level of measurement informs which probability models are appropriate, aiding the grasp of conditional probability."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.78,
+        "explanation": "Conditional probability is not required to define or use a likelihood function."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding conditional probability is essential for grasping probabilistic models and learning algorithms in machine learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.98,
+        "explanation": "Understanding conditional probability is needed to derive and apply the Bayes rule used in the Naive Bayes classifier."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.75,
+        "explanation": "Conditional probability provides the basis for interpreting precision and recall as conditional probabilities of correct classification."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Conditional probability is not a required prerequisite for learning random forests, though probabilistic intuition can be helpful."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.7,
+        "explanation": "Conditional probability is not a required prerequisite for learning regression analysis."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding samples does not require knowledge of conditional probability."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "Statistical classification methods often rely on conditional probability to model class likelihoods."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding conditional probability is needed to grasp the concepts of statistical hypothesis testing."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Conditional probability can be taught without needing the concept of a statistical population."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding Type I and Type II errors relies on conditional probability to compute error rates."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-024",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Confidence intervals rely on sampling distributions, not specifically on conditional probability distributions."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-026",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Understanding conditional probability distributions is not required to learn correlation and dependence, though both involve probability concepts."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-031",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.7,
+        "explanation": "了解条件概率分布有助于理解数据挖掘中的概率模型和推断。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-036",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding decision trees does not require prior knowledge of conditional probability distributions."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-037",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Understanding conditional probability distributions is not a required prerequisite for learning decision tree algorithms."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-046",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding conditional probability distributions is not required to learn or use the F1 score."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Understanding conditional probability distributions does not depend on knowing levels of measurement."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.96,
+        "explanation": "Para entender la función de verosimilitud se necesita conocer primero la distribución de probabilidad condicional."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding conditional probability distributions is essential for grasping the probabilistic foundations of machine learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding conditional probability distributions is needed to grasp how Naive Bayes computes class probabilities."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding conditional probability distributions is not required to learn precision and recall."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding conditional probability distributions is not required to learn how random forests work."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.8,
+        "explanation": "Understanding conditional probability distributions provides the probabilistic foundation needed to grasp regression analysis concepts."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "A conditional probability distribution is not required to understand the basic concept of a statistical sample, nor does a sample prerequisite conditional probability distribution."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "Statistical classification often relies on conditional probability distributions to model class‑conditional likelihoods."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Conditional probability distribution is not a required prerequisite for learning statistical hypothesis testing."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Conditional probability distribution does not require knowledge of statistical population."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.85,
+        "explanation": "理解 I 类和 II 类错误需要掌握条件概率分布的概念。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-026",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding confidence intervals does not require prior knowledge of correlation and dependence, nor vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-031",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Understanding confidence intervals is not a required prerequisite for learning data mining."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-036",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding confidence intervals is not required to learn decision trees."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-037",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding confidence intervals is not required to learn decision tree learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-046",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding confidence intervals is not required to learn the F1 score."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Confidence interval와 Level of measurement 사이에 학습 선후 관계는 없습니다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.78,
+        "explanation": "Confidence interval와 likelihood function 사이에 학습 선후 관계는 명확하지 않다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Understanding confidence intervals is not a required prerequisite for learning machine learning concepts."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding confidence intervals is not required to learn how a Naive Bayes classifier works."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Confidence intervals are not required to understand precision and recall."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding confidence intervals is not required to learn random forests."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.7,
+        "explanation": "Understanding confidence intervals is not required to learn regression analysis, though it can aid interpretation of results."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Para comprender intervalos de confianza es necesario entender primero qué es una muestra."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding confidence intervals is not required to learn statistical classification."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.7,
+        "explanation": "Understanding confidence intervals aids the interpretation and construction of hypothesis tests."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding a statistical population is needed to define and interpret confidence intervals."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.82,
+        "explanation": "Confidence intervals and Type I/II errors are distinct concepts; knowing one does not constitute a prerequisite for the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-031",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Correlation and dependence are useful concepts but are not required prerequisites for learning data mining."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-036",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding correlation and dependence is not required to learn decision trees."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-037",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Correlation and dependence are not required to learn decision tree learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-046",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Correlation and dependence are not required to understand or compute the F1 score."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding the level of measurement is needed to know when correlation and dependence can be meaningfully applied."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Correlation and dependence are concepts about relationships between variables, while a likelihood function is a tool for parameter estimation; they do not depend on each other for understanding."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Understanding correlation and dependence is useful but not required before learning machine learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.82,
+        "explanation": "了解相关性和依赖性有助于理解朴素贝叶斯分类器中条件独立的假设。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Correlation and dependence are not required to understand precision and recall."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding correlation and dependence is not required to learn how random forests work."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "理解相关性和依赖性是进行回归分析的基本前提。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "Correlation and dependence are defined and estimated using a statistical sample."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Correlation and dependence are not required to learn statistical classification."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.73,
+        "explanation": "了解相关性和依赖性有助于理解统计假设检验中关于独立性和关联性的检验。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "Understanding correlation and dependence requires first knowing what a statistical population is."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Correlation and dependence are not required to understand Type I and Type II errors."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-031",
+      "b": "AL-DM-036",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Data mining provides the foundational concepts and context needed to understand decision tree algorithms."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-031",
+      "b": "AL-DM-037",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.75,
+        "explanation": "Data mining provides the broader context and concepts that facilitate learning decision tree algorithms."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-031",
+      "b": "AL-DM-046",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "了解数据挖掘的分类模型和评估方法是理解F1分数的前提。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-031",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "Understanding levels of measurement is needed to correctly interpret and preprocess data before applying data mining techniques."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-031",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding data mining does not require prior knowledge of likelihood functions, nor does learning likelihood functions depend on data mining."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-031",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Data mining and machine learning are related fields but neither is a required prerequisite for the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-031",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.75,
+        "explanation": "Data mining provides the context in which Naive Bayes is applied."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-031",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.92,
+        "explanation": "Data mining introduces classification and evaluation, which makes understanding precision and recall easier."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-031",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Data mining provides the foundational concepts and workflow needed to understand and apply the Random forest algorithm."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-031",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.7,
+        "explanation": "Understanding regression analysis provides a foundational statistical tool that facilitates learning data mining techniques."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-031",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.85,
+        "explanation": "Understanding statistical sampling aids comprehension of data mining processes."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-031",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.85,
+        "explanation": "Statistical classification is a fundamental technique needed to perform data mining tasks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-031",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "Statistical hypothesis testing provides essential concepts for evaluating patterns discovered in data mining."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-031",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Data mining does not require prior knowledge of statistical population, nor does understanding statistical population depend on data mining."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-031",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.7,
+        "explanation": "Learning about Type I and Type II errors is not a required prerequisite for understanding data mining."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-036",
+      "b": "AL-DM-037",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding the structure of a decision tree is needed before learning how to train (learn) decision trees."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-036",
+      "b": "AL-DM-046",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding decision trees is not required to compute or interpret the F1 score, which is a general classification metric."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-036",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Understanding level of measurement is not required to learn decision trees, nor vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-036",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Decision trees do not require understanding likelihood functions."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-036",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "了解机器学习的基本概念后才能学习决策树模型。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-036",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding Decision Trees is not required to learn Naive Bayes, and vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-036",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding decision trees is not required to grasp precision and recall, which are general classification evaluation metrics."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-036",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding decision trees is needed to grasp how random forests combine multiple trees."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-036",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Decision trees and regression analysis are separate modeling techniques without a direct learning prerequisite."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-036",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "A sample is needed to build and evaluate a decision tree."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-036",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding the principles of statistical classification is needed before learning decision tree methods."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-036",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Decision trees and statistical hypothesis testing are independent topics without a direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-036",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Learning decision trees does not require prior knowledge of statistical populations."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-036",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Decision trees can be learned without prior knowledge of Type I and Type II errors."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-037",
+      "b": "AL-DM-046",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Decision tree learning and F1 score are independent concepts; one does not need to be learned before the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-037",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "了解测量水平有助于在决策树学习中正确处理属性类型。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-037",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Decision tree learning does not require understanding likelihood functions, and vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-037",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding general machine learning concepts is needed before learning decision tree algorithms."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-037",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Decision tree learning and Naive Bayes classifier are independent classification techniques without a required learning order."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-037",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Decision tree learning and precision/recall are independent concepts; one does not need to be learned before the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-037",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding decision tree learning is needed to grasp how random forests combine multiple trees."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-037",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Decision tree learning and regression analysis are separate techniques without a direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-037",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "了解统计抽样的概念对于理解决策树学习中使用的训练样本是必要的。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-037",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Statistical classification concepts must be understood before learning decision tree learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-037",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Decision tree learning does not require knowledge of statistical hypothesis testing."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-037",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Learning decision tree algorithms does not require prior knowledge of the concept of a statistical population."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-037",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.7,
+        "explanation": "了解 I 类和 II 类错误有助于在学习决策树时评估其分类错误率。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-046",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Understanding levels of measurement is not required to learn the F1 score."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-046",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding the F1 score does not depend on knowledge of likelihood functions, and vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-046",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.95,
+        "explanation": "Understanding machine learning provides the context needed to interpret the F1 score as an evaluation metric."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-046",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Understanding the F1 score does not require knowledge of the Naive Bayes classifier, nor does using Naive Bayes require prior knowledge of the F1 metric."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-046",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Precision and recall must be understood first to compute and interpret the F1 score."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-046",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "F1 score is an evaluation metric, while Random Forest is a classification algorithm; neither concept depends on the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-046",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "F1 score is a classification evaluation metric, while regression analysis is a modeling technique for continuous outcomes, and neither concept is required to understand the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-046",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "F1 점수는 정밀도와 재현율을 기반으로 하며, 통계적 표본 개념이 직접적인 학습 선행 조건은 아니다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-046",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "F1 score is an evaluation metric that is used after learning statistical classification, not a prerequisite for it."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-046",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding the F1 score does not require knowledge of statistical hypothesis testing, nor vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-046",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Understanding the F1 score does not require prior knowledge of statistical populations."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-046",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "了解 I 类和 II 类错误是理解精确率、召回率及其调和平均数 F1 分数的前提。"
+      },
+      "attempts": 2
+    },
+    {
+      "a": "AL-DM-066",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "El nivel de medida no es un requisito necesario para comprender la función de verosimilitud."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-066",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Understanding levels of measurement is not a required prerequisite for learning machine learning concepts."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-066",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Level of measurement is not a prerequisite for understanding the Naive Bayes classifier."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-066",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding levels of measurement is not required to learn precision and recall."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-066",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Level of measurement is not required to understand Random Forest."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-066",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.85,
+        "explanation": "Knowing the level of measurement of variables guides the choice and interpretation of regression models."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-066",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding level of measurement is not required to learn about statistical samples."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-066",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Understanding levels of measurement is not a required prerequisite for learning statistical classification."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-066",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "Understanding levels of measurement is needed to select appropriate statistical hypothesis tests."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-066",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.78,
+        "explanation": "Level of measurement and statistical population are separate foundational concepts without a direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-066",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Level of measurement and Type I/II errors belong to different statistical topics without a direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-067",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "Understanding the likelihood function is essential for grasping probabilistic models and parameter estimation in machine learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-067",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding the likelihood function is needed to formulate the Naive Bayes classifier."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-067",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Understanding likelihood functions is not required to grasp precision and recall, which are separate evaluation metrics."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-067",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Understanding likelihood functions is not required to learn how random forests work."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-067",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.7,
+        "explanation": "Likelihood function is not required to learn basic regression analysis, though it can be helpful for advanced estimation methods."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-067",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding a sample is needed before defining a likelihood function."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-067",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.72,
+        "explanation": "了解似然函数有助于理解基于生成模型的统计分类方法，如朴素贝叶斯。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-067",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "Understanding the likelihood function is needed to formulate and evaluate statistical hypothesis tests, especially likelihood‑ratio tests."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-067",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Likelihood function과 Statistical population 사이에 직접적인 학습 선후 관계는 없습니다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-067",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Understanding likelihood functions is not required to grasp Type I and Type II errors."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-071",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.8,
+        "explanation": "Naive Bayes는 머신러닝의 한 분류 알고리즘이므로 머신러닝의 기본 개념을 먼저 이해하면 학습이 용이합니다."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-071",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.85,
+        "explanation": "Understanding precision and recall requires prior knowledge of machine learning prediction tasks."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-071",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "了解机器学习的基本概念是理解随机森林算法的前提。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-071",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding regression analysis provides essential statistical foundations for machine learning algorithms."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-071",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding statistical sampling is needed to grasp how machine learning models are trained on data."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-071",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.92,
+        "explanation": "Statistical classification is a specific machine learning task, so understanding general machine learning concepts precedes learning classification."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-071",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Machine learning does not require prior knowledge of statistical hypothesis testing, and vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-071",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "Understanding statistical populations is needed to grasp sampling, generalization, and evaluation in machine learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-071",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.7,
+        "explanation": "了解 I 类和 II 类错误有助于理解机器学习中的模型评估和统计显著性。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-083",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Precision and recall are evaluation metrics that can be understood without prior knowledge of the Naive Bayes classifier."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-083",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Naive Bayes and Random Forest are independent classification methods without a learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-083",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Naive Bayes classification and regression analysis are independent topics with no prerequisite relationship."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-083",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "Understanding statistical samples is required to grasp the Naive Bayes classifier."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-083",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Naive Bayes is one specific method within statistical classification, but learning it is not required to understand the general concept of statistical classification."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-083",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Naive Bayes classification and statistical hypothesis testing are distinct topics without a direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-083",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.85,
+        "explanation": "Understanding a statistical population provides the foundational probability concepts needed for the Naive Bayes classifier."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-083",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "了解第一类和第二类错误是评估朴素贝叶斯分类器性能的前提。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-092",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Precision and recall are evaluation metrics, while Random Forest is a modeling technique; one does not need the other to learn."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-092",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Precision and recall are classification evaluation metrics, while regression analysis is a modeling technique; neither is required to understand the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-092",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Precision and recall can be taught without prior knowledge of statistical sampling."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-092",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.92,
+        "explanation": "Statistical classification provides the context needed to understand precision and recall as evaluation measures."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-092",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Precision and recall are classification evaluation metrics, while statistical hypothesis testing is a separate inferential framework; neither requires the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-092",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Precision and recall are evaluation metrics for retrieval systems and do not require understanding of statistical populations."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-092",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Precision and recall and Type I/II errors are distinct evaluation concepts without a direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-099",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.85,
+        "explanation": "Regression analysis provides the statistical foundation needed to understand how random forests make predictions."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-099",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding statistical sampling is needed to grasp how random forests use bootstrap samples."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-099",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Statistical classification concepts must be understood before learning the Random forest algorithm."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-099",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Random forest does not require knowledge of statistical hypothesis testing to be learned."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-099",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Random forest does not require prior knowledge of statistical population concepts."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-099",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Understanding Type I and Type II errors is not required to learn how Random Forest works."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-101",
+      "b": "AL-DM-102",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "Regression analysis requires understanding of statistical samples."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-101",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Regression analysis and statistical classification are distinct supervised learning methods without a direct prerequisite relationship."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-101",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Statistical hypothesis testing is needed to evaluate the significance of regression coefficients."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-101",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding the concept of a statistical population is needed to grasp regression analysis assumptions and interpretation."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-101",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "理解 I 类和 II 类错误是进行回归分析中显著性检验的前提。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-102",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding what a sample is essential before learning how to build and evaluate statistical classification models."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-102",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding what a sample is essential before performing statistical hypothesis testing."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-102",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "了解总体是理解抽样的前提"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-102",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "Understanding Type I and Type II errors relies on knowledge of samples and sampling variability."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-110",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Statistical classification and statistical hypothesis testing are distinct topics without a direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-110",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Statistical classification and statistical population are distinct concepts without a direct learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-110",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.93,
+        "explanation": "了解第一类和第二类错误是统计分类中评估误分类率的基础。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-112",
+      "b": "AL-DM-114",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding a statistical population is required before performing statistical hypothesis testing."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-112",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding statistical hypothesis testing is needed to define and interpret Type I and Type II errors."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-114",
+      "b": "AL-DM-119",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding a statistical population is needed to define null and alternative hypotheses, which underlie Type I and Type II error concepts."
+      },
+      "attempts": 1
+    }
+  ]
+}

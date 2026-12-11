@@ -1,0 +1,1886 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+    "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" >
+<svg contentScriptType="text/ecmascript" width="1231.1816"
+     xmlns:xlink="http://www.w3.org/1999/xlink" zoomAndPan="magnify"
+     contentStyleType="text/css"
+     viewBox="-625.585754 -9.199955 1231.181641 1158.399902" height="1158.3999"
+     preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"
+     version="1.1">
+    <g id="edges">
+        <path fill="none" stroke-width="1.6"
+              d="M 0.000000,1132.000000 L 0.000000,871.000000"
+              class="id_AL-DM-005 id_AL-DM-031" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 131.394913,197.923309 L 2.210185,1124.153442"
+              class="id_AL-DM-007 id_AL-DM-005" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 124.625504,191.411469 L -381.751007,282.177063"
+              class="id_AL-DM-007 id_AL-DM-017" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 131.125992,197.881119 L 2.748023,934.237732"
+              class="id_AL-DM-007 id_AL-DM-019" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 124.969284,192.699692 L -117.438568,279.600616"
+              class="id_AL-DM-007 id_AL-DM-024" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 132.500000,198.000000 L 132.500000,269.000000"
+              class="id_AL-DM-007 id_AL-DM-026" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 130.936737,197.845779 L 3.126513,839.308472"
+              class="id_AL-DM-007 id_AL-DM-031" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 125.998428,185.338501 L -119.496864,9.323005"
+              class="id_AL-DM-007 id_AL-DM-066" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 131.274857,197.905640 L 2.450284,1029.188721"
+              class="id_AL-DM-007 id_AL-DM-083" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 129.866058,197.553955 L 5.267893,554.892090"
+              class="id_AL-DM-007 id_AL-DM-101" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 137.076096,196.561951 L 255.847794,366.876099"
+              class="id_AL-DM-007 id_AL-DM-112" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -522.125488,948.588562 L -15.749002,857.822937"
+              class="id_AL-DM-009 id_AL-DM-031" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -3.372629,387.254333 L -258.254730,935.491333"
+              class="id_AL-DM-011 id_AL-DM-012" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 0.000000,388.000000 L 0.000000,1029.000000"
+              class="id_AL-DM-011 id_AL-DM-083" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -258.498444,954.661499 L -13.003139,1130.677002"
+              class="id_AL-DM-012 id_AL-DM-005" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -257.469299,952.699707 L -15.061431,1039.600586"
+              class="id_AL-DM-012 id_AL-DM-083" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -394.127380,292.254333 L -6.745259,1125.491333"
+              class="id_AL-DM-017 id_AL-DM-005" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -395.936737,292.845764 L -268.126526,934.308472"
+              class="id_AL-DM-017 id_AL-DM-012" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -392.052460,279.141327 L -143.395096,11.717372"
+              class="id_AL-DM-017 id_AL-DM-066" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -391.717285,290.528137 L -11.565428,653.943726"
+              class="id_AL-DM-017 id_AL-DM-071" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 0.000000,958.000000 L 0.000000,1124.000000"
+              class="id_AL-DM-019 id_AL-DM-005" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 0.000000,942.000000 L 0.000000,871.000000"
+              class="id_AL-DM-019 id_AL-DM-031" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -265.000000,388.000000 L -265.000000,934.000000"
+              class="id_AL-DM-021 id_AL-DM-012" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -259.552460,385.858673 L -10.895100,653.282654"
+              class="id_AL-DM-021 id_AL-DM-071" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -262.038513,387.431671 L -5.922978,1030.136719"
+              class="id_AL-DM-021 id_AL-DM-083" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -259.217285,385.528137 L 120.934570,748.943726"
+              class="id_AL-DM-021 id_AL-DM-110" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -131.493698,102.936455 L -2.012595,1124.127075"
+              class="id_AL-DM-022 id_AL-DM-005" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -132.500000,103.000000 L -132.500000,744.000000"
+              class="id_AL-DM-022 id_AL-DM-008" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -135.872635,102.254333 L -523.254761,935.491333"
+              class="id_AL-DM-022 id_AL-DM-009" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -129.127365,102.254333 L -6.745258,365.491333"
+              class="id_AL-DM-022 id_AL-DM-011" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -133.725143,102.905632 L -262.549713,934.188721"
+              class="id_AL-DM-022 id_AL-DM-012" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -135.872635,102.254333 L -258.254730,365.491333"
+              class="id_AL-DM-022 id_AL-DM-021" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -132.500000,103.000000 L -132.500000,174.000000"
+              class="id_AL-DM-022 id_AL-DM-023" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -131.125992,102.881119 L -2.748023,839.237732"
+              class="id_AL-DM-022 id_AL-DM-031" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -129.127365,102.254333 L 258.254730,935.491333"
+              class="id_AL-DM-022 id_AL-DM-036" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -133.605087,102.923309 L -262.789825,1029.153442"
+              class="id_AL-DM-022 id_AL-DM-037" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -124.969284,97.699692 L 382.438568,279.600616"
+              class="id_AL-DM-022 id_AL-DM-067" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -130.688644,102.792236 L -3.622708,649.415527"
+              class="id_AL-DM-022 id_AL-DM-071" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -131.394913,102.923309 L -2.210185,1029.153442"
+              class="id_AL-DM-022 id_AL-DM-083" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -127.600006,101.323769 L 520.200012,937.352478"
+              class="id_AL-DM-022 id_AL-DM-092" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -129.655762,102.477318 L 259.311523,1125.045410"
+              class="id_AL-DM-022 id_AL-DM-099" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -129.538513,102.431664 L 126.577019,745.136658"
+              class="id_AL-DM-022 id_AL-DM-110" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -125.998428,99.661499 L 251.996857,370.677002"
+              class="id_AL-DM-022 id_AL-DM-112" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -129.866058,102.553963 L -5.267893,459.892090"
+              class="id_AL-DM-022 id_AL-DM-119" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -131.394913,197.923309 L -2.210185,1124.153442"
+              class="id_AL-DM-023 id_AL-DM-005" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -136.207703,197.088928 L -522.584595,935.822144"
+              class="id_AL-DM-023 id_AL-DM-009" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -127.923897,196.561951 L -9.152205,366.876099"
+              class="id_AL-DM-023 id_AL-DM-011" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -133.874008,197.881119 L -262.251984,934.237732"
+              class="id_AL-DM-023 id_AL-DM-012" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -137.076096,196.561951 L -255.847794,366.876099"
+              class="id_AL-DM-023 id_AL-DM-021" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -130.936737,197.845779 L -3.126513,839.308472"
+              class="id_AL-DM-023 id_AL-DM-031" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -124.625504,191.411469 L 381.751007,282.177063"
+              class="id_AL-DM-023 id_AL-DM-067" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -130.350479,197.705811 L -4.299033,649.588379"
+              class="id_AL-DM-023 id_AL-DM-071" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -131.274857,197.905640 L -2.450284,1029.188721"
+              class="id_AL-DM-023 id_AL-DM-083" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -129.866058,197.553955 L -5.267893,554.892090"
+              class="id_AL-DM-023 id_AL-DM-101" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -129.127365,197.254333 L 125.754745,745.491333"
+              class="id_AL-DM-023 id_AL-DM-110" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -129.127365,197.254333 L -6.745258,460.491333"
+              class="id_AL-DM-023 id_AL-DM-119" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -130.688644,292.792236 L -3.622708,839.415527"
+              class="id_AL-DM-024 id_AL-DM-031" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -128.792297,292.088928 L 257.584595,1030.822144"
+              class="id_AL-DM-024 id_AL-DM-046" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -126.853806,290.667511 L 518.707642,938.664978"
+              class="id_AL-DM-024 id_AL-DM-092" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -124.719131,286.859589 L 249.438263,376.280853"
+              class="id_AL-DM-024 id_AL-DM-112" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -127.923897,291.561951 L -9.152205,461.876099"
+              class="id_AL-DM-024 id_AL-DM-119" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 131.274857,292.905640 L 2.450284,1124.188721"
+              class="id_AL-DM-026 id_AL-DM-005" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 126.853806,290.667511 L -518.707642,938.664978"
+              class="id_AL-DM-026 id_AL-DM-009" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 128.395432,291.866760 L -256.790863,936.266479"
+              class="id_AL-DM-026 id_AL-DM-012" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 130.936737,292.845764 L 3.126513,934.308472"
+              class="id_AL-DM-026 id_AL-DM-019" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 124.719131,286.859589 L -249.438263,376.280853"
+              class="id_AL-DM-026 id_AL-DM-021" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 130.688644,292.792236 L 3.622708,839.415527"
+              class="id_AL-DM-026 id_AL-DM-031" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 131.125992,292.881134 L 2.748023,1029.237793"
+              class="id_AL-DM-026 id_AL-DM-083" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 129.127365,292.254333 L 6.745258,555.491333"
+              class="id_AL-DM-026 id_AL-DM-101" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 139.001572,289.661499 L 251.996857,370.677002"
+              class="id_AL-DM-026 id_AL-DM-112" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 0.000000,863.000000 L 0.000000,1124.000000"
+              class="id_AL-DM-031 id_AL-DM-005" stroke-opacity="0.84705883"
+              stroke="#bb3830"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -7.874500,856.411438 L -514.250977,947.177063"
+              class="id_AL-DM-031 id_AL-DM-009" stroke-opacity="0.84705883"
+              stroke="#bb3830"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -7.530715,857.699707 L -249.938568,944.600647"
+              class="id_AL-DM-031 id_AL-DM-012" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 0.000000,863.000000 L 0.000000,934.000000"
+              class="id_AL-DM-031 id_AL-DM-019" stroke-opacity="0.84705883"
+              stroke="#bb3830"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 7.530715,857.699707 L 249.938568,944.600647"
+              class="id_AL-DM-031 id_AL-DM-036" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -6.501569,859.661499 L -251.996857,1035.677002"
+              class="id_AL-DM-031 id_AL-DM-037" stroke-opacity="0.84705883"
+              stroke="#bb3830"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 6.501569,859.661499 L 251.996857,1035.677002"
+              class="id_AL-DM-031 id_AL-DM-046" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 0.000000,863.000000 L 0.000000,1029.000000"
+              class="id_AL-DM-031 id_AL-DM-083" stroke-opacity="0.84705883"
+              stroke="#bb3830"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 7.874500,856.411438 L 514.250977,947.177063"
+              class="id_AL-DM-031 id_AL-DM-092" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 5.447551,860.858704 L 254.104904,1128.282593"
+              class="id_AL-DM-031 id_AL-DM-099" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 257.469299,952.699707 L -249.938568,1134.600586"
+              class="id_AL-DM-036 id_AL-DM-014" stroke-opacity="0.84705883"
+              stroke="#bb3830"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 257.125488,951.411438 L -249.250992,1042.177124"
+              class="id_AL-DM-036 id_AL-DM-037" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 265.000000,958.000000 L 265.000000,1124.000000"
+              class="id_AL-DM-036 id_AL-DM-099" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -265.000000,1053.000000 L -265.000000,1124.000000"
+              class="id_AL-DM-037 id_AL-DM-014" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -257.125488,1046.411499 L 249.250992,1137.177124"
+              class="id_AL-DM-037 id_AL-DM-099" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 257.469299,1047.699707 L 15.061431,1134.600586"
+              class="id_AL-DM-046 id_AL-DM-005" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -125.998428,4.661502 L 119.496864,180.677002"
+              class="id_AL-DM-066 id_AL-DM-007" stroke-opacity="0.84705883"
+              stroke="#bb3830"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -137.947556,5.858686 L -386.604889,273.282623"
+              class="id_AL-DM-066 id_AL-DM-017" stroke-opacity="0.84705883"
+              stroke="#bb3830"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -131.394913,7.923306 L -2.210185,934.153381"
+              class="id_AL-DM-066 id_AL-DM-019" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -132.500000,8.000000 L -132.500000,79.000000"
+              class="id_AL-DM-066 id_AL-DM-022" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -127.052452,5.858686 L 121.604904,273.282623"
+              class="id_AL-DM-066 id_AL-DM-026" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -131.274857,7.905633 L -2.450284,839.188721"
+              class="id_AL-DM-066 id_AL-DM-031" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -133.506302,7.936458 L -262.987396,1029.127075"
+              class="id_AL-DM-066 id_AL-DM-037" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -130.688644,7.792240 L -3.622708,554.415527"
+              class="id_AL-DM-066 id_AL-DM-101" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -126.717285,5.528130 L 253.434570,368.943756"
+              class="id_AL-DM-066 id_AL-DM-112" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 394.127380,292.254333 L 6.745259,1125.491333"
+              class="id_AL-DM-067 id_AL-DM-005" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 389.719116,286.859589 L 15.561743,376.280853"
+              class="id_AL-DM-067 id_AL-DM-011" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 391.853821,290.667511 L -253.707611,938.664978"
+              class="id_AL-DM-067 id_AL-DM-012" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 391.717285,290.528137 L 11.565428,653.943726"
+              class="id_AL-DM-067 id_AL-DM-071" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 393.792297,292.088928 L 7.415397,1030.822144"
+              class="id_AL-DM-067 id_AL-DM-083" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 393.602386,291.986298 L 140.295258,746.027405"
+              class="id_AL-DM-067 id_AL-DM-110" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 390.998444,289.661499 L 278.003143,370.677002"
+              class="id_AL-DM-067 id_AL-DM-112" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 0.000000,673.000000 L 0.000000,1124.000000"
+              class="id_AL-DM-071 id_AL-DM-005" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -6.501568,669.661499 L -119.496864,750.677002"
+              class="id_AL-DM-071 id_AL-DM-008" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -5.447550,670.858704 L -254.104904,938.282654"
+              class="id_AL-DM-071 id_AL-DM-012" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -3.897625,671.986328 L -257.204742,1126.027344"
+              class="id_AL-DM-071 id_AL-DM-014" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 5.447550,670.858704 L 254.104904,938.282654"
+              class="id_AL-DM-071 id_AL-DM-036" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -4.576102,671.561951 L -255.847794,1031.876099"
+              class="id_AL-DM-071 id_AL-DM-037" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 4.576102,671.561951 L 255.847794,1031.876099"
+              class="id_AL-DM-071 id_AL-DM-046" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 0.000000,673.000000 L 0.000000,1029.000000"
+              class="id_AL-DM-071 id_AL-DM-083" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 7.045903,668.788818 L 515.908203,942.422302"
+              class="id_AL-DM-071 id_AL-DM-092" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 3.897625,671.986328 L 257.204742,1126.027344"
+              class="id_AL-DM-071 id_AL-DM-099" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 6.501568,669.661499 L 119.496864,750.677002"
+              class="id_AL-DM-071 id_AL-DM-110" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 522.469299,952.699707 L 15.061431,1134.600586"
+              class="id_AL-DM-092 id_AL-DM-005" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 522.469299,952.699707 L 280.061432,1039.600586"
+              class="id_AL-DM-092 id_AL-DM-046" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -4.576102,576.561951 L -123.347794,746.876099"
+              class="id_AL-DM-101 id_AL-DM-008" stroke-opacity="0.84705883"
+              stroke="#bb3830"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 0.000000,578.000000 L 0.000000,839.000000"
+              class="id_AL-DM-101 id_AL-DM-031" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 0.000000,578.000000 L 0.000000,649.000000"
+              class="id_AL-DM-101 id_AL-DM-071" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 3.372629,577.254333 L 258.254730,1125.491333"
+              class="id_AL-DM-101 id_AL-DM-099" stroke-opacity="0.84705883"
+              stroke="#bb3830"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 131.493698,102.936455 L 2.012595,1124.127075"
+              class="id_AL-DM-102 id_AL-DM-005" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 132.500000,103.000000 L 132.500000,174.000000"
+              class="id_AL-DM-102 id_AL-DM-007" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 127.600006,101.323769 L -520.200012,937.352478"
+              class="id_AL-DM-102 id_AL-DM-009" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 124.969284,97.699692 L -382.438568,279.600616"
+              class="id_AL-DM-102 id_AL-DM-017" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 131.274857,102.905632 L 2.450284,934.188721"
+              class="id_AL-DM-102 id_AL-DM-019" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 125.998428,99.661499 L -119.496864,275.677002"
+              class="id_AL-DM-102 id_AL-DM-024" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 132.500000,103.000000 L 132.500000,269.000000"
+              class="id_AL-DM-102 id_AL-DM-026" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 131.125992,102.881119 L 2.748023,839.237732"
+              class="id_AL-DM-102 id_AL-DM-031" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 133.725143,102.905632 L 262.549713,934.188721"
+              class="id_AL-DM-102 id_AL-DM-036" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 129.412048,102.380013 L -258.824097,1030.239990"
+              class="id_AL-DM-102 id_AL-DM-037" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 133.605087,102.923309 L 262.789825,1029.153442"
+              class="id_AL-DM-102 id_AL-DM-046" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 139.001572,99.661499 L 384.496857,275.677002"
+              class="id_AL-DM-102 id_AL-DM-067" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 130.688644,102.792236 L 3.622708,649.415527"
+              class="id_AL-DM-102 id_AL-DM-071" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 131.394913,102.923309 L 2.210185,1029.153442"
+              class="id_AL-DM-102 id_AL-DM-083" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 135.872635,102.254333 L 523.254761,935.491333"
+              class="id_AL-DM-102 id_AL-DM-092" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 133.506302,102.936455 L 262.987396,1124.127075"
+              class="id_AL-DM-102 id_AL-DM-099" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 130.350479,102.705811 L 4.299033,554.588379"
+              class="id_AL-DM-102 id_AL-DM-101" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 132.500000,103.000000 L 132.500000,744.000000"
+              class="id_AL-DM-102 id_AL-DM-110" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 135.872635,102.254333 L 258.254730,365.491333"
+              class="id_AL-DM-102 id_AL-DM-112" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 129.866058,102.553963 L 5.267893,459.892090"
+              class="id_AL-DM-102 id_AL-DM-119" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 124.500000,760.000000 L -116.500000,760.000000"
+              class="id_AL-DM-110 id_AL-DM-008" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 126.717285,765.528137 L -253.434570,1128.943726"
+              class="id_AL-DM-110 id_AL-DM-014" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 125.998428,764.661499 L 13.003139,845.677002"
+              class="id_AL-DM-110 id_AL-DM-031" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 137.076096,766.561951 L 255.847794,936.876099"
+              class="id_AL-DM-110 id_AL-DM-036" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 125.998428,764.661499 L -251.996857,1035.677002"
+              class="id_AL-DM-110 id_AL-DM-037" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 135.872635,767.254333 L 258.254730,1030.491333"
+              class="id_AL-DM-110 id_AL-DM-046" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 129.127365,767.254333 L 6.745258,1030.491333"
+              class="id_AL-DM-110 id_AL-DM-083" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 139.717834,763.450012 L 515.564331,943.099915"
+              class="id_AL-DM-110 id_AL-DM-092" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 135.133942,767.553955 L 259.732117,1124.892090"
+              class="id_AL-DM-110 id_AL-DM-099" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 262.366058,387.553955 L 5.267893,1124.892090"
+              class="id_AL-DM-112 id_AL-DM-005" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 261.102386,386.986298 L 7.795250,841.027405"
+              class="id_AL-DM-112 id_AL-DM-031" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 265.000000,388.000000 L 265.000000,1029.000000"
+              class="id_AL-DM-112 id_AL-DM-046" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 268.372620,387.254333 L 523.254761,935.491333"
+              class="id_AL-DM-112 id_AL-DM-092" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 258.498444,384.661499 L 13.003139,560.677002"
+              class="id_AL-DM-112 id_AL-DM-101" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 257.469299,382.699677 L 15.061431,469.600616"
+              class="id_AL-DM-112 id_AL-DM-119" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 131.576385,7.946506 L 1.847214,1124.106934"
+              class="id_AL-DM-114 id_AL-DM-005" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 132.500000,8.000000 L 132.500000,174.000000"
+              class="id_AL-DM-114 id_AL-DM-007" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 125.454102,3.788834 L -383.408203,277.422333"
+              class="id_AL-DM-114 id_AL-DM-017" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 126.717285,5.528130 L -253.434570,368.943756"
+              class="id_AL-DM-114 id_AL-DM-021" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 127.052452,5.858686 L -121.604904,273.282623"
+              class="id_AL-DM-114 id_AL-DM-024" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 132.500000,8.000000 L 132.500000,269.000000"
+              class="id_AL-DM-114 id_AL-DM-026" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 131.274857,7.905633 L 2.450284,839.188721"
+              class="id_AL-DM-114 id_AL-DM-031" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 133.506302,7.936458 L 262.987396,1029.127075"
+              class="id_AL-DM-114 id_AL-DM-046" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 130.936737,7.845778 L 3.126513,649.308472"
+              class="id_AL-DM-114 id_AL-DM-071" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 131.493698,7.936458 L 2.012595,1029.127075"
+              class="id_AL-DM-114 id_AL-DM-083" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 135.587952,7.380011 L 523.824097,935.239990"
+              class="id_AL-DM-114 id_AL-DM-092" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 130.688644,7.792240 L 3.622708,554.415527"
+              class="id_AL-DM-114 id_AL-DM-101" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 132.500000,8.000000 L 132.500000,79.000000"
+              class="id_AL-DM-114 id_AL-DM-102" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 135.133942,7.553961 L 259.732117,364.892090"
+              class="id_AL-DM-114 id_AL-DM-112" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 130.350479,7.705814 L 4.299033,459.588379"
+              class="id_AL-DM-114 id_AL-DM-119" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 0.000000,483.000000 L 0.000000,1124.000000"
+              class="id_AL-DM-119 id_AL-DM-005" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -3.372629,482.254333 L -258.254730,1030.491333"
+              class="id_AL-DM-119 id_AL-DM-037" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 3.372629,482.254333 L 258.254730,1030.491333"
+              class="id_AL-DM-119 id_AL-DM-046" stroke-opacity="0.84705883"
+              stroke="#308462"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 0.000000,483.000000 L 0.000000,649.000000"
+              class="id_AL-DM-119 id_AL-DM-071" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 0.000000,483.000000 L 0.000000,1029.000000"
+              class="id_AL-DM-119 id_AL-DM-083" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 5.957519,480.339294 L 518.084961,939.321411"
+              class="id_AL-DM-119 id_AL-DM-092" stroke-opacity="0.84705883"
+              stroke="#735bae"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 0.000000,483.000000 L 0.000000,554.000000"
+              class="id_AL-DM-119 id_AL-DM-101" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 3.372629,482.254333 L 125.754745,745.491333"
+              class="id_AL-DM-119 id_AL-DM-110" stroke-opacity="0.84705883"
+              stroke="#76828e"/>
+    </g>
+    <g id="arrows">
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-005 id_AL-DM-031"
+                  points="0.000000,863.000000 4.000000,871.000000 -4.000000,871.000000"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-007 id_AL-DM-005"
+                  points="1.105093,1132.076660 -1.751467,1123.600952 6.171838,1124.705933"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-007 id_AL-DM-017"
+                  points="-389.625488,283.588531 -382.456726,278.239807 -381.045288,286.114319"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-007 id_AL-DM-019"
+                  points="1.374012,942.118896 -1.192538,933.550720 6.688584,934.924744"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-007 id_AL-DM-024"
+                  points="-124.969284,282.300323 -118.788414,275.835266 -116.088722,283.365967"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-007 id_AL-DM-026"
+                  points="132.500000,277.000000 128.500000,269.000000 136.500000,269.000000"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-007 id_AL-DM-031"
+                  points="1.563257,847.154236 -0.796376,838.526855 7.049402,840.090088"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-007 id_AL-DM-066"
+                  points="-125.998428,4.661502 -117.166115,6.072220 -121.827614,12.573790"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-007 id_AL-DM-083"
+                  points="1.225142,1037.094360 -1.502533,1028.576172 6.403100,1029.801270"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-007 id_AL-DM-101"
+                  points="2.633947,562.446045 1.490913,553.575134 9.044873,556.209045"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-007 id_AL-DM-112"
+                  points="260.423889,373.438049 252.566818,369.164154 259.128784,364.588043"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-009 id_AL-DM-031"
+                  points="-7.874501,856.411438 -15.043268,861.760193 -16.454735,853.885681"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-011 id_AL-DM-012"
+                  points="-261.627380,942.745667 -261.881897,933.804993 -254.627563,937.177673"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-011 id_AL-DM-083"
+                  points="0.000000,1037.000000 -4.000000,1029.000000 4.000000,1029.000000"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-012 id_AL-DM-005"
+                  points="-6.501569,1135.338501 -15.333890,1133.927734 -10.672387,1127.426270"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-012 id_AL-DM-083"
+                  points="-7.530715,1042.300293 -16.411276,1043.365967 -13.711586,1035.835205"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-017 id_AL-DM-005"
+                  points="-3.372629,1132.745605 -10.372426,1127.177612 -3.118091,1123.805054"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-017 id_AL-DM-012"
+                  points="-266.563263,942.154236 -272.049408,935.090088 -264.203644,933.526855"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-017 id_AL-DM-066"
+                  points="-137.947556,5.858686 -140.465759,14.441147 -146.324432,8.993597"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-017 id_AL-DM-071"
+                  points="-5.782714,659.471863 -14.329493,656.835083 -8.801363,651.052368"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-019 id_AL-DM-005"
+                  points="0.000000,1132.000000 -4.000000,1124.000000 4.000000,1124.000000"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-019 id_AL-DM-031"
+                  points="0.000000,863.000000 4.000000,871.000000 -4.000000,871.000000"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-021 id_AL-DM-012"
+                  points="-265.000000,942.000000 -269.000000,934.000000 -261.000000,934.000000"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-021 id_AL-DM-071"
+                  points="-5.447550,659.141296 -13.824443,656.006409 -7.965756,650.558899"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-021 id_AL-DM-083"
+                  points="-2.961489,1037.568359 -9.638808,1031.617432 -2.207148,1028.656006"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-021 id_AL-DM-110"
+                  points="126.717285,754.471863 118.170509,751.835083 123.698631,746.052368"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-022 id_AL-DM-005"
+                  points="-1.006297,1132.063599 -5.980824,1124.630249 1.955635,1123.623901"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-022 id_AL-DM-008"
+                  points="-132.500000,752.000000 -136.500000,744.000000 -128.500000,744.000000"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-022 id_AL-DM-009"
+                  points="-526.627380,942.745667 -526.881958,933.804993 -519.627563,937.177673"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-022 id_AL-DM-011"
+                  points="-3.372629,372.745667 -10.372425,367.177643 -3.118091,363.805023"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-022 id_AL-DM-012"
+                  points="-263.774872,942.094360 -266.502533,933.576172 -258.596893,934.801270"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-022 id_AL-DM-021"
+                  points="-261.627380,372.745667 -261.881897,363.805023 -254.627563,367.177643"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-022 id_AL-DM-023"
+                  points="-132.500000,182.000000 -136.500000,174.000000 -128.500000,174.000000"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-022 id_AL-DM-031"
+                  points="-1.374012,847.118896 -6.688584,839.924744 1.192538,838.550720"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-022 id_AL-DM-036"
+                  points="261.627380,942.745667 254.627563,937.177673 261.881897,933.804993"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-022 id_AL-DM-037"
+                  points="-263.894897,1037.076660 -266.751465,1028.600952 -258.828186,1029.705933"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-022 id_AL-DM-067"
+                  points="389.969299,282.300323 381.088715,283.365967 383.788422,275.835266"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-022 id_AL-DM-071"
+                  points="-1.811354,657.207764 -7.518827,650.321228 0.273412,648.509827"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-022 id_AL-DM-083"
+                  points="-1.105093,1037.076660 -6.171838,1029.705933 1.751467,1028.600952"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-022 id_AL-DM-092"
+                  points="525.099976,943.676208 517.038147,939.802490 523.361877,934.902466"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-022 id_AL-DM-099"
+                  points="262.155762,1132.522705 255.572861,1126.467529 263.050171,1123.623291"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-022 id_AL-DM-110"
+                  points="129.538513,752.568359 122.861191,746.617432 130.292847,743.655884"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-022 id_AL-DM-112"
+                  points="258.498444,375.338501 249.666107,373.927795 254.327606,367.426208"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-022 id_AL-DM-119"
+                  points="-2.633947,467.446045 -9.044873,461.209076 -1.490913,458.575104"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-023 id_AL-DM-005"
+                  points="-1.105093,1132.076660 -6.171838,1124.705933 1.751467,1123.600952"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-023 id_AL-DM-009"
+                  points="-526.292297,942.911072 -526.129089,933.968323 -519.040100,937.675964"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-023 id_AL-DM-011"
+                  points="-4.576102,373.438049 -12.433184,369.164154 -5.871225,364.588043"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-023 id_AL-DM-012"
+                  points="-263.625977,942.118896 -266.192535,933.550720 -258.311432,934.924744"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-023 id_AL-DM-021"
+                  points="-260.423889,373.438049 -259.128784,364.588043 -252.566818,369.164154"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-023 id_AL-DM-031"
+                  points="-1.563257,847.154236 -7.049402,840.090088 0.796376,838.526855"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-023 id_AL-DM-067"
+                  points="389.625488,283.588531 381.045288,286.114319 382.456726,278.239807"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-023 id_AL-DM-071"
+                  points="-2.149517,657.294189 -8.151940,650.663147 -0.446126,648.513611"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-023 id_AL-DM-083"
+                  points="-1.225142,1037.094360 -6.403100,1029.801270 1.502533,1028.576172"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-023 id_AL-DM-101"
+                  points="-2.633947,562.446045 -9.044873,556.209045 -1.490913,553.575134"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-023 id_AL-DM-110"
+                  points="129.127365,752.745667 122.127579,747.177673 129.381912,743.804993"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-023 id_AL-DM-119"
+                  points="-3.372629,467.745667 -10.372425,462.177643 -3.118091,458.805023"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-024 id_AL-DM-031"
+                  points="-1.811354,847.207764 -7.518827,840.321228 0.273412,838.509827"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-024 id_AL-DM-046"
+                  points="261.292297,1037.911011 254.040131,1032.676025 261.129059,1028.968262"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-024 id_AL-DM-092"
+                  points="524.353821,944.332520 515.873901,941.488098 521.541382,935.841858"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-024 id_AL-DM-112"
+                  points="257.219116,378.140411 248.508469,380.171295 250.368057,372.390411"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-024 id_AL-DM-119"
+                  points="-4.576102,468.438049 -12.433184,464.164154 -5.871225,459.588043"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-026 id_AL-DM-005"
+                  points="1.225142,1132.094360 -1.502533,1123.576172 6.403100,1124.801270"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-026 id_AL-DM-009"
+                  points="-524.353821,944.332520 -521.541382,935.841858 -515.873901,941.488098"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-026 id_AL-DM-012"
+                  points="-260.895416,943.133240 -260.224243,934.214172 -253.357483,938.318787"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-026 id_AL-DM-019"
+                  points="1.563257,942.154236 -0.796376,933.526855 7.049402,935.090088"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-026 id_AL-DM-021"
+                  points="-257.219116,378.140411 -250.368057,372.390411 -248.508469,380.171295"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-026 id_AL-DM-031"
+                  points="1.811354,847.207764 -0.273412,838.509827 7.518827,840.321228"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-026 id_AL-DM-083"
+                  points="1.374012,1037.118896 -1.192538,1028.550781 6.688584,1029.924805"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-026 id_AL-DM-101"
+                  points="3.372629,562.745667 3.118091,553.804993 10.372425,557.177673"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-026 id_AL-DM-112"
+                  points="258.498444,375.338501 249.666107,373.927795 254.327606,367.426208"
+                  stroke="none"/>
+        <polyline fill="#bb3830" fill-opacity="0.84705883"
+                  class="id_AL-DM-031 id_AL-DM-005"
+                  points="0.000000,1132.000000 -4.000000,1124.000000 4.000000,1124.000000"
+                  stroke="none"/>
+        <polyline fill="#bb3830" fill-opacity="0.84705883"
+                  class="id_AL-DM-031 id_AL-DM-009"
+                  points="-522.125488,948.588562 -514.956726,943.239807 -513.545227,951.114319"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-031 id_AL-DM-012"
+                  points="-257.469299,947.300293 -251.288406,940.835266 -248.588730,948.366028"
+                  stroke="none"/>
+        <polyline fill="#bb3830" fill-opacity="0.84705883"
+                  class="id_AL-DM-031 id_AL-DM-019"
+                  points="0.000000,942.000000 -4.000000,934.000000 4.000000,934.000000"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-031 id_AL-DM-036"
+                  points="257.469299,947.300293 248.588730,948.366028 251.288406,940.835266"
+                  stroke="none"/>
+        <polyline fill="#bb3830" fill-opacity="0.84705883"
+                  class="id_AL-DM-031 id_AL-DM-037"
+                  points="-258.498444,1040.338501 -254.327606,1032.426270 -249.666107,1038.927734"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-031 id_AL-DM-046"
+                  points="258.498444,1040.338501 249.666107,1038.927734 254.327606,1032.426270"
+                  stroke="none"/>
+        <polyline fill="#bb3830" fill-opacity="0.84705883"
+                  class="id_AL-DM-031 id_AL-DM-083"
+                  points="0.000000,1037.000000 -4.000000,1029.000000 4.000000,1029.000000"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-031 id_AL-DM-092"
+                  points="522.125488,948.588562 513.545227,951.114319 514.956726,943.239807"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-031 id_AL-DM-099"
+                  points="259.552460,1134.141357 251.175568,1131.006348 257.034241,1125.558838"
+                  stroke="none"/>
+        <polyline fill="#bb3830" fill-opacity="0.84705883"
+                  class="id_AL-DM-036 id_AL-DM-014"
+                  points="-257.469299,1137.300293 -251.288406,1130.835205 -248.588730,1138.365967"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-036 id_AL-DM-037"
+                  points="-257.125488,1043.588501 -249.956726,1038.239868 -248.545258,1046.114380"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-036 id_AL-DM-099"
+                  points="265.000000,1132.000000 261.000000,1124.000000 269.000000,1124.000000"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-037 id_AL-DM-014"
+                  points="-265.000000,1132.000000 -269.000000,1124.000000 -261.000000,1124.000000"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-037 id_AL-DM-099"
+                  points="257.125488,1138.588501 248.545258,1141.114380 249.956726,1133.239868"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-046 id_AL-DM-005"
+                  points="7.530715,1137.300293 13.711586,1130.835205 16.411276,1138.365967"
+                  stroke="none"/>
+        <polyline fill="#bb3830" fill-opacity="0.84705883"
+                  class="id_AL-DM-066 id_AL-DM-007"
+                  points="125.998428,185.338501 117.166115,183.927780 121.827614,177.426224"
+                  stroke="none"/>
+        <polyline fill="#bb3830" fill-opacity="0.84705883"
+                  class="id_AL-DM-066 id_AL-DM-017"
+                  points="-392.052460,279.141327 -389.534241,270.558838 -383.675537,276.006409"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-066 id_AL-DM-019"
+                  points="-1.105093,942.076721 -6.171838,934.705933 1.751467,933.600830"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-066 id_AL-DM-022"
+                  points="-132.500000,87.000000 -136.500000,79.000000 -128.500000,79.000000"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-066 id_AL-DM-026"
+                  points="127.052452,279.141327 118.675560,276.006409 124.534248,270.558838"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-066 id_AL-DM-031"
+                  points="-1.225142,847.094360 -6.403100,839.801270 1.502533,838.576172"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-066 id_AL-DM-037"
+                  points="-263.993713,1037.063599 -266.955627,1028.623901 -259.019165,1029.630249"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-066 id_AL-DM-101"
+                  points="-1.811354,562.207764 -7.518827,555.321228 0.273412,553.509827"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-066 id_AL-DM-112"
+                  points="259.217285,374.471863 250.670502,371.835114 256.198639,366.052399"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-067 id_AL-DM-005"
+                  points="3.372629,1132.745605 3.118091,1123.805054 10.372426,1127.177612"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-067 id_AL-DM-011"
+                  points="7.780871,378.140411 14.631953,372.390411 16.491533,380.171295"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-067 id_AL-DM-012"
+                  points="-259.353821,944.332520 -256.541351,935.841858 -250.873856,941.488098"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-067 id_AL-DM-071"
+                  points="5.782714,659.471863 8.801363,651.052368 14.329493,656.835083"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-067 id_AL-DM-083"
+                  points="3.707698,1037.911011 3.870930,1028.968262 10.959864,1032.676025"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-067 id_AL-DM-110"
+                  points="136.397629,753.013672 136.802109,744.078613 143.788406,747.976196"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-067 id_AL-DM-112"
+                  points="271.501556,375.338501 275.672394,367.426208 280.333893,373.927795"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-071 id_AL-DM-005"
+                  points="0.000000,1132.000000 -4.000000,1124.000000 4.000000,1124.000000"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-071 id_AL-DM-008"
+                  points="-125.998428,755.338501 -121.827614,747.426208 -117.166115,753.927795"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-071 id_AL-DM-012"
+                  points="-259.552460,944.141296 -257.034241,935.558899 -251.175568,941.006409"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-071 id_AL-DM-014"
+                  points="-261.102386,1133.013672 -260.697906,1124.078491 -253.711594,1127.976196"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-071 id_AL-DM-036"
+                  points="259.552460,944.141296 251.175568,941.006409 257.034241,935.558899"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-071 id_AL-DM-037"
+                  points="-260.423889,1038.437988 -259.128784,1029.588013 -252.566818,1034.164185"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-071 id_AL-DM-046"
+                  points="260.423889,1038.437988 252.566818,1034.164185 259.128784,1029.588013"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-071 id_AL-DM-083"
+                  points="0.000000,1037.000000 -4.000000,1029.000000 4.000000,1029.000000"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-071 id_AL-DM-092"
+                  points="522.954102,946.211182 514.013794,945.945251 517.802612,938.899353"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-071 id_AL-DM-099"
+                  points="261.102386,1133.013672 253.711594,1127.976196 260.697906,1124.078491"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-071 id_AL-DM-110"
+                  points="125.998428,755.338501 117.166115,753.927795 121.827614,747.426208"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-092 id_AL-DM-005"
+                  points="7.530715,1137.300293 13.711586,1130.835205 16.411276,1138.365967"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-092 id_AL-DM-046"
+                  points="272.530701,1042.300293 278.711578,1035.835205 281.411285,1043.365967"
+                  stroke="none"/>
+        <polyline fill="#bb3830" fill-opacity="0.84705883"
+                  class="id_AL-DM-101 id_AL-DM-008"
+                  points="-127.923897,753.438049 -126.628769,744.588074 -120.066818,749.164124"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-101 id_AL-DM-031"
+                  points="0.000000,847.000000 -4.000000,839.000000 4.000000,839.000000"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-101 id_AL-DM-071"
+                  points="0.000000,657.000000 -4.000000,649.000000 4.000000,649.000000"
+                  stroke="none"/>
+        <polyline fill="#bb3830" fill-opacity="0.84705883"
+                  class="id_AL-DM-101 id_AL-DM-099"
+                  points="261.627380,1132.745605 254.627563,1127.177612 261.881897,1123.805054"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-005"
+                  points="1.006297,1132.063599 -1.955635,1123.623901 5.980824,1124.630249"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-007"
+                  points="132.500000,182.000000 128.500000,174.000000 136.500000,174.000000"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-009"
+                  points="-525.099976,943.676208 -523.361877,934.902466 -517.038147,939.802490"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-017"
+                  points="-389.969299,282.300323 -383.788422,275.835266 -381.088715,283.365967"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-019"
+                  points="1.225142,942.094360 -1.502533,933.576172 6.403100,934.801270"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-024"
+                  points="-125.998428,280.338501 -121.827614,272.426208 -117.166115,278.927795"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-026"
+                  points="132.500000,277.000000 128.500000,269.000000 136.500000,269.000000"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-031"
+                  points="1.374012,847.118896 -1.192538,838.550720 6.688584,839.924744"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-036"
+                  points="263.774872,942.094360 258.596893,934.801270 266.502533,933.576172"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-037"
+                  points="-261.912048,1037.619995 -262.514099,1028.696045 -255.134094,1031.783936"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-046"
+                  points="263.894897,1037.076660 258.828186,1029.705933 266.751465,1028.600952"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-067"
+                  points="390.998444,280.338501 382.166107,278.927795 386.827606,272.426208"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-071"
+                  points="1.811354,657.207764 -0.273412,648.509827 7.518827,650.321228"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-083"
+                  points="1.105093,1037.076660 -1.751467,1028.600952 6.171838,1029.705933"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-092"
+                  points="526.627380,942.745667 519.627563,937.177673 526.881958,933.804993"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-099"
+                  points="263.993713,1132.063599 259.019165,1124.630249 266.955627,1123.623901"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-101"
+                  points="2.149517,562.294189 0.446126,553.513611 8.151940,555.663147"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-110"
+                  points="132.500000,752.000000 128.500000,744.000000 136.500000,744.000000"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-112"
+                  points="261.627380,372.745667 254.627563,367.177643 261.881897,363.805023"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-102 id_AL-DM-119"
+                  points="2.633947,467.446045 1.490913,458.575104 9.044873,461.209076"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-110 id_AL-DM-008"
+                  points="-124.500000,760.000000 -116.500000,756.000000 -116.500000,764.000000"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-110 id_AL-DM-014"
+                  points="-259.217285,1134.471924 -256.198639,1126.052368 -250.670502,1131.835083"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-110 id_AL-DM-031"
+                  points="6.501569,850.338501 10.672387,842.426208 15.333890,848.927795"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-110 id_AL-DM-036"
+                  points="260.423889,943.438049 252.566818,939.164124 259.128784,934.588074"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-110 id_AL-DM-037"
+                  points="-258.498444,1040.338501 -254.327606,1032.426270 -249.666107,1038.927734"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-110 id_AL-DM-046"
+                  points="261.627380,1037.745605 254.627563,1032.177612 261.881897,1028.805054"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-110 id_AL-DM-083"
+                  points="3.372629,1037.745605 3.118091,1028.805054 10.372425,1032.177612"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-110 id_AL-DM-092"
+                  points="522.782166,946.549988 513.839294,946.708862 517.289368,939.490967"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-110 id_AL-DM-099"
+                  points="262.366058,1132.446045 255.955139,1126.209106 263.509094,1123.575073"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-112 id_AL-DM-005"
+                  points="2.633947,1132.446045 1.490913,1123.575073 9.044873,1126.209106"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-112 id_AL-DM-031"
+                  points="3.897625,848.013672 4.302096,839.078613 11.288404,842.976196"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-112 id_AL-DM-046"
+                  points="265.000000,1037.000000 261.000000,1029.000000 269.000000,1029.000000"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-112 id_AL-DM-092"
+                  points="526.627380,942.745667 519.627563,937.177673 526.881958,933.804993"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-112 id_AL-DM-101"
+                  points="6.501569,565.338501 10.672387,557.426208 15.333890,563.927795"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-112 id_AL-DM-119"
+                  points="7.530715,472.300323 13.711586,465.835266 16.411276,473.365967"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-114 id_AL-DM-005"
+                  points="0.923607,1132.053467 -2.126039,1123.645142 5.820467,1124.568726"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-114 id_AL-DM-007"
+                  points="132.500000,182.000000 128.500000,174.000000 136.500000,174.000000"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-114 id_AL-DM-017"
+                  points="-390.454102,281.211151 -385.302612,273.899384 -381.513794,280.945282"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-114 id_AL-DM-021"
+                  points="-259.217285,374.471863 -256.198639,366.052399 -250.670502,371.835114"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-114 id_AL-DM-024"
+                  points="-127.052452,279.141327 -124.534248,270.558838 -118.675560,276.006409"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-114 id_AL-DM-026"
+                  points="132.500000,277.000000 128.500000,269.000000 136.500000,269.000000"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-114 id_AL-DM-031"
+                  points="1.225142,847.094360 -1.502533,838.576172 6.403100,839.801270"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-114 id_AL-DM-046"
+                  points="263.993713,1037.063599 259.019165,1029.630249 266.955627,1028.623901"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-114 id_AL-DM-071"
+                  points="1.563257,657.154236 -0.796376,648.526855 7.049402,650.090088"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-114 id_AL-DM-083"
+                  points="1.006297,1037.063599 -1.955635,1028.623901 5.980824,1029.630249"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-114 id_AL-DM-092"
+                  points="526.912048,942.619995 520.134094,936.783936 527.514099,933.696045"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-114 id_AL-DM-101"
+                  points="1.811354,562.207764 -0.273412,553.509827 7.518827,555.321228"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-114 id_AL-DM-102"
+                  points="132.500000,87.000000 128.500000,79.000000 136.500000,79.000000"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-114 id_AL-DM-112"
+                  points="262.366058,372.446045 255.955139,366.209076 263.509094,363.575104"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-114 id_AL-DM-119"
+                  points="2.149517,467.294189 0.446126,458.513611 8.151940,460.663147"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-119 id_AL-DM-005"
+                  points="0.000000,1132.000000 -4.000000,1124.000000 4.000000,1124.000000"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-119 id_AL-DM-037"
+                  points="-261.627380,1037.745605 -261.881897,1028.805054 -254.627563,1032.177612"
+                  stroke="none"/>
+        <polyline fill="#308462" fill-opacity="0.84705883"
+                  class="id_AL-DM-119 id_AL-DM-046"
+                  points="261.627380,1037.745605 254.627563,1032.177612 261.881897,1028.805054"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-119 id_AL-DM-071"
+                  points="0.000000,657.000000 -4.000000,649.000000 4.000000,649.000000"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-119 id_AL-DM-083"
+                  points="0.000000,1037.000000 -4.000000,1029.000000 4.000000,1029.000000"
+                  stroke="none"/>
+        <polyline fill="#735bae" fill-opacity="0.84705883"
+                  class="id_AL-DM-119 id_AL-DM-092"
+                  points="524.042480,944.660706 515.415344,942.300171 520.754578,936.342651"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-119 id_AL-DM-101"
+                  points="0.000000,562.000000 -4.000000,554.000000 4.000000,554.000000"
+                  stroke="none"/>
+        <polyline fill="#76828e" fill-opacity="0.84705883"
+                  class="id_AL-DM-119 id_AL-DM-110"
+                  points="129.127365,752.745667 122.127579,747.177673 129.381912,743.804993"
+                  stroke="none"/>
+    </g>
+    <g id="nodes">
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="0.0"
+                class="id_AL-DM-005" cy="1140.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="132.5"
+                class="id_AL-DM-007" cy="190.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-132.5"
+                class="id_AL-DM-008" cy="760.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-530.0"
+                class="id_AL-DM-009" cy="950.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="0.0"
+                class="id_AL-DM-011" cy="380.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-265.0"
+                class="id_AL-DM-012" cy="950.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-265.0"
+                class="id_AL-DM-014" cy="1140.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-397.5"
+                class="id_AL-DM-017" cy="285.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="0.0"
+                class="id_AL-DM-019" cy="950.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-265.0"
+                class="id_AL-DM-021" cy="380.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-132.5"
+                class="id_AL-DM-022" cy="95.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-132.5"
+                class="id_AL-DM-023" cy="190.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-132.5"
+                class="id_AL-DM-024" cy="285.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="132.5"
+                class="id_AL-DM-026" cy="285.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="0.0"
+                class="id_AL-DM-031" cy="855.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="265.0"
+                class="id_AL-DM-036" cy="950.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-265.0"
+                class="id_AL-DM-037" cy="1045.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="265.0"
+                class="id_AL-DM-046" cy="1045.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-132.5"
+                class="id_AL-DM-066" cy="-0.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="397.5"
+                class="id_AL-DM-067" cy="285.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="0.0"
+                class="id_AL-DM-071" cy="665.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="0.0"
+                class="id_AL-DM-083" cy="1045.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="530.0"
+                class="id_AL-DM-092" cy="950.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="265.0"
+                class="id_AL-DM-099" cy="1140.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="0.0"
+                class="id_AL-DM-101" cy="570.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="132.5"
+                class="id_AL-DM-102" cy="95.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="132.5"
+                class="id_AL-DM-110" cy="760.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="265.0"
+                class="id_AL-DM-112" cy="380.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="132.5"
+                class="id_AL-DM-114" cy="-0.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="0.0"
+                class="id_AL-DM-119" cy="475.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+    </g>
+    <g id="node-labels-outline">
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-005" x="0.0" stroke-linejoin="round" y="1145.2855"
+              font-size="16">
+            Anomaly detection
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-007" x="132.5" stroke-linejoin="round"
+              y="195.28558" font-size="16">
+            Arithmetic mean
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-008" x="-132.5" stroke-linejoin="round"
+              y="765.2856" font-size="16">
+            Artificial neural network
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-009" x="-530.0" stroke-linejoin="round"
+              y="955.2856" font-size="16">
+            Association rule learning
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-011" x="0.0" stroke-linejoin="round" y="385.28558"
+              font-size="16">
+            Bayes&apos; theorem
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-012" x="-265.0" stroke-linejoin="round"
+              y="955.2856" font-size="16">
+            Bayesian network
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-014" x="-265.0" stroke-linejoin="round"
+              y="1145.2855" font-size="16">
+            Boosting (machine learning)
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-017" x="-397.5" stroke-linejoin="round"
+              y="290.28558" font-size="16">
+            Central tendency
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-019" x="0.0" stroke-linejoin="round" y="955.2856"
+              font-size="16">
+            Cluster analysis
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-021" x="-265.0" stroke-linejoin="round"
+              y="385.28558" font-size="16">
+            Conditional independence
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-022" x="-132.5" stroke-linejoin="round"
+              y="100.285576" font-size="16">
+            Conditional probability
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-023" x="-132.5" stroke-linejoin="round"
+              y="195.28558" font-size="16">
+            Conditional probability distribution
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-024" x="-132.5" stroke-linejoin="round"
+              y="290.28558" font-size="16">
+            Confidence interval
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-026" x="132.5" stroke-linejoin="round"
+              y="290.28558" font-size="16">
+            Correlation and dependence
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-031" x="0.0" stroke-linejoin="round" y="860.2856"
+              font-size="16">
+            Data mining
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-036" x="265.0" stroke-linejoin="round"
+              y="955.2856" font-size="16">
+            Decision tree
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-037" x="-265.0" stroke-linejoin="round"
+              y="1050.2855" font-size="16">
+            Decision tree learning
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-046" x="265.0" stroke-linejoin="round"
+              y="1050.2855" font-size="16">
+            F1 score
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-066" x="-132.5" stroke-linejoin="round"
+              y="5.2855787" font-size="16">
+            Level of measurement
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-067" x="397.5" stroke-linejoin="round"
+              y="290.28558" font-size="16">
+            Likelihood function
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-071" x="0.0" stroke-linejoin="round" y="670.2856"
+              font-size="16">
+            Machine learning
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-083" x="0.0" stroke-linejoin="round" y="1050.2855"
+              font-size="16">
+            Naive Bayes classifier
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-092" x="530.0" stroke-linejoin="round"
+              y="955.2856" font-size="16">
+            Precision and recall
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-099" x="265.0" stroke-linejoin="round"
+              y="1145.2855" font-size="16">
+            Random forest
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-101" x="0.0" stroke-linejoin="round" y="575.2856"
+              font-size="16">
+            Regression analysis
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-102" x="132.5" stroke-linejoin="round"
+              y="100.285576" font-size="16">
+            Sample (statistics)
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-110" x="132.5" stroke-linejoin="round"
+              y="765.2856" font-size="16">
+            Statistical classification
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-112" x="265.0" stroke-linejoin="round"
+              y="385.28558" font-size="16">
+            Statistical hypothesis testing
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-114" x="132.5" stroke-linejoin="round"
+              y="5.2855787" font-size="16">
+            Statistical population
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_AL-DM-119" x="0.0" stroke-linejoin="round" y="480.28558"
+              font-size="16">
+            Type I and type II errors
+        </text>
+    </g>
+    <g id="node-labels">
+        <text font-size="16" x="0.0" y="1145.2855" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-005" font-weight="bold">
+            Anomaly detection
+        </text>
+        <text font-size="16" x="132.5" y="195.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-007" font-weight="bold">
+            Arithmetic mean
+        </text>
+        <text font-size="16" x="-132.5" y="765.2856" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-008" font-weight="bold">
+            Artificial neural network
+        </text>
+        <text font-size="16" x="-530.0" y="955.2856" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-009" font-weight="bold">
+            Association rule learning
+        </text>
+        <text font-size="16" x="0.0" y="385.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-011" font-weight="bold">
+            Bayes&apos; theorem
+        </text>
+        <text font-size="16" x="-265.0" y="955.2856" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-012" font-weight="bold">
+            Bayesian network
+        </text>
+        <text font-size="16" x="-265.0" y="1145.2855" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-014" font-weight="bold">
+            Boosting (machine learning)
+        </text>
+        <text font-size="16" x="-397.5" y="290.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-017" font-weight="bold">
+            Central tendency
+        </text>
+        <text font-size="16" x="0.0" y="955.2856" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-019" font-weight="bold">
+            Cluster analysis
+        </text>
+        <text font-size="16" x="-265.0" y="385.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-021" font-weight="bold">
+            Conditional independence
+        </text>
+        <text font-size="16" x="-132.5" y="100.285576" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-022" font-weight="bold">
+            Conditional probability
+        </text>
+        <text font-size="16" x="-132.5" y="195.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-023" font-weight="bold">
+            Conditional probability distribution
+        </text>
+        <text font-size="16" x="-132.5" y="290.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-024" font-weight="bold">
+            Confidence interval
+        </text>
+        <text font-size="16" x="132.5" y="290.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-026" font-weight="bold">
+            Correlation and dependence
+        </text>
+        <text font-size="16" x="0.0" y="860.2856" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-031" font-weight="bold">
+            Data mining
+        </text>
+        <text font-size="16" x="265.0" y="955.2856" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-036" font-weight="bold">
+            Decision tree
+        </text>
+        <text font-size="16" x="-265.0" y="1050.2855" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-037" font-weight="bold">
+            Decision tree learning
+        </text>
+        <text font-size="16" x="265.0" y="1050.2855" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-046" font-weight="bold">
+            F1 score
+        </text>
+        <text font-size="16" x="-132.5" y="5.2855787" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-066" font-weight="bold">
+            Level of measurement
+        </text>
+        <text font-size="16" x="397.5" y="290.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-067" font-weight="bold">
+            Likelihood function
+        </text>
+        <text font-size="16" x="0.0" y="670.2856" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-071" font-weight="bold">
+            Machine learning
+        </text>
+        <text font-size="16" x="0.0" y="1050.2855" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-083" font-weight="bold">
+            Naive Bayes classifier
+        </text>
+        <text font-size="16" x="530.0" y="955.2856" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-092" font-weight="bold">
+            Precision and recall
+        </text>
+        <text font-size="16" x="265.0" y="1145.2855" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-099" font-weight="bold">
+            Random forest
+        </text>
+        <text font-size="16" x="0.0" y="575.2856" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-101" font-weight="bold">
+            Regression analysis
+        </text>
+        <text font-size="16" x="132.5" y="100.285576" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-102" font-weight="bold">
+            Sample (statistics)
+        </text>
+        <text font-size="16" x="132.5" y="765.2856" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-110" font-weight="bold">
+            Statistical classification
+        </text>
+        <text font-size="16" x="265.0" y="385.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-112" font-weight="bold">
+            Statistical hypothesis testing
+        </text>
+        <text font-size="16" x="132.5" y="5.2855787" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-114" font-weight="bold">
+            Statistical population
+        </text>
+        <text font-size="16" x="0.0" y="480.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-119" font-weight="bold">
+            Type I and type II errors
+        </text>
+    </g>
+</svg>

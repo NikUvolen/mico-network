@@ -1,0 +1,137 @@
+{
+  "config_sha256": "35db87efac312c1a729a19aa69fbccb978bb8b88a2f78127c460c1f077ba5913",
+  "predictions": [
+    {
+      "a": "AL-DM-004",
+      "b": "AL-DM-096",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Alpha–beta pruning and decision‑tree pruning are unrelated techniques, so neither is a prerequisite for the other."
+      },
+      "attempts": 3
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-019",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Anomaly detection does not require prior knowledge of cluster analysis."
+      },
+      "attempts": 3
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-065",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.8,
+        "explanation": "El cálculo del promedio aritmético ayuda a comprender la minimización de errores en el método de mínimos cuadrados."
+      },
+      "attempts": 2
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "Understanding level of measurement is needed before learning arithmetic mean."
+      },
+      "attempts": 2
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-089",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.8,
+        "explanation": "Understanding the arithmetic mean is not a required prerequisite for learning Poisson regression."
+      },
+      "attempts": 2
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-052",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.97,
+        "explanation": "Artificial neural networks and genetic algorithms are independent techniques without a required learning order."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-023",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Understanding conditional probability distributions is needed to apply Bayes' theorem."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-028",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "了解聚类分析的基本概念有助于理解 DBSCAN 算法的工作原理。"
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-108",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Cluster analysis temel kavramları, spektral kümeleme yöntemini anlamak için gereklidir."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.78,
+        "explanation": "Conditional probability is not required to define or use a likelihood function."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-051",
+      "b": "AL-DM-090",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Gain in information retrieval and predictive values are unrelated concepts with no learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-112",
+      "b": "AL-DM-113",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.97,
+        "explanation": "Statistical hypothesis testing relies on understanding statistical models."
+      },
+      "attempts": 1
+    }
+  ]
+}

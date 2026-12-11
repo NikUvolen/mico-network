@@ -1,0 +1,163 @@
+{
+  "n": 12,
+  "agreement_all": 0.75,
+  "matching_all": 9,
+  "defined_in_both": 12,
+  "agreement_defined": 0.75,
+  "direction_flips": 0,
+  "pairs": [
+    {
+      "pair": [
+        "AL-DM-004",
+        "AL-DM-096"
+      ],
+      "original_normalized": "NONE",
+      "swapped_normalized": "NONE",
+      "direction_flipped": false
+    },
+    {
+      "pair": [
+        "AL-DM-005",
+        "AL-DM-019"
+      ],
+      "original_normalized": "NONE",
+      "swapped_normalized": [
+        "AL-DM-019",
+        "AL-DM-005"
+      ],
+      "direction_flipped": false
+    },
+    {
+      "pair": [
+        "AL-DM-007",
+        "AL-DM-065"
+      ],
+      "original_normalized": [
+        "AL-DM-007",
+        "AL-DM-065"
+      ],
+      "swapped_normalized": [
+        "AL-DM-007",
+        "AL-DM-065"
+      ],
+      "direction_flipped": false
+    },
+    {
+      "pair": [
+        "AL-DM-007",
+        "AL-DM-066"
+      ],
+      "original_normalized": [
+        "AL-DM-066",
+        "AL-DM-007"
+      ],
+      "swapped_normalized": [
+        "AL-DM-066",
+        "AL-DM-007"
+      ],
+      "direction_flipped": false
+    },
+    {
+      "pair": [
+        "AL-DM-007",
+        "AL-DM-089"
+      ],
+      "original_normalized": "NONE",
+      "swapped_normalized": [
+        "AL-DM-007",
+        "AL-DM-089"
+      ],
+      "direction_flipped": false
+    },
+    {
+      "pair": [
+        "AL-DM-008",
+        "AL-DM-052"
+      ],
+      "original_normalized": "NONE",
+      "swapped_normalized": "NONE",
+      "direction_flipped": false
+    },
+    {
+      "pair": [
+        "AL-DM-011",
+        "AL-DM-023"
+      ],
+      "original_normalized": [
+        "AL-DM-023",
+        "AL-DM-011"
+      ],
+      "swapped_normalized": [
+        "AL-DM-023",
+        "AL-DM-011"
+      ],
+      "direction_flipped": false
+    },
+    {
+      "pair": [
+        "AL-DM-019",
+        "AL-DM-028"
+      ],
+      "original_normalized": [
+        "AL-DM-019",
+        "AL-DM-028"
+      ],
+      "swapped_normalized": [
+        "AL-DM-019",
+        "AL-DM-028"
+      ],
+      "direction_flipped": false
+    },
+    {
+      "pair": [
+        "AL-DM-019",
+        "AL-DM-108"
+      ],
+      "original_normalized": [
+        "AL-DM-019",
+        "AL-DM-108"
+      ],
+      "swapped_normalized": [
+        "AL-DM-019",
+        "AL-DM-108"
+      ],
+      "direction_flipped": false
+    },
+    {
+      "pair": [
+        "AL-DM-022",
+        "AL-DM-067"
+      ],
+      "original_normalized": "NONE",
+      "swapped_normalized": [
+        "AL-DM-022",
+        "AL-DM-067"
+      ],
+      "direction_flipped": false
+    },
+    {
+      "pair": [
+        "AL-DM-051",
+        "AL-DM-090"
+      ],
+      "original_normalized": "NONE",
+      "swapped_normalized": "NONE",
+      "direction_flipped": false
+    },
+    {
+      "pair": [
+        "AL-DM-112",
+        "AL-DM-113"
+      ],
+      "original_normalized": [
+        "AL-DM-113",
+        "AL-DM-112"
+      ],
+      "swapped_normalized": [
+        "AL-DM-113",
+        "AL-DM-112"
+      ],
+      "direction_flipped": false
+    }
+  ]
+}

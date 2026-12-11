@@ -1,0 +1,259 @@
+{
+  "seed": 42,
+  "graph_selection": "longest path in reference transitive reduction, then connected frontier by descending reduced undirected degree and ascending ID",
+  "seed_path": [
+    "AL-DM-114",
+    "AL-DM-102",
+    "AL-DM-024",
+    "AL-DM-112",
+    "AL-DM-119",
+    "AL-DM-092",
+    "AL-DM-046"
+  ],
+  "graph_concepts": [
+    {
+      "id": "AL-DM-005",
+      "name": "Anomaly detection"
+    },
+    {
+      "id": "AL-DM-007",
+      "name": "Arithmetic mean"
+    },
+    {
+      "id": "AL-DM-008",
+      "name": "Artificial neural network"
+    },
+    {
+      "id": "AL-DM-009",
+      "name": "Association rule learning"
+    },
+    {
+      "id": "AL-DM-011",
+      "name": "Bayes' theorem"
+    },
+    {
+      "id": "AL-DM-012",
+      "name": "Bayesian network"
+    },
+    {
+      "id": "AL-DM-014",
+      "name": "Boosting (machine learning)"
+    },
+    {
+      "id": "AL-DM-017",
+      "name": "Central tendency"
+    },
+    {
+      "id": "AL-DM-019",
+      "name": "Cluster analysis"
+    },
+    {
+      "id": "AL-DM-021",
+      "name": "Conditional independence"
+    },
+    {
+      "id": "AL-DM-022",
+      "name": "Conditional probability"
+    },
+    {
+      "id": "AL-DM-023",
+      "name": "Conditional probability distribution"
+    },
+    {
+      "id": "AL-DM-024",
+      "name": "Confidence interval"
+    },
+    {
+      "id": "AL-DM-026",
+      "name": "Correlation and dependence"
+    },
+    {
+      "id": "AL-DM-031",
+      "name": "Data mining"
+    },
+    {
+      "id": "AL-DM-036",
+      "name": "Decision tree"
+    },
+    {
+      "id": "AL-DM-037",
+      "name": "Decision tree learning"
+    },
+    {
+      "id": "AL-DM-046",
+      "name": "F1 score"
+    },
+    {
+      "id": "AL-DM-066",
+      "name": "Level of measurement"
+    },
+    {
+      "id": "AL-DM-067",
+      "name": "Likelihood function"
+    },
+    {
+      "id": "AL-DM-071",
+      "name": "Machine learning"
+    },
+    {
+      "id": "AL-DM-083",
+      "name": "Naive Bayes classifier"
+    },
+    {
+      "id": "AL-DM-092",
+      "name": "Precision and recall"
+    },
+    {
+      "id": "AL-DM-099",
+      "name": "Random forest"
+    },
+    {
+      "id": "AL-DM-101",
+      "name": "Regression analysis"
+    },
+    {
+      "id": "AL-DM-102",
+      "name": "Sample (statistics)"
+    },
+    {
+      "id": "AL-DM-110",
+      "name": "Statistical classification"
+    },
+    {
+      "id": "AL-DM-112",
+      "name": "Statistical hypothesis testing"
+    },
+    {
+      "id": "AL-DM-114",
+      "name": "Statistical population"
+    },
+    {
+      "id": "AL-DM-119",
+      "name": "Type I and type II errors"
+    }
+  ],
+  "smoke_pairs": [
+    [
+      "AL-DM-004",
+      "AL-DM-096"
+    ],
+    [
+      "AL-DM-005",
+      "AL-DM-019"
+    ],
+    [
+      "AL-DM-007",
+      "AL-DM-065"
+    ],
+    [
+      "AL-DM-007",
+      "AL-DM-066"
+    ],
+    [
+      "AL-DM-007",
+      "AL-DM-089"
+    ],
+    [
+      "AL-DM-008",
+      "AL-DM-052"
+    ],
+    [
+      "AL-DM-011",
+      "AL-DM-023"
+    ],
+    [
+      "AL-DM-019",
+      "AL-DM-028"
+    ],
+    [
+      "AL-DM-019",
+      "AL-DM-108"
+    ],
+    [
+      "AL-DM-022",
+      "AL-DM-067"
+    ],
+    [
+      "AL-DM-051",
+      "AL-DM-090"
+    ],
+    [
+      "AL-DM-112",
+      "AL-DM-113"
+    ]
+  ],
+  "reversed_order_pairs": [
+    [
+      "AL-DM-004",
+      "AL-DM-096"
+    ],
+    [
+      "AL-DM-005",
+      "AL-DM-019"
+    ],
+    [
+      "AL-DM-007",
+      "AL-DM-065"
+    ],
+    [
+      "AL-DM-007",
+      "AL-DM-066"
+    ],
+    [
+      "AL-DM-007",
+      "AL-DM-089"
+    ],
+    [
+      "AL-DM-008",
+      "AL-DM-052"
+    ],
+    [
+      "AL-DM-011",
+      "AL-DM-023"
+    ],
+    [
+      "AL-DM-019",
+      "AL-DM-028"
+    ],
+    [
+      "AL-DM-019",
+      "AL-DM-108"
+    ],
+    [
+      "AL-DM-022",
+      "AL-DM-067"
+    ],
+    [
+      "AL-DM-051",
+      "AL-DM-090"
+    ],
+    [
+      "AL-DM-112",
+      "AL-DM-113"
+    ]
+  ],
+  "mico_selection": [
+    "PY-01",
+    "PY-02",
+    "PY-03",
+    "PY-04",
+    "PY-05",
+    "PY-06",
+    "PY-07",
+    "PY-08",
+    "PY-09",
+    "PY-10",
+    "PY-11",
+    "PY-12",
+    "PY-13",
+    "PY-14",
+    "PY-15"
+  ],
+  "input_sha256": {
+    "data/processed/al_cpl/splits/data_mining_dev_fast.csv": "eaeede319caea9980e194cc2ddde007a21c153be0150b966bdaf601f40eade4e",
+    "data/processed/al_cpl/splits/data_mining_eval_fast.csv": "8fa278f83f4aa887827aac0ce8ce37f340933f8cf2cb9000a6e17b14c86ad5f2",
+    "data/processed/al_cpl/concepts.csv": "126a6266bb4855593e6f1987496fa61394a2966a6977c4b5036082976d24f25d",
+    "data/processed/al_cpl/prerequisites.csv": "5911ec716f44a2f8a4a41b85c2bd5a8605bf9861920516a3438b642e7e59be6d",
+    "data/raw/cards.csv": "47cd7c5a2c1be7d6ec1da4114b7b89cba7b8e9ef0b54fbb74cd1086553d2161f"
+  }
+}

@@ -1,0 +1,188 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-12">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="concept_key" type="string" />
+    </attributes>
+    <nodes>
+      <node id="AL-DM-005" label="Anomaly detection">
+        <attvalues>
+          <attvalue for="0" value="Anomaly_detection" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-007" label="Arithmetic mean">
+        <attvalues>
+          <attvalue for="0" value="Arithmetic_mean" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-008" label="Artificial neural network">
+        <attvalues>
+          <attvalue for="0" value="Artificial_neural_network" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-009" label="Association rule learning">
+        <attvalues>
+          <attvalue for="0" value="Association_rule_learning" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-011" label="Bayes' theorem">
+        <attvalues>
+          <attvalue for="0" value="Bayes'_theorem" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-012" label="Bayesian network">
+        <attvalues>
+          <attvalue for="0" value="Bayesian_network" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-014" label="Boosting (machine learning)">
+        <attvalues>
+          <attvalue for="0" value="Boosting_(machine_learning)" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-017" label="Central tendency">
+        <attvalues>
+          <attvalue for="0" value="Central_tendency" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-019" label="Cluster analysis">
+        <attvalues>
+          <attvalue for="0" value="Cluster_analysis" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-021" label="Conditional independence">
+        <attvalues>
+          <attvalue for="0" value="Conditional_independence" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-022" label="Conditional probability">
+        <attvalues>
+          <attvalue for="0" value="Conditional_probability" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-023" label="Conditional probability distribution">
+        <attvalues>
+          <attvalue for="0" value="Conditional_probability_distribution" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-024" label="Confidence interval">
+        <attvalues>
+          <attvalue for="0" value="Confidence_interval" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-026" label="Correlation and dependence">
+        <attvalues>
+          <attvalue for="0" value="Correlation_and_dependence" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-031" label="Data mining">
+        <attvalues>
+          <attvalue for="0" value="Data_mining" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-036" label="Decision tree">
+        <attvalues>
+          <attvalue for="0" value="Decision_tree" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-037" label="Decision tree learning">
+        <attvalues>
+          <attvalue for="0" value="Decision_tree_learning" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-046" label="F1 score">
+        <attvalues>
+          <attvalue for="0" value="F1_score" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-066" label="Level of measurement">
+        <attvalues>
+          <attvalue for="0" value="Level_of_measurement" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-067" label="Likelihood function">
+        <attvalues>
+          <attvalue for="0" value="Likelihood_function" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-071" label="Machine learning">
+        <attvalues>
+          <attvalue for="0" value="Machine_learning" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-083" label="Naive Bayes classifier">
+        <attvalues>
+          <attvalue for="0" value="Naive_Bayes_classifier" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-092" label="Precision and recall">
+        <attvalues>
+          <attvalue for="0" value="Precision_and_recall" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-099" label="Random forest">
+        <attvalues>
+          <attvalue for="0" value="Random_forest" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-101" label="Regression analysis">
+        <attvalues>
+          <attvalue for="0" value="Regression_analysis" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-102" label="Sample (statistics)">
+        <attvalues>
+          <attvalue for="0" value="Sample_(statistics)" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-110" label="Statistical classification">
+        <attvalues>
+          <attvalue for="0" value="Statistical_classification" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-112" label="Statistical hypothesis testing">
+        <attvalues>
+          <attvalue for="0" value="Statistical_hypothesis_testing" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-114" label="Statistical population">
+        <attvalues>
+          <attvalue for="0" value="Statistical_population" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-119" label="Type I and type II errors">
+        <attvalues>
+          <attvalue for="0" value="Type_I_and_type_II_errors" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="AL-DM-005" target="AL-DM-009" id="16" weight="0.6959134340286255" />
+      <edge source="AL-DM-005" target="AL-DM-031" id="17" weight="0.7000072002410889" />
+      <edge source="AL-DM-005" target="AL-DM-110" id="19" weight="0.6854375600814819" />
+      <edge source="AL-DM-007" target="AL-DM-017" id="23" weight="0.8356835842132568" />
+      <edge source="AL-DM-008" target="AL-DM-071" id="28" weight="0.8393972516059875" />
+      <edge source="AL-DM-009" target="AL-DM-031" id="29" weight="0.8236706256866455" />
+      <edge source="AL-DM-011" target="AL-DM-012" id="33" weight="0.7961596250534058" />
+      <edge source="AL-DM-011" target="AL-DM-022" id="34" weight="0.8405068516731262" />
+      <edge source="AL-DM-011" target="AL-DM-023" id="35" weight="0.8061345219612122" />
+      <edge source="AL-DM-017" target="AL-DM-066" id="51" weight="0.7064910531044006" />
+      <edge source="AL-DM-021" target="AL-DM-022" id="69" weight="0.8404722809791565" />
+      <edge source="AL-DM-021" target="AL-DM-023" id="70" weight="0.7881068587303162" />
+      <edge source="AL-DM-021" target="AL-DM-026" id="71" weight="0.769341230392456" />
+      <edge source="AL-DM-022" target="AL-DM-023" id="72" weight="0.9333009719848633" />
+      <edge source="AL-DM-023" target="AL-DM-067" id="77" weight="0.7458910942077637" />
+      <edge source="AL-DM-024" target="AL-DM-112" id="82" weight="0.7288551330566406" />
+      <edge source="AL-DM-026" target="AL-DM-101" id="88" weight="0.7357105612754822" />
+      <edge source="AL-DM-036" target="AL-DM-037" id="114" weight="0.904388964176178" />
+      <edge source="AL-DM-037" target="AL-DM-099" id="120" weight="0.8314691781997681" />
+      <edge source="AL-DM-046" target="AL-DM-092" id="146" weight="0.7451076507568359" />
+      <edge source="AL-DM-083" target="AL-DM-110" id="234" weight="0.7856588363647461" />
+      <edge source="AL-DM-102" target="AL-DM-114" id="250" weight="0.8390657305717468" />
+      <edge source="AL-DM-112" target="AL-DM-119" id="261" weight="0.7423994541168213" />
+    </edges>
+  </graph>
+</gexf>

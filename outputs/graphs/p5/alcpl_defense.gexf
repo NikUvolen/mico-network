@@ -1,0 +1,154 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns:viz="http://www.gexf.net/1.2draft/viz" xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-12">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="0" title="strength" type="string" />
+      <attribute id="1" title="confidence" type="double" />
+      <attribute id="2" title="explanation" type="string" />
+    </attributes>
+    <nodes>
+      <node id="AL-DM-012" label="Bayesian network">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-132.5" y="-760.0" z="0.0" />
+      </node>
+      <node id="AL-DM-024" label="Confidence interval">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-190.0" z="0.0" />
+      </node>
+      <node id="AL-DM-031" label="Data mining">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-665.0" z="0.0" />
+      </node>
+      <node id="AL-DM-046" label="F1 score">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="132.5" y="-855.0" z="0.0" />
+      </node>
+      <node id="AL-DM-071" label="Machine learning">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-475.0" z="0.0" />
+      </node>
+      <node id="AL-DM-083" label="Naive Bayes classifier">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="-132.5" y="-855.0" z="0.0" />
+      </node>
+      <node id="AL-DM-092" label="Precision and recall">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="132.5" y="-760.0" z="0.0" />
+      </node>
+      <node id="AL-DM-102" label="Sample (statistics)">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-95.0" z="0.0" />
+      </node>
+      <node id="AL-DM-110" label="Statistical classification">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-570.0" z="0.0" />
+      </node>
+      <node id="AL-DM-112" label="Statistical hypothesis testing">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-285.0" z="0.0" />
+      </node>
+      <node id="AL-DM-114" label="Statistical population">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="0.0" z="0.0" />
+      </node>
+      <node id="AL-DM-119" label="Type I and type II errors">
+        <viz:color r="171" g="212" b="231" a="1.0" />
+        <viz:size value="8.0" />
+        <viz:position x="0.0" y="-380.0" z="0.0" />
+      </node>
+    </nodes>
+    <edges>
+      <edge source="AL-DM-012" target="AL-DM-083" id="0">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.7" />
+          <attvalue for="2" value="了解贝叶斯网络的条件独立和图结构有助于把朴素贝叶斯视为其特例。" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-024" target="AL-DM-112" id="1">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.7" />
+          <attvalue for="2" value="Understanding confidence intervals aids the interpretation and construction of hypothesis tests." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-031" target="AL-DM-012" id="2">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.7" />
+          <attvalue for="2" value="Understanding the broader concepts and tasks of data mining helps grasp the role and use of Bayesian networks." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-031" target="AL-DM-092" id="3">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.92" />
+          <attvalue for="2" value="Data mining introduces classification and evaluation, which makes understanding precision and recall easier." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-071" target="AL-DM-110" id="4">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.92" />
+          <attvalue for="2" value="Statistical classification is a specific machine learning task, so understanding general machine learning concepts precedes learning classification." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-092" target="AL-DM-046" id="5">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Precision and recall must be understood first to compute and interpret the F1 score." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-102" target="AL-DM-024" id="6">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Para comprender intervalos de confianza es necesario entender primero qué es una muestra." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-110" target="AL-DM-031" id="7">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.85" />
+          <attvalue for="2" value="Statistical classification is a fundamental technique needed to perform data mining tasks." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-112" target="AL-DM-119" id="8">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.97" />
+          <attvalue for="2" value="Understanding statistical hypothesis testing is needed to define and interpret Type I and Type II errors." />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-114" target="AL-DM-102" id="9">
+        <attvalues>
+          <attvalue for="0" value="required" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="了解总体是理解抽样的前提" />
+        </attvalues>
+      </edge>
+      <edge source="AL-DM-119" target="AL-DM-071" id="10">
+        <attvalues>
+          <attvalue for="0" value="helpful" />
+          <attvalue for="1" value="0.7" />
+          <attvalue for="2" value="了解 I 类和 II 类错误有助于理解机器学习中的模型评估和统计显著性。" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

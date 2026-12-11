@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+    "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" >
+<svg contentScriptType="text/ecmascript" width="1489.4897"
+     xmlns:xlink="http://www.w3.org/1999/xlink" zoomAndPan="magnify"
+     contentStyleType="text/css"
+     viewBox="-763.644836 -9.199955 1489.489746 303.399902" height="303.3999"
+     preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"
+     version="1.1">
+    <g id="edges">
+        <path fill="none" stroke-width="1.6"
+              d="M -654.969299,2.699690 L -412.561432,89.600616"
+              class="id_PY-01 id_PY-02" stroke-opacity="0.75686276"
+              stroke="#276890"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -655.998413,4.661502 L -410.503143,180.677002"
+              class="id_PY-01 id_PY-05" stroke-opacity="0.75686276"
+              stroke="#276890"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -654.625488,1.411467 L -148.249008,92.177063"
+              class="id_PY-01 id_PY-09" stroke-opacity="0.75686276"
+              stroke="#77818f"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -397.500000,103.000000 L -397.500000,174.000000"
+              class="id_PY-02 id_PY-05" stroke-opacity="0.75686276"
+              stroke="#276890"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -389.556519,95.949219 L 381.613037,188.101563"
+              class="id_PY-02 id_PY-15" stroke-opacity="0.75686276"
+              stroke="#276890"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -124.969284,2.699690 L 117.438568,89.600616"
+              class="id_PY-04 id_PY-11" stroke-opacity="0.75686276"
+              stroke="#276890"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -125.998428,4.661502 L 119.496864,180.677002"
+              class="id_PY-04 id_PY-12" stroke-opacity="0.75686276"
+              stroke="#276890"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -125.998428,194.661499 L -13.003139,275.677002"
+              class="id_PY-06 id_PY-10" stroke-opacity="0.75686276"
+              stroke="#77818f"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 397.500000,8.000000 L 397.500000,79.000000"
+              class="id_PY-08 id_PY-13" stroke-opacity="0.75686276"
+              stroke="#276890"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -132.500000,103.000000 L -132.500000,174.000000"
+              class="id_PY-09 id_PY-06" stroke-opacity="0.75686276"
+              stroke="#276890"/>
+        <path fill="none" stroke-width="1.6"
+              d="M -127.923897,101.561958 L -9.152205,271.876099"
+              class="id_PY-09 id_PY-10" stroke-opacity="0.75686276"
+              stroke="#276890"/>
+        <path fill="none" stroke-width="1.6"
+              d="M 132.500000,103.000000 L 132.500000,174.000000"
+              class="id_PY-11 id_PY-12" stroke-opacity="0.75686276"
+              stroke="#276890"/>
+    </g>
+    <g id="arrows">
+        <polyline fill="#276890" fill-opacity="0.75686276"
+                  class="id_PY-01 id_PY-02"
+                  points="-405.030701,92.300308 -413.911285,93.365974 -411.211578,85.835258"
+                  stroke="none"/>
+        <polyline fill="#276890" fill-opacity="0.75686276"
+                  class="id_PY-01 id_PY-05"
+                  points="-404.001556,185.338501 -412.833893,183.927780 -408.172394,177.426224"
+                  stroke="none"/>
+        <polyline fill="#77818f" fill-opacity="0.75686276"
+                  class="id_PY-01 id_PY-09"
+                  points="-140.374496,93.588531 -148.954742,96.114311 -147.543274,88.239815"
+                  stroke="none"/>
+        <polyline fill="#276890" fill-opacity="0.75686276"
+                  class="id_PY-02 id_PY-05"
+                  points="-397.500000,182.000000 -401.500000,174.000000 -393.500000,174.000000"
+                  stroke="none"/>
+        <polyline fill="#276890" fill-opacity="0.75686276"
+                  class="id_PY-02 id_PY-15"
+                  points="389.556519,189.050781 381.138428,192.073303 382.087646,184.129822"
+                  stroke="none"/>
+        <polyline fill="#276890" fill-opacity="0.75686276"
+                  class="id_PY-04 id_PY-11"
+                  points="124.969284,92.300308 116.088722,93.365974 118.788414,85.835258"
+                  stroke="none"/>
+        <polyline fill="#276890" fill-opacity="0.75686276"
+                  class="id_PY-04 id_PY-12"
+                  points="125.998428,185.338501 117.166115,183.927780 121.827614,177.426224"
+                  stroke="none"/>
+        <polyline fill="#77818f" fill-opacity="0.75686276"
+                  class="id_PY-06 id_PY-10"
+                  points="-6.501569,280.338501 -15.333890,278.927795 -10.672387,272.426208"
+                  stroke="none"/>
+        <polyline fill="#276890" fill-opacity="0.75686276"
+                  class="id_PY-08 id_PY-13"
+                  points="397.500000,87.000000 393.500000,79.000000 401.500000,79.000000"
+                  stroke="none"/>
+        <polyline fill="#276890" fill-opacity="0.75686276"
+                  class="id_PY-09 id_PY-06"
+                  points="-132.500000,182.000000 -136.500000,174.000000 -128.500000,174.000000"
+                  stroke="none"/>
+        <polyline fill="#276890" fill-opacity="0.75686276"
+                  class="id_PY-09 id_PY-10"
+                  points="-4.576102,278.438049 -12.433184,274.164154 -5.871225,269.588043"
+                  stroke="none"/>
+        <polyline fill="#276890" fill-opacity="0.75686276"
+                  class="id_PY-11 id_PY-12"
+                  points="132.500000,182.000000 128.500000,174.000000 136.500000,174.000000"
+                  stroke="none"/>
+    </g>
+    <g id="nodes">
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-662.5"
+                class="id_PY-01" cy="-0.0" stroke="#556a73" stroke-opacity="1.0"
+                stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-397.5"
+                class="id_PY-02" cy="95.0" stroke="#556a73" stroke-opacity="1.0"
+                stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-397.5"
+                class="id_PY-03" cy="-0.0" stroke="#556a73" stroke-opacity="1.0"
+                stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-132.5"
+                class="id_PY-04" cy="-0.0" stroke="#556a73" stroke-opacity="1.0"
+                stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-397.5"
+                class="id_PY-05" cy="190.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-132.5"
+                class="id_PY-06" cy="190.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="132.5"
+                class="id_PY-07" cy="-0.0" stroke="#556a73" stroke-opacity="1.0"
+                stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="397.5"
+                class="id_PY-08" cy="-0.0" stroke="#556a73" stroke-opacity="1.0"
+                stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="-132.5"
+                class="id_PY-09" cy="95.0" stroke="#556a73" stroke-opacity="1.0"
+                stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="0.0"
+                class="id_PY-10" cy="285.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="132.5"
+                class="id_PY-11" cy="95.0" stroke="#556a73" stroke-opacity="1.0"
+                stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="132.5"
+                class="id_PY-12" cy="190.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="397.5"
+                class="id_PY-13" cy="95.0" stroke="#556a73" stroke-opacity="1.0"
+                stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="662.5"
+                class="id_PY-14" cy="-0.0" stroke="#556a73" stroke-opacity="1.0"
+                stroke-width="1.28"/>
+        <circle fill-opacity="1.0" fill="#abd4e7" r="7.36" cx="397.5"
+                class="id_PY-15" cy="190.0" stroke="#556a73"
+                stroke-opacity="1.0" stroke-width="1.28"/>
+    </g>
+    <g id="node-labels-outline">
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_PY-01" x="-662.5" stroke-linejoin="round" y="5.2855787"
+              font-size="16">
+            Динамическая типизация
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_PY-02" x="-397.5" stroke-linejoin="round" y="100.285576"
+              font-size="16">
+            Изменяемые и неизменяемые типы
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_PY-03" x="-397.5" stroke-linejoin="round" y="5.2855787"
+              font-size="16">
+            Срезы последовательностей
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_PY-04" x="-132.5" stroke-linejoin="round" y="5.2855787"
+              font-size="16">
+            Область видимости LEGB
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_PY-05" x="-397.5" stroke-linejoin="round" y="195.28558"
+              font-size="16">
+            Хешируемость ключей словаря
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_PY-06" x="-132.5" stroke-linejoin="round" y="195.28558"
+              font-size="16">
+            Списковые включения
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_PY-07" x="132.5" stroke-linejoin="round" y="5.2855787"
+              font-size="16">
+            Аргументы *args и **kwargs
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_PY-08" x="397.5" stroke-linejoin="round" y="5.2855787"
+              font-size="16">
+            try / except / else / finally
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_PY-09" x="-132.5" stroke-linejoin="round" y="100.285576"
+              font-size="16">
+            Протокол итератора
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_PY-10" x="0.0" stroke-linejoin="round" y="290.28558"
+              font-size="16">
+            Генераторы и yield
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_PY-11" x="132.5" stroke-linejoin="round" y="100.285576"
+              font-size="16">
+            Замыкания и nonlocal
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_PY-12" x="132.5" stroke-linejoin="round" y="195.28558"
+              font-size="16">
+            Декораторы и wraps
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_PY-13" x="397.5" stroke-linejoin="round" y="100.285576"
+              font-size="16">
+            Менеджеры контекста with
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_PY-14" x="662.5" stroke-linejoin="round" y="5.2855787"
+              font-size="16">
+            Блокировка GIL
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.8" fill="none"
+              font-weight="bold" stroke-width="1.0" font-family="Arial"
+              class="id_PY-15" x="397.5" stroke-linejoin="round" y="195.28558"
+              font-size="16">
+            Копирование объектов
+        </text>
+    </g>
+    <g id="node-labels">
+        <text font-size="16" x="-662.5" y="5.2855787" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-01" font-weight="bold">
+            Динамическая типизация
+        </text>
+        <text font-size="16" x="-397.5" y="100.285576" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-02" font-weight="bold">
+            Изменяемые и неизменяемые типы
+        </text>
+        <text font-size="16" x="-397.5" y="5.2855787" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-03" font-weight="bold">
+            Срезы последовательностей
+        </text>
+        <text font-size="16" x="-132.5" y="5.2855787" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-04" font-weight="bold">
+            Область видимости LEGB
+        </text>
+        <text font-size="16" x="-397.5" y="195.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-05" font-weight="bold">
+            Хешируемость ключей словаря
+        </text>
+        <text font-size="16" x="-132.5" y="195.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-06" font-weight="bold">
+            Списковые включения
+        </text>
+        <text font-size="16" x="132.5" y="5.2855787" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-07" font-weight="bold">
+            Аргументы *args и **kwargs
+        </text>
+        <text font-size="16" x="397.5" y="5.2855787" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-08" font-weight="bold">
+            try / except / else / finally
+        </text>
+        <text font-size="16" x="-132.5" y="100.285576" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-09" font-weight="bold">
+            Протокол итератора
+        </text>
+        <text font-size="16" x="0.0" y="290.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-10" font-weight="bold">
+            Генераторы и yield
+        </text>
+        <text font-size="16" x="132.5" y="100.285576" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-11" font-weight="bold">
+            Замыкания и nonlocal
+        </text>
+        <text font-size="16" x="132.5" y="195.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-12" font-weight="bold">
+            Декораторы и wraps
+        </text>
+        <text font-size="16" x="397.5" y="100.285576" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-13" font-weight="bold">
+            Менеджеры контекста with
+        </text>
+        <text font-size="16" x="662.5" y="5.2855787" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-14" font-weight="bold">
+            Блокировка GIL
+        </text>
+        <text font-size="16" x="397.5" y="195.28558" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_PY-15" font-weight="bold">
+            Копирование объектов
+        </text>
+    </g>
+</svg>

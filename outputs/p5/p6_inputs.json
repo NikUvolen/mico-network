@@ -1,0 +1,202 @@
+{
+  "concepts": [
+    {
+      "id": "AL-DM-005",
+      "name": "Anomaly detection"
+    },
+    {
+      "id": "AL-DM-007",
+      "name": "Arithmetic mean"
+    },
+    {
+      "id": "AL-DM-008",
+      "name": "Artificial neural network"
+    },
+    {
+      "id": "AL-DM-009",
+      "name": "Association rule learning"
+    },
+    {
+      "id": "AL-DM-011",
+      "name": "Bayes' theorem"
+    },
+    {
+      "id": "AL-DM-012",
+      "name": "Bayesian network"
+    },
+    {
+      "id": "AL-DM-014",
+      "name": "Boosting (machine learning)"
+    },
+    {
+      "id": "AL-DM-017",
+      "name": "Central tendency"
+    },
+    {
+      "id": "AL-DM-019",
+      "name": "Cluster analysis"
+    },
+    {
+      "id": "AL-DM-021",
+      "name": "Conditional independence"
+    },
+    {
+      "id": "AL-DM-022",
+      "name": "Conditional probability"
+    },
+    {
+      "id": "AL-DM-023",
+      "name": "Conditional probability distribution"
+    },
+    {
+      "id": "AL-DM-024",
+      "name": "Confidence interval"
+    },
+    {
+      "id": "AL-DM-026",
+      "name": "Correlation and dependence"
+    },
+    {
+      "id": "AL-DM-031",
+      "name": "Data mining"
+    },
+    {
+      "id": "AL-DM-036",
+      "name": "Decision tree"
+    },
+    {
+      "id": "AL-DM-037",
+      "name": "Decision tree learning"
+    },
+    {
+      "id": "AL-DM-046",
+      "name": "F1 score"
+    },
+    {
+      "id": "AL-DM-066",
+      "name": "Level of measurement"
+    },
+    {
+      "id": "AL-DM-067",
+      "name": "Likelihood function"
+    },
+    {
+      "id": "AL-DM-071",
+      "name": "Machine learning"
+    },
+    {
+      "id": "AL-DM-083",
+      "name": "Naive Bayes classifier"
+    },
+    {
+      "id": "AL-DM-092",
+      "name": "Precision and recall"
+    },
+    {
+      "id": "AL-DM-099",
+      "name": "Random forest"
+    },
+    {
+      "id": "AL-DM-101",
+      "name": "Regression analysis"
+    },
+    {
+      "id": "AL-DM-102",
+      "name": "Sample (statistics)"
+    },
+    {
+      "id": "AL-DM-110",
+      "name": "Statistical classification"
+    },
+    {
+      "id": "AL-DM-112",
+      "name": "Statistical hypothesis testing"
+    },
+    {
+      "id": "AL-DM-114",
+      "name": "Statistical population"
+    },
+    {
+      "id": "AL-DM-119",
+      "name": "Type I and type II errors"
+    }
+  ],
+  "reference_dag": "outputs/graphs/p5/alcpl_reference_dag.gexf",
+  "semantic_graph": "outputs/graphs/p5/alcpl_semantic_graph.gexf",
+  "predicted_dag": "outputs/graphs/p5/alcpl_predicted_dag.gexf",
+  "reference_summary": {
+    "nodes": 30,
+    "edges": 41,
+    "weak_components": 1,
+    "strong_components": 30,
+    "isolates": [],
+    "in_degree": {
+      "AL-DM-005": 1,
+      "AL-DM-007": 0,
+      "AL-DM-008": 2,
+      "AL-DM-009": 1,
+      "AL-DM-011": 1,
+      "AL-DM-012": 4,
+      "AL-DM-014": 1,
+      "AL-DM-017": 1,
+      "AL-DM-019": 1,
+      "AL-DM-021": 1,
+      "AL-DM-022": 0,
+      "AL-DM-023": 1,
+      "AL-DM-024": 1,
+      "AL-DM-026": 1,
+      "AL-DM-031": 5,
+      "AL-DM-036": 2,
+      "AL-DM-037": 2,
+      "AL-DM-046": 1,
+      "AL-DM-066": 1,
+      "AL-DM-067": 1,
+      "AL-DM-071": 0,
+      "AL-DM-083": 6,
+      "AL-DM-092": 2,
+      "AL-DM-099": 1,
+      "AL-DM-101": 1,
+      "AL-DM-102": 1,
+      "AL-DM-110": 0,
+      "AL-DM-112": 1,
+      "AL-DM-114": 0,
+      "AL-DM-119": 1
+    },
+    "out_degree": {
+      "AL-DM-005": 1,
+      "AL-DM-007": 3,
+      "AL-DM-008": 0,
+      "AL-DM-009": 1,
+      "AL-DM-011": 2,
+      "AL-DM-012": 0,
+      "AL-DM-014": 0,
+      "AL-DM-017": 1,
+      "AL-DM-019": 1,
+      "AL-DM-021": 2,
+      "AL-DM-022": 3,
+      "AL-DM-023": 3,
+      "AL-DM-024": 1,
+      "AL-DM-026": 2,
+      "AL-DM-031": 0,
+      "AL-DM-036": 1,
+      "AL-DM-037": 1,
+      "AL-DM-046": 0,
+      "AL-DM-066": 0,
+      "AL-DM-067": 2,
+      "AL-DM-071": 5,
+      "AL-DM-083": 0,
+      "AL-DM-092": 1,
+      "AL-DM-099": 0,
+      "AL-DM-101": 1,
+      "AL-DM-102": 1,
+      "AL-DM-110": 5,
+      "AL-DM-112": 2,
+      "AL-DM-114": 1,
+      "AL-DM-119": 1
+    },
+    "cyclic_components": [],
+    "max_path_edges": 6
+  },
+  "semantic_nodes": 30,
+  "semantic_edges": 23
+}
