@@ -1,0 +1,31 @@
+{
+  "context_length": 1000000,
+  "id": "GigaChat/GigaChat-4-708B-A41",
+  "max_model_len": 1000000,
+  "metadata": {
+    "company": "GigaChat",
+    "endpoints": [
+      {
+        "host": "foundation-models.api.cloud.ru",
+        "method": "POST",
+        "path": "/v1/chat/completions",
+        "scheme": "HTTPS",
+        "uri": "https://foundation-models.api.cloud.ru/v1/chat/completions"
+      }
+    ],
+    "generated_tokens_cost": 0,
+    "input_modalities": [
+      "text"
+    ],
+    "is_billable": true,
+    "name": "GigaChat/GigaChat-4-708B-A41",
+    "output_modalities": [
+      "text"
+    ],
+    "prompt_tokens_cost": 0,
+    "provider": "cloud.ru",
+    "type": "llm"
+  },
+  "object": "model",
+  "owned_by": "GigaChat"
+}

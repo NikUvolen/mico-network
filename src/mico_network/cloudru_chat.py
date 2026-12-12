@@ -69,6 +69,9 @@ class _NoRedirect(urllib.request.HTTPRedirectHandler):
 
 
 class CloudRuChatClient(CloudRuClient):
+    model = MODEL
+    token_cost = staticmethod(cost_rub)
+
     def __init__(self, cache_dir: Path, budget_rub: float):
         if not 0 <= budget_rub <= MAX_BUDGET_RUB:
             raise ValueError("P5 budget must be between 0 and 100 RUB")
@@ -81,13 +84,13 @@ class CloudRuChatClient(CloudRuClient):
         return urllib.request.build_opener(_NoRedirect()).open(request, timeout=self.timeout_sec)
 
     def _maximum(self, payload: dict) -> tuple[int, int, float]:
-        if payload["model"] != MODEL:
-            raise ValueError("Only openai/gpt-oss-120b is authorized in P5")
+        if payload["model"] != self.model:
+            raise ValueError(f"Only {self.model} is authorized for this client")
         input_max = _token_upper_bound(json.dumps(payload["messages"], ensure_ascii=False), overhead=256)
         output_max = payload["max_completion_tokens"]
         if type(output_max) is not int or not 1 <= output_max <= 2048:
             raise ValueError("Invalid max_completion_tokens")
-        return input_max, output_max, cost_rub(input_max, output_max)
+        return input_max, output_max, self.token_cost(input_max, output_max)
 
     def _path(self, payload: dict, version: str) -> Path:
         identity = {"prompt_version": version, "payload": payload, "base_url": self.base_url}
@@ -127,7 +130,7 @@ class CloudRuChatClient(CloudRuClient):
             started = time.perf_counter()
 
             def reserve() -> str:
-                request_id = self.ledger.reserve(maximum, model=MODEL, cache_key=path.stem)
+                request_id = self.ledger.reserve(maximum, model=self.model, cache_key=path.stem)
                 attempt.update(request_id=request_id, state="started")
                 record["attempts"].append(attempt)
                 write_json(path, record)
@@ -152,9 +155,9 @@ class CloudRuChatClient(CloudRuClient):
                 except (KeyError, TypeError, AttributeError, ValueError):
                     pass
                 else:
-                    cost = cost_rub(usage["prompt_tokens"], usage["completion_tokens"])
+                    cost = self.token_cost(usage["prompt_tokens"], usage["completion_tokens"])
                     attempt.update(usage=usage, cost_rub=cost)
-                    self.ledger.settle(request_id, cost, model=MODEL, cache_key=path.stem, **usage)
+                    self.ledger.settle(request_id, cost, model=self.model, cache_key=path.stem, **usage)
                     if usage["prompt_tokens"] > input_max or usage["completion_tokens"] > output_max:
                         attempt.update(state="usage_exceeds_bound", elapsed_sec=time.perf_counter() - started)
                         write_json(path, record)

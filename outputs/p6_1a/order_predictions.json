@@ -1,0 +1,137 @@
+{
+  "config_sha256": "17f074694965dbfd51840916796bdf2228af2d7b72174e216cf8f2f133edb26e",
+  "predictions": [
+    {
+      "a": "AL-DM-096",
+      "b": "AL-DM-004",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Decision tree pruning and alpha–beta pruning are distinct techniques in different contexts (overfitting avoidance vs. game-tree search) with no concrete learning dependency."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-005",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.65,
+        "explanation": "Cluster analysis introduces grouping and distance concepts that materially facilitate understanding many clustering-based anomaly detection techniques."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-065",
+      "b": "AL-DM-007",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.75,
+        "explanation": "El promedio aritmético introduce la suma y la desviación respecto a un valor central, lo que facilita comprender los residuos y la minimización de cuadrados en mínimos cuadrados."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-066",
+      "b": "AL-DM-007",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.7,
+        "explanation": "Understanding levels of measurement (interval/ratio vs. nominal/ordinal) materially facilitates knowing when the arithmetic mean is an appropriate summary."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-089",
+      "b": "AL-DM-007",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "The arithmetic mean is a foundational statistics concept needed to understand the expected value and rate parameter underlying Poisson regression."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-052",
+      "b": "AL-DM-008",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Evolutionary search and connectionist models represent distinct paradigms whose core mechanics do not depend on one another."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-011",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Bayes' theorem is derived directly from the definition of conditional probability, so understanding conditional distributions is necessary to grasp the theorem."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-028",
+      "b": "AL-DM-019",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "DBSCAN is a specific clustering algorithm, so understanding the general goals and concepts of cluster analysis is needed before studying it."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-108",
+      "b": "AL-DM-019",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Spectral clustering is a specific clustering method whose purpose, evaluation, and context presuppose the general concepts of cluster analysis."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-067",
+      "b": "AL-DM-022",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "The likelihood function is defined as the probability of the observed data given the parameter values, so conditional probability must be understood first."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-090",
+      "b": "AL-DM-051",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Predictive values are confusion-matrix probabilities for classification decisions, while IR gain is ranked-relevance utility, so neither concept is needed to learn the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-113",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "Statistical hypothesis testing evaluates claims about parameters within an assumed statistical model, so understanding models is needed to grasp tests."
+      },
+      "attempts": 1
+    }
+  ]
+}

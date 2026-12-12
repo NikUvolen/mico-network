@@ -1,0 +1,121 @@
+source,target,source_name,target_name,positive,dependency_type,negative_type,gpt,gpt_predicted,giga,giga_predicted,correct
+AL-DM-003,AL-DM-036,AdaBoost,Decision tree,False,none,independent_negative,B_TO_A,False,B_TO_A,False,both
+AL-DM-003,AL-DM-061,AdaBoost,Joint probability distribution,False,none,reversed_positive,NONE,False,NONE,False,both
+AL-DM-005,AL-DM-019,Anomaly detection,Cluster analysis,False,none,reversed_positive,NONE,False,NONE,False,both
+AL-DM-007,AL-DM-020,Arithmetic mean,Clustering high-dimensional data,True,transitive,none,NONE,False,A_TO_B,True,giga_only
+AL-DM-007,AL-DM-065,Arithmetic mean,Least squares,True,transitive,none,A_TO_B,True,A_TO_B,True,both
+AL-DM-007,AL-DM-066,Arithmetic mean,Level of measurement,True,transitive,none,B_TO_A,False,B_TO_A,False,neither
+AL-DM-007,AL-DM-089,Arithmetic mean,Poisson regression,True,transitive,none,NONE,False,A_TO_B,True,giga_only
+AL-DM-008,AL-DM-010,Artificial neural network,Backpropagation,True,direct,none,A_TO_B,True,A_TO_B,True,both
+AL-DM-008,AL-DM-048,Artificial neural network,Feedforward neural network,True,direct,none,A_TO_B,True,A_TO_B,True,both
+AL-DM-008,AL-DM-053,Artificial neural network,Gradient descent,False,none,independent_negative,B_TO_A,False,B_TO_A,False,both
+AL-DM-008,AL-DM-096,Artificial neural network,Pruning (decision trees),False,none,independent_negative,NONE,False,NONE,False,both
+AL-DM-010,AL-DM-008,Backpropagation,Artificial neural network,False,none,reversed_positive,A_TO_B,False,A_TO_B,False,both
+AL-DM-010,AL-DM-096,Backpropagation,Pruning (decision trees),False,none,independent_negative,NONE,False,NONE,False,both
+AL-DM-011,AL-DM-023,Bayes' theorem,Conditional probability distribution,False,none,reversed_positive,B_TO_A,False,B_TO_A,False,both
+AL-DM-011,AL-DM-083,Bayes' theorem,Naive Bayes classifier,True,direct,none,A_TO_B,True,A_TO_B,True,both
+AL-DM-013,AL-DM-029,Biclustering,Data analysis,False,none,reversed_positive,B_TO_A,False,B_TO_A,False,both
+AL-DM-016,AL-DM-099,Bootstrapping (statistics),Random forest,True,direct,none,A_TO_B,True,A_TO_B,True,both
+AL-DM-019,AL-DM-005,Cluster analysis,Anomaly detection,True,direct,none,NONE,False,NONE,False,neither
+AL-DM-019,AL-DM-020,Cluster analysis,Clustering high-dimensional data,True,direct,none,A_TO_B,True,A_TO_B,True,both
+AL-DM-019,AL-DM-028,Cluster analysis,DBSCAN,True,direct,none,A_TO_B,True,A_TO_B,True,both
+AL-DM-019,AL-DM-108,Cluster analysis,Spectral clustering,True,direct,none,A_TO_B,True,A_TO_B,True,both
+AL-DM-020,AL-DM-007,Clustering high-dimensional data,Arithmetic mean,False,none,reversed_positive,NONE,False,A_TO_B,False,both
+AL-DM-020,AL-DM-019,Clustering high-dimensional data,Cluster analysis,False,none,reversed_positive,A_TO_B,False,A_TO_B,False,both
+AL-DM-021,AL-DM-022,Conditional independence,Conditional probability,False,none,reversed_positive,B_TO_A,False,B_TO_A,False,both
+AL-DM-022,AL-DM-021,Conditional probability,Conditional independence,True,transitive,none,B_TO_A,True,B_TO_A,True,both
+AL-DM-022,AL-DM-067,Conditional probability,Likelihood function,True,transitive,none,NONE,False,A_TO_B,True,giga_only
+AL-DM-023,AL-DM-011,Conditional probability distribution,Bayes' theorem,True,direct,none,B_TO_A,True,B_TO_A,True,both
+AL-DM-023,AL-DM-061,Conditional probability distribution,Joint probability distribution,False,none,independent_negative,B_TO_A,False,B_TO_A,False,both
+AL-DM-023,AL-DM-067,Conditional probability distribution,Likelihood function,True,direct,none,A_TO_B,True,A_TO_B,True,both
+AL-DM-023,AL-DM-095,Conditional probability distribution,Probability density function,False,none,reversed_positive,B_TO_A,False,B_TO_A,False,both
+AL-DM-024,AL-DM-112,Confidence interval,Statistical hypothesis testing,True,direct,none,A_TO_B,True,NONE,False,gpt_only
+AL-DM-024,AL-DM-116,Confidence interval,Stepwise regression,False,none,independent_negative,NONE,False,NONE,False,both
+AL-DM-026,AL-DM-062,Correlation and dependence,K-means clustering,True,transitive,none,NONE,False,NONE,False,neither
+AL-DM-026,AL-DM-078,Correlation and dependence,Mixture model,True,transitive,none,NONE,False,NONE,False,neither
+AL-DM-026,AL-DM-107,Correlation and dependence,Single-linkage clustering,True,transitive,none,NONE,False,NONE,False,neither
+AL-DM-028,AL-DM-019,DBSCAN,Cluster analysis,False,none,reversed_positive,A_TO_B,False,A_TO_B,False,both
+AL-DM-028,AL-DM-087,DBSCAN,OPTICS algorithm,False,none,independent_negative,A_TO_B,True,A_TO_B,True,neither
+AL-DM-029,AL-DM-013,Data analysis,Biclustering,True,transitive,none,B_TO_A,True,B_TO_A,True,both
+AL-DM-029,AL-DM-031,Data analysis,Data mining,True,transitive,none,A_TO_B,True,A_TO_B,True,both
+AL-DM-029,AL-DM-050,Data analysis,Fuzzy clustering,True,transitive,none,A_TO_B,True,NONE,False,gpt_only
+AL-DM-029,AL-DM-087,Data analysis,OPTICS algorithm,True,transitive,none,A_TO_B,True,NONE,False,gpt_only
+AL-DM-030,AL-DM-093,Data matrix (multivariate statistics),Principal component analysis,False,none,independent_negative,A_TO_B,True,A_TO_B,True,neither
+AL-DM-031,AL-DM-013,Data mining,Biclustering,False,none,independent_negative,B_TO_A,True,B_TO_A,True,neither
+AL-DM-031,AL-DM-028,Data mining,DBSCAN,False,none,independent_negative,NONE,False,B_TO_A,True,gpt_only
+AL-DM-031,AL-DM-029,Data mining,Data analysis,False,none,reversed_positive,A_TO_B,False,A_TO_B,False,both
+AL-DM-031,AL-DM-101,Data mining,Regression analysis,False,none,reversed_positive,B_TO_A,False,B_TO_A,False,both
+AL-DM-031,AL-DM-116,Data mining,Stepwise regression,False,none,independent_negative,NONE,False,NONE,False,both
+AL-DM-036,AL-DM-099,Decision tree,Random forest,True,transitive,none,A_TO_B,True,A_TO_B,True,both
+AL-DM-037,AL-DM-038,Decision tree learning,Decision tree model,False,none,independent_negative,A_TO_B,True,B_TO_A,False,giga_only
+AL-DM-038,AL-DM-037,Decision tree model,Decision tree learning,False,none,independent_negative,A_TO_B,False,B_TO_A,True,gpt_only
+AL-DM-048,AL-DM-008,Feedforward neural network,Artificial neural network,False,none,reversed_positive,A_TO_B,False,A_TO_B,False,both
+AL-DM-050,AL-DM-029,Fuzzy clustering,Data analysis,False,none,reversed_positive,A_TO_B,False,NONE,False,both
+AL-DM-050,AL-DM-109,Fuzzy clustering,Standard deviation,False,none,reversed_positive,NONE,False,NONE,False,both
+AL-DM-051,AL-DM-090,Gain (information retrieval),Positive and negative predictive values,False,none,independent_negative,NONE,False,NONE,False,both
+AL-DM-052,AL-DM-008,Genetic algorithm,Artificial neural network,False,none,independent_negative,NONE,False,NONE,False,both
+AL-DM-053,AL-DM-014,Gradient descent,Boosting (machine learning),False,none,independent_negative,B_TO_A,True,B_TO_A,True,neither
+AL-DM-053,AL-DM-048,Gradient descent,Feedforward neural network,False,none,independent_negative,B_TO_A,True,B_TO_A,True,neither
+AL-DM-053,AL-DM-072,Gradient descent,Maxima and minima,False,none,reversed_positive,B_TO_A,False,B_TO_A,False,both
+AL-DM-059,AL-DM-092,Information retrieval,Precision and recall,True,direct,none,NONE,False,A_TO_B,True,giga_only
+AL-DM-061,AL-DM-003,Joint probability distribution,AdaBoost,True,transitive,none,NONE,False,NONE,False,neither
+AL-DM-061,AL-DM-024,Joint probability distribution,Confidence interval,False,none,independent_negative,NONE,False,NONE,False,both
+AL-DM-061,AL-DM-071,Joint probability distribution,Machine learning,True,direct,none,A_TO_B,True,A_TO_B,True,both
+AL-DM-062,AL-DM-026,K-means clustering,Correlation and dependence,False,none,reversed_positive,NONE,False,NONE,False,both
+AL-DM-062,AL-DM-071,K-means clustering,Machine learning,False,none,reversed_positive,NONE,False,B_TO_A,False,both
+AL-DM-065,AL-DM-007,Least squares,Arithmetic mean,False,none,reversed_positive,A_TO_B,False,A_TO_B,False,both
+AL-DM-066,AL-DM-007,Level of measurement,Arithmetic mean,False,none,reversed_positive,B_TO_A,True,B_TO_A,True,neither
+AL-DM-066,AL-DM-111,Level of measurement,Statistical dispersion,False,none,reversed_positive,NONE,False,A_TO_B,True,gpt_only
+AL-DM-067,AL-DM-022,Likelihood function,Conditional probability,False,none,reversed_positive,NONE,False,A_TO_B,False,both
+AL-DM-067,AL-DM-023,Likelihood function,Conditional probability distribution,False,none,reversed_positive,A_TO_B,False,A_TO_B,False,both
+AL-DM-067,AL-DM-073,Likelihood function,Maximum likelihood,True,direct,none,A_TO_B,True,A_TO_B,True,both
+AL-DM-067,AL-DM-083,Likelihood function,Naive Bayes classifier,True,transitive,none,A_TO_B,True,A_TO_B,True,both
+AL-DM-068,AL-DM-030,Linear regression,Data matrix (multivariate statistics),False,none,independent_negative,A_TO_B,False,A_TO_B,False,both
+AL-DM-068,AL-DM-118,Linear regression,Support vector machine,False,none,independent_negative,NONE,False,NONE,False,both
+AL-DM-069,AL-DM-010,Linear separability,Backpropagation,False,none,independent_negative,NONE,False,NONE,False,both
+AL-DM-071,AL-DM-061,Machine learning,Joint probability distribution,False,none,reversed_positive,A_TO_B,False,A_TO_B,False,both
+AL-DM-071,AL-DM-062,Machine learning,K-means clustering,True,direct,none,NONE,False,B_TO_A,True,giga_only
+AL-DM-071,AL-DM-082,Machine learning,Mutation (genetic algorithm),False,none,independent_negative,A_TO_B,True,A_TO_B,True,neither
+AL-DM-072,AL-DM-053,Maxima and minima,Gradient descent,True,direct,none,B_TO_A,True,B_TO_A,True,both
+AL-DM-073,AL-DM-067,Maximum likelihood,Likelihood function,False,none,reversed_positive,A_TO_B,False,A_TO_B,False,both
+AL-DM-078,AL-DM-026,Mixture model,Correlation and dependence,False,none,reversed_positive,NONE,False,NONE,False,both
+AL-DM-081,AL-DM-118,Multiclass classification,Support vector machine,False,none,independent_negative,B_TO_A,False,NONE,False,both
+AL-DM-083,AL-DM-011,Naive Bayes classifier,Bayes' theorem,False,none,reversed_positive,A_TO_B,False,A_TO_B,False,both
+AL-DM-083,AL-DM-012,Naive Bayes classifier,Bayesian network,False,none,independent_negative,A_TO_B,False,NONE,False,both
+AL-DM-083,AL-DM-067,Naive Bayes classifier,Likelihood function,False,none,reversed_positive,A_TO_B,False,A_TO_B,False,both
+AL-DM-085,AL-DM-010,Nonlinear system,Backpropagation,False,none,independent_negative,NONE,False,NONE,False,both
+AL-DM-087,AL-DM-028,OPTICS algorithm,DBSCAN,False,none,independent_negative,A_TO_B,False,A_TO_B,False,both
+AL-DM-087,AL-DM-029,OPTICS algorithm,Data analysis,False,none,reversed_positive,A_TO_B,False,NONE,False,both
+AL-DM-088,AL-DM-026,Outlier,Correlation and dependence,False,none,independent_negative,NONE,False,NONE,False,both
+AL-DM-088,AL-DM-028,Outlier,DBSCAN,False,none,independent_negative,B_TO_A,True,B_TO_A,True,neither
+AL-DM-088,AL-DM-101,Outlier,Regression analysis,False,none,independent_negative,NONE,False,NONE,False,both
+AL-DM-089,AL-DM-007,Poisson regression,Arithmetic mean,False,none,reversed_positive,NONE,False,A_TO_B,False,both
+AL-DM-089,AL-DM-095,Poisson regression,Probability density function,False,none,reversed_positive,B_TO_A,False,B_TO_A,False,both
+AL-DM-092,AL-DM-059,Precision and recall,Information retrieval,False,none,reversed_positive,NONE,False,A_TO_B,False,both
+AL-DM-092,AL-DM-110,Precision and recall,Statistical classification,False,none,reversed_positive,B_TO_A,False,B_TO_A,False,both
+AL-DM-093,AL-DM-109,Principal component analysis,Standard deviation,False,none,reversed_positive,A_TO_B,True,B_TO_A,False,giga_only
+AL-DM-094,AL-DM-011,Prior probability,Bayes' theorem,False,none,independent_negative,B_TO_A,True,B_TO_A,True,neither
+AL-DM-094,AL-DM-083,Prior probability,Naive Bayes classifier,False,none,independent_negative,B_TO_A,True,B_TO_A,True,neither
+AL-DM-095,AL-DM-023,Probability density function,Conditional probability distribution,True,direct,none,B_TO_A,True,B_TO_A,True,both
+AL-DM-095,AL-DM-089,Probability density function,Poisson regression,True,transitive,none,B_TO_A,True,B_TO_A,True,both
+AL-DM-096,AL-DM-004,Pruning (decision trees),Alpha–beta pruning,False,none,independent_negative,NONE,False,NONE,False,both
+AL-DM-099,AL-DM-016,Random forest,Bootstrapping (statistics),False,none,reversed_positive,A_TO_B,False,A_TO_B,False,both
+AL-DM-099,AL-DM-036,Random forest,Decision tree,False,none,reversed_positive,A_TO_B,False,A_TO_B,False,both
+AL-DM-101,AL-DM-031,Regression analysis,Data mining,True,direct,none,B_TO_A,True,B_TO_A,True,both
+AL-DM-101,AL-DM-118,Regression analysis,Support vector machine,False,none,independent_negative,A_TO_B,True,NONE,False,giga_only
+AL-DM-102,AL-DM-112,Sample (statistics),Statistical hypothesis testing,True,transitive,none,A_TO_B,True,A_TO_B,True,both
+AL-DM-103,AL-DM-011,Sampling (statistics),Bayes' theorem,False,none,independent_negative,NONE,False,NONE,False,both
+AL-DM-105,AL-DM-024,Sensitivity and specificity,Confidence interval,False,none,independent_negative,NONE,False,NONE,False,both
+AL-DM-107,AL-DM-026,Single-linkage clustering,Correlation and dependence,False,none,reversed_positive,NONE,False,NONE,False,both
+AL-DM-108,AL-DM-019,Spectral clustering,Cluster analysis,False,none,reversed_positive,A_TO_B,False,A_TO_B,False,both
+AL-DM-109,AL-DM-050,Standard deviation,Fuzzy clustering,True,transitive,none,NONE,False,NONE,False,neither
+AL-DM-109,AL-DM-060,Standard deviation,Interquartile range,False,none,independent_negative,NONE,False,NONE,False,both
+AL-DM-109,AL-DM-067,Standard deviation,Likelihood function,False,none,independent_negative,NONE,False,NONE,False,both
+AL-DM-109,AL-DM-093,Standard deviation,Principal component analysis,True,transitive,none,A_TO_B,False,B_TO_A,True,giga_only
+AL-DM-109,AL-DM-099,Standard deviation,Random forest,False,none,independent_negative,NONE,False,NONE,False,both
+AL-DM-110,AL-DM-092,Statistical classification,Precision and recall,True,direct,none,B_TO_A,True,B_TO_A,True,both
+AL-DM-111,AL-DM-066,Statistical dispersion,Level of measurement,True,direct,none,NONE,False,A_TO_B,False,neither
+AL-DM-112,AL-DM-024,Statistical hypothesis testing,Confidence interval,False,none,reversed_positive,A_TO_B,False,NONE,False,both
+AL-DM-112,AL-DM-102,Statistical hypothesis testing,Sample (statistics),False,none,reversed_positive,A_TO_B,False,A_TO_B,False,both
+AL-DM-113,AL-DM-048,Statistical model,Feedforward neural network,False,none,independent_negative,B_TO_A,True,NONE,False,giga_only
+AL-DM-113,AL-DM-112,Statistical model,Statistical hypothesis testing,False,none,independent_negative,B_TO_A,True,B_TO_A,True,neither

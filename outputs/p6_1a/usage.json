@@ -1,0 +1,181 @@
+{
+  "gpt": {
+    "smoke": {
+      "attempts": 19,
+      "states": {
+        "http_error": 7,
+        "valid": 12
+      },
+      "with_usage": 12,
+      "prompt_tokens": 3323,
+      "completion_tokens": 1495,
+      "total_tokens": 4818,
+      "cost_rub_by_usage": 0.14389778,
+      "median_valid_sec": 0.8756276878993958,
+      "mean_valid_sec": 1.0425855104695074,
+      "max_completion": 258
+    },
+    "eval": {
+      "attempts": 156,
+      "states": {
+        "valid": 156
+      },
+      "with_usage": 156,
+      "prompt_tokens": 43168,
+      "completion_tokens": 19367,
+      "total_tokens": 62535,
+      "cost_rub_by_usage": 1.86603148,
+      "median_valid_sec": 0.9389266250655055,
+      "mean_valid_sec": 0.9627088432689794,
+      "max_completion": 217
+    },
+    "dev": {
+      "attempts": 85,
+      "states": {
+        "valid": 78,
+        "http_error": 7
+      },
+      "with_usage": 78,
+      "prompt_tokens": 21596,
+      "completion_tokens": 10004,
+      "total_tokens": 31600,
+      "cost_rub_by_usage": 0.95275656,
+      "median_valid_sec": 0.9792533540166914,
+      "mean_valid_sec": 1.0405878776397843,
+      "max_completion": 389
+    },
+    "order": {
+      "attempts": 12,
+      "states": {
+        "valid": 12
+      },
+      "with_usage": 12,
+      "prompt_tokens": 3323,
+      "completion_tokens": 1522,
+      "total_tokens": 4845,
+      "cost_rub_by_usage": 0.14554478,
+      "median_valid_sec": 1.0067430415656418,
+      "mean_valid_sec": 1.073563840337253,
+      "max_completion": 182
+    },
+    "unique": {
+      "attempts": 253,
+      "states": {
+        "http_error": 7,
+        "valid": 246
+      },
+      "with_usage": 246,
+      "prompt_tokens": 68087,
+      "completion_tokens": 30893,
+      "total_tokens": 98980,
+      "cost_rub_by_usage": 2.96433282,
+      "median_valid_sec": 0.9446802500169724,
+      "mean_valid_sec": 0.9928097564630528,
+      "max_completion": 389
+    }
+  },
+  "giga": {
+    "smoke": {
+      "attempts": 12,
+      "states": {
+        "valid": 12
+      },
+      "with_usage": 12,
+      "prompt_tokens": 2486,
+      "completion_tokens": 5483,
+      "total_tokens": 7969,
+      "cost_rub_by_usage": 0,
+      "median_valid_sec": 4.6696327711688355,
+      "mean_valid_sec": 5.650995253507669,
+      "max_completion": 1266
+    },
+    "eval": {
+      "attempts": 156,
+      "states": {
+        "valid": 156
+      },
+      "with_usage": 156,
+      "prompt_tokens": 24583,
+      "completion_tokens": 61421,
+      "total_tokens": 86004,
+      "cost_rub_by_usage": 0,
+      "median_valid_sec": 4.475302687496878,
+      "mean_valid_sec": 5.3904209615608965,
+      "max_completion": 1709
+    },
+    "dev": {
+      "attempts": 78,
+      "states": {
+        "valid": 78
+      },
+      "with_usage": 78,
+      "prompt_tokens": 8954,
+      "completion_tokens": 31116,
+      "total_tokens": 40070,
+      "cost_rub_by_usage": 0,
+      "median_valid_sec": 4.801110770902596,
+      "mean_valid_sec": 5.0553789011125145,
+      "max_completion": 1266
+    },
+    "order": {
+      "attempts": 12,
+      "states": {
+        "valid": 12
+      },
+      "with_usage": 12,
+      "prompt_tokens": 1142,
+      "completion_tokens": 6235,
+      "total_tokens": 7377,
+      "cost_rub_by_usage": 0,
+      "median_valid_sec": 3.9983472500462085,
+      "mean_valid_sec": 6.038777718650333,
+      "max_completion": 1628
+    },
+    "unique": {
+      "attempts": 246,
+      "states": {
+        "valid": 246
+      },
+      "with_usage": 246,
+      "prompt_tokens": 34679,
+      "completion_tokens": 98772,
+      "total_tokens": 133451,
+      "cost_rub_by_usage": 0,
+      "median_valid_sec": 4.560012479079887,
+      "mean_valid_sec": 5.315815272008455,
+      "max_completion": 1709
+    },
+    "pilot_512": {
+      "attempts": 11,
+      "states": {
+        "valid": 7,
+        "invalid_response": 4
+      },
+      "with_usage": 11,
+      "prompt_tokens": 2448,
+      "completion_tokens": 4124,
+      "total_tokens": 6572,
+      "cost_rub_by_usage": 0,
+      "median_valid_sec": 4.201666167005897,
+      "mean_valid_sec": 4.351922440608697,
+      "max_completion": 512
+    },
+    "all_chat": {
+      "attempts": 257,
+      "states": {
+        "valid": 253,
+        "invalid_response": 4
+      },
+      "with_usage": 257,
+      "prompt_tokens": 37127,
+      "completion_tokens": 102896,
+      "total_tokens": 140023,
+      "cost_rub_by_usage": 0,
+      "median_valid_sec": 4.528280582977459,
+      "mean_valid_sec": 5.2891463003886985,
+      "max_completion": 1709
+    },
+    "model_checks": 8,
+    "total_attempts": 265
+  }
+}

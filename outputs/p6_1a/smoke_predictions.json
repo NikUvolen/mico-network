@@ -1,0 +1,137 @@
+{
+  "config_sha256": "17f074694965dbfd51840916796bdf2228af2d7b72174e216cf8f2f133edb26e",
+  "predictions": [
+    {
+      "a": "AL-DM-004",
+      "b": "AL-DM-096",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Both techniques apply the metaphor of cutting away branches but operate in entirely disjoint domains of adversarial game-tree search and supervised classification without shared mathematical foundations."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-019",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Both are core data mining tasks that can be learned independently; clustering may be used for anomaly detection but is not a required prerequisite."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-065",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.75,
+        "explanation": "The arithmetic mean underlies the idea of minimizing squared deviations, so knowing it materially facilitates understanding least squares."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.55,
+        "explanation": "Understanding levels of measurement materially clarifies when the arithmetic mean is an appropriate summary, though it is not needed to compute the mean itself."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-089",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.6,
+        "explanation": "Poisson regression models the expected count as a function of predictors, so knowing the arithmetic mean as the basic notion of average materially aids interpreting its fitted mean parameter."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-052",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Neural networks learn through gradient-based weight adjustments while genetic algorithms optimize via evolutionary selection, making them independent computational paradigms without conceptual dependencies."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-023",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Bayes' theorem manipulates conditional probabilities, so conditional probability distributions must be understood first."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-028",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "DBSCAN is a specific clustering algorithm, so understanding the general goals and concepts of cluster analysis is needed to make sense of what DBSCAN does and why."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-108",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding the general objective of grouping similar data points is necessary before studying the specific eigenvalue-based method of spectral clustering."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.85,
+        "explanation": "Conditional probability is needed to interpret the probability of observed data given parameter values that defines the likelihood function."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-051",
+      "b": "AL-DM-090",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Gain é uma métrica de ranqueamento em recuperação de informação, enquanto valores preditivos positivo e negativo são métricas de classificação binária, sem dependência de aprendizado concreta entre si."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-112",
+      "b": "AL-DM-113",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.85,
+        "explanation": "Understanding a statistical model, including its assumptions and distributions, is needed to correctly set up and interpret a statistical hypothesis test."
+      },
+      "attempts": 1
+    }
+  ]
+}

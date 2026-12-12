@@ -1,0 +1,863 @@
+{
+  "config_sha256": "17f074694965dbfd51840916796bdf2228af2d7b72174e216cf8f2f133edb26e",
+  "predictions": [
+    {
+      "a": "AL-DM-003",
+      "b": "AL-DM-036",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.7,
+        "explanation": "Decision trees are commonly used as the weak learners inside AdaBoost, so knowing them materially facilitates understanding the ensemble."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-003",
+      "b": "AL-DM-061",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "AdaBoost se explica mediante ponderación iterativa y votación mayoritaria sin depender conceptualmente de la noción de distribución conjunta de probabilidad."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-004",
+      "b": "AL-DM-096",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Both techniques apply the metaphor of cutting away branches but operate in entirely disjoint domains of adversarial game-tree search and supervised classification without shared mathematical foundations."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-005",
+      "b": "AL-DM-019",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Both are core data mining tasks that can be learned independently; clustering may be used for anomaly detection but is not a required prerequisite."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-020",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.7,
+        "explanation": "Understanding the arithmetic mean underpins centroid computation in many clustering algorithms for high-dimensional data."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-065",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.75,
+        "explanation": "The arithmetic mean underlies the idea of minimizing squared deviations, so knowing it materially facilitates understanding least squares."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-066",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.55,
+        "explanation": "Understanding levels of measurement materially clarifies when the arithmetic mean is an appropriate summary, though it is not needed to compute the mean itself."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-007",
+      "b": "AL-DM-089",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.6,
+        "explanation": "Poisson regression models the expected count as a function of predictors, so knowing the arithmetic mean as the basic notion of average materially aids interpreting its fitted mean parameter."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-010",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Backpropagation computes gradients across the layers of an artificial neural network, so the network's structure and forward pass must be understood first."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-048",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Un feedforward neural network è un tipo specifico di rete neurale artificiale, quindi la comprensione del concetto generale di rete neurale artificiale è necessaria per poter studiare la sua variante feedforward."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-052",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Neural networks learn through gradient-based weight adjustments while genetic algorithms optimize via evolutionary selection, making them independent computational paradigms without conceptual dependencies."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-053",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.85,
+        "explanation": "Gradient descent is the core optimization method used to train artificial neural networks, so it must be understood before their learning process can be grasped."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-008",
+      "b": "AL-DM-096",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Neural networks and decision-tree pruning belong to separate model families with no concrete learning dependency between them."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-010",
+      "b": "AL-DM-069",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Backpropagation is a gradient-computation algorithm while linear separability is a dataset property; neither is needed to understand the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-010",
+      "b": "AL-DM-085",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Backpropagation depends on calculus and the chain rule, not on a course-level treatment of nonlinear systems, and backpropagation does not concretely facilitate learning nonlinear systems."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-010",
+      "b": "AL-DM-096",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "Backpropagation optimizes weights in neural networks through gradient descent while pruning removes non-essential branches from decision trees to mitigate overfitting, leaving them as independent parallel topics."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-023",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Bayes' theorem manipulates conditional probabilities, so conditional probability distributions must be understood first."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.98,
+        "explanation": "Bayes' theorem provides the probabilistic foundation on which the Naive Bayes classifier is built."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-094",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Prior probability is a core component of Bayes' theorem, so understanding it is necessary to make sense of the theorem's formula and interpretation."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-011",
+      "b": "AL-DM-103",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Bayes' theorem is a basic probability identity while sampling concerns selecting and drawing inferences from subsets of data; neither is needed to learn the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-012",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Naive Bayes is a simple special case that can be learned independently of general Bayesian networks, so neither concept requires the other as a prerequisite."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-013",
+      "b": "AL-DM-029",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.65,
+        "explanation": "General data analysis concepts provide context and motivation for learning specific techniques like biclustering."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-013",
+      "b": "AL-DM-031",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.7,
+        "explanation": "Biclustering is a specialized technique within data mining, so general data mining concepts and clustering foundations are typically learned before it."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-014",
+      "b": "AL-DM-053",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.7,
+        "explanation": "Gradient descent underpins the optimization view of boosting, especially gradient boosting, though basic boosting like AdaBoost can be introduced without it."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-016",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "Random forests train each tree on a bootstrap sample of the data, so understanding bootstrapping is needed to grasp how the ensemble is constructed."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-020",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Cluster analysis provides the foundational concepts, algorithms, and evaluation criteria needed to understand the specialized challenges of clustering high-dimensional data."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-028",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "DBSCAN is a specific clustering algorithm, so understanding the general goals and concepts of cluster analysis is needed to make sense of what DBSCAN does and why."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-019",
+      "b": "AL-DM-108",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding the general objective of grouping similar data points is necessary before studying the specific eigenvalue-based method of spectral clustering."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-021",
+      "b": "AL-DM-022",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Conditional independence is defined through factorizations of conditional probabilities, so conditional probability must be understood first."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-022",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.85,
+        "explanation": "Conditional probability is needed to interpret the probability of observed data given parameter values that defines the likelihood function."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-061",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "A conditional probability distribution is defined as a joint probability divided by a marginal probability, so joint distributions must be understood first."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-067",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "The likelihood function is defined as the probability of the observed data given the parameters, so understanding conditional probability distributions is needed to grasp its definition and interpretation."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-023",
+      "b": "AL-DM-095",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.6,
+        "explanation": "Understanding density functions for continuous variables materially facilitates grasping conditional probability distributions in the continuous case, where conditional densities are defined via joint and marginal densities."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-061",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.7,
+        "explanation": "Confidence intervals rely on univariate sampling distributions and standard errors, not on the specific concept of a joint probability distribution over multiple variables."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-105",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Confidence intervals quantify estimation uncertainty while sensitivity and specificity are classification performance rates; neither is needed to learn the meaning of the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.7,
+        "explanation": "Both rest on sampling distributions and standard errors, but neither confidence intervals nor hypothesis testing must be learned before the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-024",
+      "b": "AL-DM-116",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.7,
+        "explanation": "Stepwise regression depends on hypothesis tests or information criteria for variable selection, while confidence intervals concern parameter estimation and are not required to understand the procedure."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-062",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Correlation measures linear association between variables, while K-means relies on distance-based centroid partitioning without requiring dependence concepts."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-078",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Correlation and dependence describe relationships between variables, while mixture models are probabilistic latent-component models with no concrete learning dependency between them."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-088",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.6,
+        "explanation": "The concept of an outlier as an anomalous data point can be understood independently of correlation and dependence, and correlation does not require outliers as a prerequisite."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-026",
+      "b": "AL-DM-107",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Single-linkage clustering depends only on pairwise distances between points, not on correlation or dependence measures."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-028",
+      "b": "AL-DM-031",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.85,
+        "explanation": "Data mining introduces clustering tasks and unsupervised learning that contextualize the DBSCAN algorithm."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-028",
+      "b": "AL-DM-087",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.85,
+        "explanation": "DBSCAN introduces the density-based notions of epsilon-neighborhood and core points that OPTICS generalizes through reachability and core distances."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-028",
+      "b": "AL-DM-088",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.6,
+        "explanation": "Understanding what an outlier is clarifies why DBSCAN marks low-density points as noise and how it separates clusters from anomalies."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-029",
+      "b": "AL-DM-031",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Data analysis provides the foundational concepts and techniques necessary to understand data mining."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-029",
+      "b": "AL-DM-050",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Data analysis is a broad umbrella field, not a concrete concept whose mastery is needed to understand the specific technique of fuzzy clustering."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-029",
+      "b": "AL-DM-087",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.7,
+        "explanation": "Data analysis is a broad umbrella field, not a concrete learning dependency for understanding the OPTICS clustering algorithm."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-030",
+      "b": "AL-DM-068",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.8,
+        "explanation": "The data matrix organizes observations and variables that linear regression consumes as its design matrix."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-030",
+      "b": "AL-DM-093",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "PCA is defined as an eigen-decomposition of the covariance matrix computed from a data matrix, so understanding the data matrix structure is necessary to understand PCA."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-031",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.7,
+        "explanation": "Regression analysis is a core statistical technique often assumed before studying data mining methods like predictive modeling."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-031",
+      "b": "AL-DM-116",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Stepwise regression is a self-contained statistical method that does not depend on the broad field of data mining, nor is it a necessary foundation for learning data mining."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-036",
+      "b": "AL-DM-099",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.98,
+        "explanation": "Random forests aggregate many decision trees, so understanding how a single decision tree is built and split is necessary to grasp the ensemble."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-037",
+      "b": "AL-DM-038",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "Para comprender el algoritmo de aprendizaje de árboles de decisión primero se necesita entender la estructura del modelo de árbol de decisión."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-048",
+      "b": "AL-DM-053",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.85,
+        "explanation": "Gradient descent is the optimization procedure used to train feedforward neural networks, so understanding it first materially facilitates learning how such networks learn."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-048",
+      "b": "AL-DM-113",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.7,
+        "explanation": "A feedforward neural network is one instance of a statistical model, but neither concept concretely depends on learning the other first."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-050",
+      "b": "AL-DM-109",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.9,
+        "explanation": "Standard deviation is a basic dispersion measure not required to understand fuzzy membership updates, and fuzzy clustering is not needed to learn standard deviation."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-051",
+      "b": "AL-DM-090",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Gain é uma métrica de ranqueamento em recuperação de informação, enquanto valores preditivos positivo e negativo são métricas de classificação binária, sem dependência de aprendizado concreta entre si."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-053",
+      "b": "AL-DM-072",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding maxima and minima is necessary to grasp the optimization objective of gradient descent."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-059",
+      "b": "AL-DM-092",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.7,
+        "explanation": "Information retrieval introduces queries, documents, and relevance, which give precision and recall their concrete meaning as evaluation metrics."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-060",
+      "b": "AL-DM-109",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Both quantify dispersion yet understanding quartiles does not unlock the squared-deviation logic of standard deviation, nor vice versa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-061",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "helpful",
+        "confidence": 0.7,
+        "explanation": "Joint probability distributions underpin probabilistic models and inference, materially facilitating understanding of machine learning."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-062",
+      "b": "AL-DM-071",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "helpful",
+        "confidence": 0.9,
+        "explanation": "K-means is a specific unsupervised learning algorithm, so basic machine learning concepts (e.g., learning paradigms, clustering) materially facilitate understanding it."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-066",
+      "b": "AL-DM-111",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.9,
+        "explanation": "Understanding levels of measurement is necessary to know which measures of statistical dispersion (e.g., variance vs. IQR) are meaningful for a given type of data."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-067",
+      "b": "AL-DM-073",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Maximum likelihood estimation is defined by maximizing the likelihood function, so understanding the likelihood function is needed first."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-067",
+      "b": "AL-DM-083",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.85,
+        "explanation": "The naive Bayes classifier multiplies conditional likelihoods P(x_i|y) and estimates them via maximum likelihood, so understanding the likelihood function is needed to grasp its probabilistic model and training."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-067",
+      "b": "AL-DM-109",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.7,
+        "explanation": "Standard deviation is a basic dispersion measure and likelihood a parametric probability concept; neither is needed to understand the other, though they may co-occur in normal models."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-068",
+      "b": "AL-DM-118",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.85,
+        "explanation": "Linear regression and SVM are distinct supervised methods; neither is conceptually required to understand the other."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-071",
+      "b": "AL-DM-082",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.85,
+        "explanation": "Grasping the overarching paradigm of machine learning provides the essential context needed to understand why evolutionary search operators like genetic algorithm mutation are applied to explore solution spaces."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-081",
+      "b": "AL-DM-118",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.7,
+        "explanation": "Multiclass classification is a problem setting and SVM is one binary method; neither requires the other to be learned first."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-083",
+      "b": "AL-DM-094",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Naive Bayes relies on Bayes' theorem, so understanding prior probability is necessary to grasp how the classifier computes posterior probabilities."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-088",
+      "b": "AL-DM-101",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.7,
+        "explanation": "Outlier is a general data concept understandable without regression, and regression can be introduced before discussing outliers' effects on fitted models."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-089",
+      "b": "AL-DM-095",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.85,
+        "explanation": "La función de densidad de probabilidad (y su análogo discreto, la función de masa) es un concepto base de probabilidad necesario para entender la distribución de Poisson y la función de verosimilitud que sustentan la regresión de Poisson."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-092",
+      "b": "AL-DM-110",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.92,
+        "explanation": "Precision and recall measure classification outcomes (true/false positives, negatives) that only exist within the framework of statistical classification."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-093",
+      "b": "AL-DM-109",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Understanding standard deviation is necessary to grasp how principal component analysis identifies directions of maximum variance to reduce dimensionality."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-099",
+      "b": "AL-DM-109",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.95,
+        "explanation": "La desviación estándar es una medida estadística básica que no es necesaria para comprender el funcionamiento de los bosques aleatorios ni viceversa."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-101",
+      "b": "AL-DM-118",
+      "result": {
+        "relation": "NONE",
+        "strength": null,
+        "confidence": 0.92,
+        "explanation": "Regression analysis and support vector machines are distinct supervised methods with no concrete learning dependency between them."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-102",
+      "b": "AL-DM-112",
+      "result": {
+        "relation": "A_TO_B",
+        "strength": "required",
+        "confidence": 0.95,
+        "explanation": "Statistical hypothesis testing builds directly on the concepts of samples, sampling variability, and sampling distributions, so understanding samples is necessary to comprehend how tests are formulated and interpreted."
+      },
+      "attempts": 1
+    },
+    {
+      "a": "AL-DM-112",
+      "b": "AL-DM-113",
+      "result": {
+        "relation": "B_TO_A",
+        "strength": "required",
+        "confidence": 0.85,
+        "explanation": "Understanding a statistical model, including its assumptions and distributions, is needed to correctly set up and interpret a statistical hypothesis test."
+      },
+      "attempts": 1
+    }
+  ]
+}
