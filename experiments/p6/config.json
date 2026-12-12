@@ -1,0 +1,16 @@
+{
+  "scenario_seed": 42,
+  "pairs_per_stratum": 24,
+  "local_max": 2,
+  "seeds": [42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61],
+  "budgets": [5,8,10,12],
+  "primary": {"mode": "A", "budget": 8, "metric": "root_recall"},
+  "modes": {
+    "A":    {"spread": 1.0, "slip": 0.00, "guess": 0.00},
+    "B05":  {"spread": 1.0, "slip": 0.05, "guess": 0.05},
+    "B10":  {"spread": 1.0, "slip": 0.10, "guess": 0.10},
+    "B15":  {"spread": 1.0, "slip": 0.15, "guess": 0.15},
+    "C50":  {"spread": 0.5, "slip": 0.05, "guess": 0.05},
+    "C75":  {"spread": 0.75, "slip": 0.05, "guess": 0.05}
+  }
+}
