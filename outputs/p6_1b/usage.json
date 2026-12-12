@@ -1,0 +1,22 @@
+{
+  "cached_tokens_reported": 62592,
+  "pairs": 435,
+  "reused": 51,
+  "new_pairs": 384,
+  "attempts": 390,
+  "generation_attempts": 384,
+  "model_checks": 6,
+  "attempt_states": {
+    "valid": 384
+  },
+  "versions": {
+    "GigaChat-4-708B-A41B:4.0.17.11": 384
+  },
+  "usage_received": 384,
+  "cost_rub": 0,
+  "mean_valid_sec": 4.937675363703723,
+  "median_valid_sec": 4.282923937542364,
+  "prompt_tokens": 23085,
+  "completion_tokens": 134335,
+  "total_tokens": 157420
+}

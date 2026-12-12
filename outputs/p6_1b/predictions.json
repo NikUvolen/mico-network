@@ -1,0 +1,5222 @@
+[
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-007",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Understanding the arithmetic mean materially facilitates grasping basic statistical anomaly detection methods such as z-score based detection, though anomaly detection can be introduced conceptually without it."
+    },
+    "cache_key": "7e82bce5fe34f69cfec1059b940987e112d402e458c8b757903ea5a57d4fc7f1",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-008",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Anomaly detection is a task solvable by many methods, and neural networks are a general model family; neither must be learned before the other."
+    },
+    "cache_key": "76613e5dbcb37189f1bceb07aaba0606d1c5ba5ae51c8dcef6946edf6ed3fb8c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-009",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Anomaly detection and association rule learning are distinct data mining tasks with no concrete learning dependency between them."
+    },
+    "cache_key": "b6ab7f329c29c301e38b71b65f282c418508917c36a2753b1d65c37930d7276d",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-011",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Introductory anomaly detection can be learned through distance-, density-, or isolation-based methods without Bayes' theorem, and Bayes' theorem itself does not depend on anomaly detection."
+    },
+    "cache_key": "cf07d74fa975adfc76eb110840d0a3921c05f2036239df5c3d6b28ce2acb18a1",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-012",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Anomaly detection is a task and Bayesian networks are a probabilistic model; neither must be learned before the other, though they can be combined in application."
+    },
+    "cache_key": "5db440ef698d1a8fc1e61424620027ca64bf74be96c2f563a139bda964316138",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-014",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Anomaly detection is a task and boosting is an ensemble method; neither must be learned to understand the other."
+    },
+    "cache_key": "b49dc8f09e134cc571082f1bea4c4777dee9a280f9ffcdaff69ba78a0a4c8c67",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-017",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.65,
+      "explanation": "Understanding mean and median as central tendency materially facilitates grasping statistical anomaly detection thresholds like z-scores, though many anomaly detection methods do not strictly require it."
+    },
+    "cache_key": "b80680dbf989c51cc9f83d19f13fb2ca748450aa32e74d3947b045045a8e271e",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-019",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Both are core data mining tasks that can be learned independently; clustering may be used for anomaly detection but is not a required prerequisite."
+    },
+    "cache_key": "b7566acc94595f43209a28da6eff393f9c91c557282be5c58eee1c911c9cb8d3",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-021",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Anomaly detection is a broad task solvable by many methods that do not require the probabilistic notion of conditional independence, and neither concept must be learned before the other."
+    },
+    "cache_key": "09c4a9a24dcd6f53e01711e989f6d29a8a7dd66a2969cf85e9c17f671b195fca",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-022",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Probabilistic anomaly detection scores deviations using conditional probabilities, so learning conditional probability materially facilitates understanding anomaly detection."
+    },
+    "cache_key": "303eaa8ffc2fe9abf832d91c7b1d03a59e375166f7a0c39ff9f9038513a1efec",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-023",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Conditional probability distributions underpin probabilistic anomaly detection models that flag low-probability or unexpected observations."
+    },
+    "cache_key": "77fbb57a88128e1b9fb92e12d0c992f0fa486c784feb325e53e2790fb7eaf2c1",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-024",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.6,
+      "explanation": "Confidence intervals may occasionally inform statistical thresholds, but anomaly detection does not concretely require them and neither concept builds on the other."
+    },
+    "cache_key": "17b5827bf464cf66118a27767f42ce027ddc307e54a37795a64b3b81342ed223",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-026",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Anomaly detection and correlation are distinct concepts without a concrete learning dependency in either direction."
+    },
+    "cache_key": "b33cd58fc75adf0ad973144051b800389e53db4ef5a56299ec4dbeeff2eb78c2",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-031",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.8,
+      "explanation": "Anomaly detection is a specialized task within the broader data mining field, so foundational data mining concepts materially facilitate understanding its methods and context."
+    },
+    "cache_key": "64638a04cd71fb849c0c47a43f81135a47620e9dcc8c1dcaff6ae46c53e4b59d",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-036",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Anomaly detection is a task that may use decision trees among many methods, but neither concept requires understanding the other to be learned."
+    },
+    "cache_key": "cd947f40397942ac439820d73e6c92b5ef6d40011d427a367b6d8d5bd6180e12",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-037",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Anomaly detection is a broad task that may use many methods, while decision tree learning is a specific algorithm with no concrete dependency between them."
+    },
+    "cache_key": "5b11151603ae2dbfb207a0f9cd250c82f02e8fe2c0010b95b111a28aadbafd98",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-046",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "F1 score is a general classification evaluation metric and anomaly detection is a task; neither must be learned before the other to understand the concept itself."
+    },
+    "cache_key": "c4b3eae2e5ba6871194759e425d797a47562343b6eda55b6d41b1774017fc144",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-066",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Understanding levels of measurement clarifies which data types and distance measures anomaly detection can meaningfully apply to."
+    },
+    "cache_key": "56b354234da1744c15237270e9c3d6e15d91cb53e22862066242848f356b6b15",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Anomaly detection spans many methods, most of which do not require the likelihood function, so no concrete learning dependency exists between the two concepts."
+    },
+    "cache_key": "f392986453cf94281cc5d29818a4b036b128fa0c6eab749b8be5f3954fce3202",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.85,
+      "explanation": "Machine learning provides foundational techniques and concepts often used to build and understand anomaly detection methods."
+    },
+    "cache_key": "ee83c93bc143a61a466a03fc619fba7603a1f02f1ea21ce415b9bfce4c52036e",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Anomaly detection is a broad task area and Naive Bayes is a specific probabilistic classifier; neither must be learned before the other."
+    },
+    "cache_key": "e98a9abdd27ae3afef408d8579f80cecc73e505253228a17b3887364d8bfbbfa",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Precision and recall are standard classification evaluation metrics that materially facilitate assessing anomaly detection systems, though anomaly detection itself can be introduced without them."
+    },
+    "cache_key": "35b7f9988d6883bdfa589a2057afc08df6128fc7d3c25eb34391190f9ea42fdf",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Anomaly detection is a task and random forest is one optional method for it, with no concrete learning dependency in either direction."
+    },
+    "cache_key": "19cbbfdcea5341eac358c06cdf5782faea3cf29b9ddda33d96bf2f73c7cd2061",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Anomaly detection encompasses many techniques not built on regression, and regression analysis does not depend on anomaly detection, so no concrete learning prerequisite exists."
+    },
+    "cache_key": "23ff5033f1f543eaab11e58e098e5747ed320d5a38c2ef8837077918d6c722da",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Understanding statistical samples materially supports grasping how anomaly detection uses data subsets and thresholds, though it is not strictly required."
+    },
+    "cache_key": "49440414aad528e50e646be8fd54b9b477b5b7deb11377114e85402fe4e3dc19",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Statistical classification introduces labeled decision boundaries and supervised learning concepts that many anomaly detection methods build upon or adapt."
+    },
+    "cache_key": "aea3f8d26b4fc62811c4af07adfddcc898f2e5048e70a15e9070eb799395fef4",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.65,
+      "explanation": "Statistical hypothesis testing underlies p-value and distribution-based anomaly detection methods, so learning it materially facilitates understanding anomaly detection, though it is not strictly required for all approaches."
+    },
+    "cache_key": "dd628cc85cc4e67cffbda7593011ea55b9248ae8cd7ed8a13c6d4e50533650e7",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Comprendre la notion de population statistique et de distribution de référence facilite la définition de ce qui est normal ou anormal en détection d'anomalies."
+    },
+    "cache_key": "3ee2562eaea5c3d19f919d8b9d3d17ca489d45d190af1befc0d00cdccd1cc137",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-005",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Type I and type II errors make the false positive/false negative trade-offs in anomaly detection easier to understand."
+    },
+    "cache_key": "8d56cdc8ff578167b5dfb185c0c3c18dcdbe7201309aa3467f90d40f623b3c48",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-008",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "The arithmetic mean is a basic descriptive statistic with no concrete learning dependency for understanding artificial neural network structure or training."
+    },
+    "cache_key": "c105e3c45d17cc8e1cd026f64f162756244dc1265f34b081aeb077ce28d58edc",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-009",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Association rule learning relies on support and confidence counts rather than the arithmetic mean, so neither concept is needed to learn the other."
+    },
+    "cache_key": "8c24b6710450d090a048c8260d65c150fef2b088f25f6f154729166bbc842018",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-011",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "The arithmetic mean summarizes central tendency, while Bayes' theorem concerns conditional probability; neither is needed to learn the other."
+    },
+    "cache_key": "d992c4c8cd0563ca346d177802c3ad09901ab5c2ad05468594a582da1a2cf7c8",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-012",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Arithmetic mean is a basic descriptive statistic with no concrete learning dependency on the probabilistic and graph-theoretic foundations of Bayesian networks."
+    },
+    "cache_key": "b26fdd590b73e33b085e51a12879316b601f0b6c9f8a9e07c442ff34ef3d7238",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-014",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Boosting builds on weighted ensembles and weak learners, not on the arithmetic mean as a distinct learning dependency."
+    },
+    "cache_key": "ab00b63837cfa82e5ac42568154ddbc1693189c69276aef525827e63c87c88b8",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-017",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Central tendency establece la idea de un valor típico que la media aritmética concreta y mide."
+    },
+    "cache_key": "a5f43792b48c3a84fa5a017e2fad730d3614c02363987a069369a006509deec9",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-019",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.75,
+      "explanation": "Understanding the arithmetic mean materially facilitates grasping centroid-based clustering algorithms such as k-means."
+    },
+    "cache_key": "c251aba34fb262312fcedf7997791f9010d4805ba28032545cc126ff608dfa61",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-021",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "The arithmetic mean is a basic descriptive statistic, while conditional independence is a probabilistic relation requiring conditional probability rather than averaging."
+    },
+    "cache_key": "56f03284a8f9e168956e8bc46b4f8a5977dd4ad60b75f34c82aeca873a110b1a",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-022",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "The arithmetic mean is a descriptive statistic requiring only summation and division, while conditional probability builds on probability fundamentals; neither concept concretely depends on the other for understanding."
+    },
+    "cache_key": "6e2e23ecb46f0d7e152e5f15f055733e71ca6f2c92db062aa22959c9aa45bedf",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-023",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "The arithmetic mean is a basic data summary, while a conditional probability distribution is defined from probability rules; neither concept must be learned before the other."
+    },
+    "cache_key": "0dadc553a0ad9ebe600100e595963bb781ce99015335a7da478d8edf5c7e585e",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-024",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Understanding the arithmetic mean is necessary to grasp the point estimate around which a confidence interval is constructed."
+    },
+    "cache_key": "e359e7b899abf3cc4ba94cb40a5db60de140f457c9686a05516a18ba90848aa4",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-026",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "Correlation is computed from deviations of values around their arithmetic means, so understanding the mean is needed to grasp dependence measures."
+    },
+    "cache_key": "457adc123a767358197db8835bc668c997031155ba7902db62b224c995554155",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-031",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "La media aritmética es un concepto estadístico básico que facilita entender medidas descriptivas y algoritmos sencillos de minería de datos, aunque no es un requisito estricto."
+    },
+    "cache_key": "88ab9415463bd1a50a06e35d7193fe98a18f1bc13c608f92ff16283352639a8f",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-036",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Decision trees rely on splitting criteria like impurity or entropy, not on the arithmetic mean as a conceptual building block."
+    },
+    "cache_key": "2f2b6c2dbe2dd1219a148c0b6d1a6e43ffcb27958b2229e17b4fd4b20ff94e3f",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-037",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Decision tree learning builds on impurity measures and recursive partitioning, not on the arithmetic mean as a conceptual prerequisite."
+    },
+    "cache_key": "421c31514d58379ee71ae9b522dce6395bf186eb10b336c6d86bb721c28e49a1",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-046",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "The arithmetic mean introduces the general idea of averaging that underlies contrasting it with the harmonic mean used to define the F1 score."
+    },
+    "cache_key": "faf9c23a65fdd050a10a2552b01361fd6afe2e88d2729f1e654d6cd58fcaecee",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-066",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.55,
+      "explanation": "Understanding levels of measurement materially clarifies when the arithmetic mean is an appropriate summary, though it is not needed to compute the mean itself."
+    },
+    "cache_key": "7d965e9f4b9af539f7af677fefa57e5eea940592226f7831bffd40192e5b5bbd",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "The arithmetic mean summarizes observed values, whereas the likelihood function quantifies probability of data given parameters; understanding one does not concretely require the other."
+    },
+    "cache_key": "f0e022aa4119ec374cfff8077949686531ac822c81657c21d57e09ef1b213071",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "The arithmetic mean underpins basic data summaries and loss measures like mean squared error that recur in machine learning, though it is not strictly required to grasp the field broadly."
+    },
+    "cache_key": "d40f5f40b8adf21d90cae3924eeac53b2a83767641bddd9f6c3998eb22acf1cc",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Naive Bayes classifier depends on probability, conditional probability, and Bayes' rule, not on the arithmetic mean as a concrete learning step."
+    },
+    "cache_key": "596358b659a50f1dceefcd6e3d6d4c87c89a5905d56631a9e682e1f439f9bd93",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Precision and recall are defined as ratios of true positives to retrieved or relevant items, not as averages, so the arithmetic mean is not concretely needed to learn them."
+    },
+    "cache_key": "e104954916d1db4326cd6a5dbcb74dc105b777946a91287c283041718440f974",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.72,
+      "explanation": "Random forests rest on decision trees and ensemble voting, and while regression variants average tree outputs, the arithmetic mean is not a concrete conceptual prerequisite for understanding the algorithm."
+    },
+    "cache_key": "f8f168f3a4ca9980ab8599a4e69cc25202022570826f671eb63d91d83ccbf622",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "Regression analysis builds on averages, since least-squares fitting and residuals are defined relative to the arithmetic mean."
+    },
+    "cache_key": "0d9c5f56e52607bcbfdc9e5e622a0f322465b00484db1b6dd969ab9e24731b56",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "The arithmetic mean is a basic mathematical operation on any set of numbers, and a sample is a subset of a population; neither concept is necessary to understand the other."
+    },
+    "cache_key": "103a57e6f136846581515b8512c0ee83762f8c2314f3b27c1443ce9ddc4d5bcf",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "The arithmetic mean underpins class-summary statistics used by some classifiers, so knowing it materially aids understanding though classification can be introduced without it."
+    },
+    "cache_key": "9da27c0e5344ce85137d0b7213207783fc77a16aa2347bc4f09522fbe237d33b",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "The arithmetic mean provides the foundational sample statistic around which null hypotheses and test statistics are constructed."
+    },
+    "cache_key": "3e1180d80ba47202a2f3144ae581262aff6f59fcc7ac20021e337034f230def1",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "The arithmetic mean is a general mathematical operation on numbers, while a statistical population is a set of entities; neither must be learned before the other."
+    },
+    "cache_key": "344c6c0f755d672d76dea8ec1cca9451239df0f43f0bd82e679021dd57179323",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-007",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "The arithmetic mean is a descriptive summary measure, while Type I and Type II errors arise from hypothesis-testing decision rules; neither must be learned before the other."
+    },
+    "cache_key": "8e9b5e2da6309e6c2e26ce27f1b91a58fbdc348e48413d32e370ce1be3ba34ac",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-009",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Artificial neural networks and association rule learning are independent techniques with no required learning order."
+    },
+    "cache_key": "d3daefbb976e2ac366784c145cf70020a28cc7491dd3f950bfe999034b38be71",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-011",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Neural networks and Bayes' theorem are distinct topics with no concrete learning dependency; neither is needed to understand the other at an introductory level."
+    },
+    "cache_key": "c9147de9855d9df662cdb495c722f5e417706e3f921f0e73796756cbe7506800",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-012",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Neural and Bayesian networks are distinct model families with no concrete learning dependency between them."
+    },
+    "cache_key": "92da4d5e0165c726a0a05fa5d0feb6f19b564d1b195d9aa744896b1db9df2f7c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-014",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Neural networks and boosting are distinct model families with no concrete learning dependency; boosting typically builds on decision trees or generic weak learners, not on neural networks."
+    },
+    "cache_key": "a00a61c24888cca55dffb9112b10d67f9fc87919aec98c81ed4b1766d8700df4",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-017",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.85,
+      "explanation": "Grasping basic descriptive statistics such as the mean and median builds the foundational data literacy necessary to understand data preprocessing and error metrics before tackling complex predictive models like neural networks."
+    },
+    "cache_key": "f2e4f68f87e7235504fd00a0164b3eca6c9ad21e8bd932578ecbb48705ac8cfd",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-019",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Neural networks and cluster analysis are distinct techniques with no concrete learning dependency; neither must be understood first."
+    },
+    "cache_key": "a2fc3d029f1b2402d61d6d272c38fbd5afd85a15a57456570d1721c955d2c89b",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-021",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Neural networks learn weights from data without requiring conditional independence, and conditional independence is a probabilistic concept that does not depend on neural network architecture."
+    },
+    "cache_key": "521724a567cc7d21954e8f7d26698061e6c6c4a146c960ea9ebc8e94bae922a4",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-022",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Neural networks can be understood through linear algebra and activation functions without requiring conditional probability, and neither concept structurally depends on the other for learning."
+    },
+    "cache_key": "70edacd33af2f5d3b7145887e7c75d79b5b97dc7b28eb8b33d89d4fefadf6b7e",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-023",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Neural networks are computational models learnable without probability theory, and conditional distributions are basic probability concepts independent of network architectures."
+    },
+    "cache_key": "ad5a908a5e0a4bf0e86847c77650c7073036779de04a3fecb0a1b1c1339139f5",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-024",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Neural networks and confidence intervals belong to distinct conceptual tracks with no concrete learning dependency between them."
+    },
+    "cache_key": "a39ad7b0d1103610b1664c8a908db1c9f66882a08b953e47f4f6857a822608ca",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-026",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Correlation and dependence is a basic statistical measure, while artificial neural networks are model architectures; neither must be learned before the other to be understood."
+    },
+    "cache_key": "cd23a8f41c8905d2ec265b53b97febd7f0b222c571baf9ea9507a89302e738c4",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-031",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Data mining introduces the core tasks and process context that make the role of artificial neural networks as a technique meaningful."
+    },
+    "cache_key": "57d337359146e98633eb497af46f14765083eaded6ce7c71a5a8dcb7c9ff667c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-036",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Neither the recursive threshold partitioning of a decision tree nor the weighted nonlinear activation layers of an artificial neural network require understanding the other's internal mechanics."
+    },
+    "cache_key": "6e2815c6bd29ab711e50522f69d4967a45591983adc95ffaea7209aa9baa86f1",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-037",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Neural networks and decision trees are parallel model families; neither must be learned to understand the other."
+    },
+    "cache_key": "9accffccab6e33e89c4ab28e7f2cb1ee985135127e83b5a44537a786a9e92862",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-046",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "F1 score is a general classification evaluation metric that can be understood independently of artificial neural networks, and neither concept requires the other to be learned first."
+    },
+    "cache_key": "02ee7f597a5230962b0fe9709c683db6a5eea4cbc934039e780595aa4f5ace2c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-066",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Artificial neural networks and levels of measurement belong to separate conceptual domains with no concrete learning dependency between them."
+    },
+    "cache_key": "467c5518aec35509897c7bba9df09a1930201635ea97357be1312da9444aab70",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Neural networks can be understood and trained without the likelihood function, and likelihood estimation does not require neural network concepts."
+    },
+    "cache_key": "5922f75485d8ba3129a5a2bacc042cccd6169abcd33373cfa31c7d39ff99af11",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Artificial neural networks are a specific class of models operating within the broader machine learning paradigm, so understanding foundational concepts like training data and generalization is necessary to grasp why networks adjust their weights."
+    },
+    "cache_key": "e7b5e913c8f5e0f0ff0b6b6981bb53b8c528bbc00e947dff29de5a6ca25b25fb",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Neural networks and Naive Bayes are independent model families with no concrete learning dependency between them."
+    },
+    "cache_key": "cda787e3d6d1381bc78c028aee6e3dce9ef519e6d5bc9788c4bf91f3fa1b9b62",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Neural networks are a model family while precision and recall are evaluation metrics; neither must be learned before the other."
+    },
+    "cache_key": "47f7e5be7dd5da0d9a0cdb3e2f401dff275cd7d66df1100b8b27674e34d5b11c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Artificial neural networks depend on gradient-based optimization and activation functions while random forests build upon decision trees and bagging, making them parallel supervised learning methods without a concrete learning dependency."
+    },
+    "cache_key": "81109f2f76494961a3baf9e128ff976dc71695a5d49e35920a676340ecc70d42",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.85,
+      "explanation": "Regression analysis introduces weighted linear models and error minimization, which a neural neuron extends with activations and layers."
+    },
+    "cache_key": "8e9d290413e978ef4c456156b45c14fd89299e8a74020670c1cf34ceaac8f2e6",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Understanding what a statistical sample is materially facilitates grasping how neural networks are trained and evaluated on data."
+    },
+    "cache_key": "6f6e22d28470e348091c63a7f0389e2434a9fd16520df37c2f2e6575e65c947c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Statistical classification introduces supervised learning and decision boundaries that materially facilitate understanding neural networks as predictive models."
+    },
+    "cache_key": "d718e11b8d28e5f80244ec3ad1b8d69331132d86239a09340fd0c4e2db9dca7f",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Neural networks are learned as function approximators from data, while hypothesis testing is a separate inferential procedure; neither must be understood first to grasp the other."
+    },
+    "cache_key": "58f7f84efde217798b589e7faf3108bb05db216c8e1eed4e6a849a1d02570fe5",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Neural networks and statistical populations belong to distinct conceptual hierarchies with no concrete learning dependency between them."
+    },
+    "cache_key": "066a17b00084588fd84dd6377984d576667e6fcf9d8eca1834015e50e0609343",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-008",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Neural networks and type I/II errors belong to separate foundational topics with no concrete learning dependency between them."
+    },
+    "cache_key": "5c6847becbb9b1f86c8d4f459f8fb33c16001b409f2e7c5035654306da63d4b2",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-011",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Association rule learning relies on support and confidence frequencies, not on the conditional-probability inversion that Bayes' theorem provides, so neither is a concrete learning prerequisite for the other."
+    },
+    "cache_key": "f8cb1e3c20ea0684a47a9cd1db0bbd029ea68cba2ed4dc5dbdfe07ffde7435b1",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-012",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Association rule learning discovers item co-occurrence rules from transaction data, while Bayesian networks encode conditional dependencies as probabilistic graphical models; neither is needed to learn the other."
+    },
+    "cache_key": "7a74417e89f29f0194a0bf7fb4088ce7aa9aa4f2bc375b0374f0b082937e44d1",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-014",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Association rule learning and boosting are distinct techniques with no concrete conceptual dependency; neither must be learned before the other."
+    },
+    "cache_key": "30b0045b6124e8c3266ff384a32e17753f07f12d5de7eb0a04578356417a9f1a",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-017",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Association rule learning relies on support and confidence metrics rather than measures of central tendency, and neither concept must be understood before the other."
+    },
+    "cache_key": "4e29319e21c43022e4aac218531d6b4240a0fa339748d4d8de2f26709ce0615e",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-019",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Association rule learning and cluster analysis are parallel unsupervised data mining techniques that operate on distinct mathematical principles without a direct conceptual dependency."
+    },
+    "cache_key": "02a931d38bdf87e5a1269ec326be7f5c88bac6e80eb732ba82137f035b0ed500",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-021",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Association rule learning relies on basic support and confidence measures, while conditional independence is a distinct probabilistic concept; neither must be learned before the other."
+    },
+    "cache_key": "c3c7e2469b450b6c644b4d3a4cbafe9234dcc7481fcb16259c3f22f9ceb526d9",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-022",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "Association rule learning metrics like confidence and lift are defined using conditional probability, so conditional probability must be understood first."
+    },
+    "cache_key": "196db7eef14ce3d055c74fc3bb369d6f54a8512bdbb7afb4abbb00a150496692",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-023",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.85,
+      "explanation": "Association rule learning metrics like confidence and lift are defined using conditional probabilities, so understanding conditional probability distributions is needed to grasp rule evaluation."
+    },
+    "cache_key": "de9abc1585596b30006bb47ca915f51e925afc468dac1cb4072db74a19dfefcb",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-024",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Association rule learning uses rule support and confidence as measures, but neither it nor confidence intervals requires the other to be learned first."
+    },
+    "cache_key": "2c07ebc82715d566e3ce506c08926615fe98071eac7ff834808e3d2cc6048c97",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-026",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.8,
+      "explanation": "Grasping correlation and statistical dependence materially aids interpreting association rule interestingness measures such as lift beyond raw support-confidence."
+    },
+    "cache_key": "2249c6908ecc3bb299ad963572288b9ee89d459bb4949437c96714c090bacedc",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-031",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.9,
+      "explanation": "Association rule learning is a technique within the broader data mining field, so understanding what data mining encompasses materially facilitates learning this specific method."
+    },
+    "cache_key": "6b087c8da72bb7e234305355faa00a36b8f760e183a34b7fb7b135b0635dfc48",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-036",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Association rule learning and decision trees are independent techniques with no concrete learning dependency; neither is needed to understand the other."
+    },
+    "cache_key": "b2538d09db3a829482a1470294596de408dfebbdeb811dcab33545ca6acd6daa",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-037",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Association rule learning and decision tree learning are separate techniques with no concrete conceptual dependency requiring one to be learned before the other."
+    },
+    "cache_key": "84dc1cd47cd9d03bd190bba94b75e449f52107ee2d424bd0b9aed113138f3313",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-046",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Association rule learning relies on support and confidence metrics, while F1 score derives from precision and recall in classification, with no concrete learning dependency between them."
+    },
+    "cache_key": "48a3984a2d62326dd2e9159bb1b27cce3409947557b8d248356d700437900dc6",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-066",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Understanding levels of measurement helps identify when association rule learning is appropriate, as it typically requires nominal or binary data."
+    },
+    "cache_key": "e81b545a445875780f6967a61c7c01dcf414d30116b0ab1896e0afb53e42348d",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Association rule learning uses support and confidence metrics without requiring the likelihood function, and the likelihood function is a general statistical concept independent of association rules."
+    },
+    "cache_key": "214a1968d472e101056fb15a4432e08518744a2e196092327356754bef47cf1c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Association rule learning is a specific technique that can be taught directly with basic probability, without requiring a general machine learning course first, and machine learning does not depend on this single technique."
+    },
+    "cache_key": "34887352c3f8e242745b60b90cbeb8476049389a559015746cbe712e946d3a7d",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Association rule learning and Naive Bayes classification are independent techniques with no concrete learning dependency between them."
+    },
+    "cache_key": "2f6e0949c813bea56175bf024b6f95f4329d3e784e9f6348beeffcb7b0c97cf3",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Association rule learning introduces its own measures (support, confidence, lift), while precision and recall are general evaluation metrics that can be understood independently and are not required to learn the technique."
+    },
+    "cache_key": "31ad42089df09a5fbc9f9ef2fc9ebcf4fac760647a284b26dc775d7bb02a358c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Association rule learning discovers item-set rules while random forests build ensembles of decision trees, and neither concept is needed to understand the other."
+    },
+    "cache_key": "27a2db8c673ab57f05667a2edda014090a8fd7ae5d8abeb8d45f5e8988c8b09c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Association rule learning relies on set-based support and confidence metrics, while regression analysis relies on statistical modeling of continuous outcomes, so neither is needed to understand the other."
+    },
+    "cache_key": "02f36d48a765196eb80a81861652863b80794774cb098fe62530fff279ce004b",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Association rule learning operates on transaction data without requiring sampling theory, and sampling is a basic statistical concept independent of rule-mining algorithms."
+    },
+    "cache_key": "633619a2f0a7c6bb256da2919f3b44d5ccd9106c9c22c36c09393007592b4ec7",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Association rule learning discovers unsupervised co-occurrence patterns while statistical classification builds supervised decision models, and neither is needed to learn the other."
+    },
+    "cache_key": "8c176b7f4d0a20c6792e903f736c8adc087c36943a68b6703ff3a74f07c27838",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Association rule learning and statistical hypothesis testing are distinct methods with no concrete learning dependency between them."
+    },
+    "cache_key": "6366a2f7226957c0656c954f9335d9d32889a37f816c4c067c6673c44b35a9e4",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Grasping the statistical population underlying a transaction dataset helps interpret support, confidence, and lift, though association rule learning can be followed algorithmically without it."
+    },
+    "cache_key": "7a08ddf66170c8febe1def82630474826f4096fcd9353aff0b0f5d4daa6597c9",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-009",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Association rule learning relies on support and confidence metrics, while type I and type II errors belong to hypothesis testing, with no concrete learning dependency between them."
+    },
+    "cache_key": "2a991dfc7b79964f31e5352f849a16788d3524c8615da888156dc80230a83ab6",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-012",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Bayes' theorem provides the foundational probability rule that Bayesian networks use to compute conditional dependencies."
+    },
+    "cache_key": "bc86494995a98ef4377f4e65f3a57e613a9f8e53330189a39962f3f8f7e98307",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-014",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Boosting builds ensembles by iterative reweighting of weak learners and does not depend on Bayes' theorem for its core formulation or understanding."
+    },
+    "cache_key": "c24ebbaa84059a849ae521252ce089f9aca1ea9dbf85d457171d3a75b59a8144",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-017",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Conditional probability updating and descriptive summary metrics represent distinct foundational branches without a conceptual learning dependency."
+    },
+    "cache_key": "f3a7cb55e77b372d5a38a56012e010f93e6514be085656ade96f7c16a2451b02",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-019",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Bayesian inference fundamentally supports probabilistic classification whereas clustering operates on distance-based similarity measures without requiring conditional probability."
+    },
+    "cache_key": "b34906bbf77e0a58f3504485d2862fd0917fb8474950c1f05ca050cacdb1363f",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-021",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Bayes' theorem and conditional independence are distinct probability concepts; neither is required to learn the other."
+    },
+    "cache_key": "68d6778b424d8a56a5576ab689d42dbd76d11f57fabb80c1e0a40d2e0d8ea923",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-022",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Bayes' theorem is derived directly from the definition of conditional probability, so conditional probability must be understood first."
+    },
+    "cache_key": "35f6345460f9b0d80ea45b1f928738cfad99102a914704e3b51c57db32bb6671",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-023",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Bayes' theorem manipulates conditional probabilities, so conditional probability distributions must be understood first."
+    },
+    "cache_key": "d576724ae5342b5ac5f5f5a6193fb2ae8d01f0870b9c430993bc6298649bd9f4",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-024",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Bayes' theorem concerns conditional probability while confidence intervals derive from sampling distributions; neither is needed to learn the other."
+    },
+    "cache_key": "f6da8294ca9466aaedd3e49a08def54bb80170cb3a1f7b7106c529855586c9ff",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-026",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Bayes' theorem concerns conditional probability inversion, while correlation and dependence rest on covariance and joint distributions without requiring Bayesian updating."
+    },
+    "cache_key": "73eed5c32b389ea84d7fc69503135a6b6b1b3780447f12169abf6d73c3ae58a3",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-031",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Bayes' theorem is a specific probabilistic tool applied within some data mining techniques but is not required to grasp the broader concepts of data mining."
+    },
+    "cache_key": "bcdee25432488c4369049b81d3883bc15035f407c10d17ccf1c9eb9e348920fe",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-036",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Bayes' theorem underpins probabilistic classifiers while decision trees rely on impurity-based splitting criteria, with no concrete learning dependency between them."
+    },
+    "cache_key": "fcca18c4d1bb439ee452408b22fe8b11cbb2b3c5d9307729f86e07296671d7a1",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-037",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Decision tree learning relies on impurity measures like entropy or Gini, not on Bayes' theorem, and neither concept requires the other to be understood first."
+    },
+    "cache_key": "92debc1009dbe1844a299d7e4f1716e6b77dd1e9329bfc679b4419d20c764bcb",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-046",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "F1 score derives from precision and recall on confusion matrices, with no concrete dependency on Bayes' theorem."
+    },
+    "cache_key": "f2d9875cdaf4723e290b11b4478adb631e718ee328eaa5b4bf9234d9d048b0be",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-066",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Bayes' theorem concerns conditional probability while level of measurement classifies data types, and neither is needed to understand the other."
+    },
+    "cache_key": "98ff1814c2dbb50a7f08704f7c3811f1f514a73e3867608b3186a7ed088f7566",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.65,
+      "explanation": "Bayes' theorem can be understood from basic conditional probability alone, while the likelihood function is defined independently of it."
+    },
+    "cache_key": "4cf0b37da7528f27807e0c2325d8c37a87355da6297a6b1bfc71c8449c10a3e9",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Bayes' theorem materially facilitates understanding probabilistic models and inference within machine learning, though it is not strictly required to begin studying the field."
+    },
+    "cache_key": "c1f27c9b9e113904fe4ec5021c0c5f6c51189e63667f4a03a75bbbd7ad01e70f",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.98,
+      "explanation": "Bayes' theorem provides the probabilistic foundation on which the Naive Bayes classifier is built."
+    },
+    "cache_key": "a9191c44defdf15ee9887286af934fdd70d5ef4a9deb1b0442ac23096f85c306",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Precision and recall are defined from confusion-matrix counts, while Bayes' theorem concerns conditional probability; neither is needed to learn the other."
+    },
+    "cache_key": "09ff9e5a22ab1f04c2e3d27a0513a6831889cd95318f396f1b5d2577c0367193",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Bayes' theorem governs conditional probability updating whereas random forests are built upon decision tree partitioning, bootstrapping, and ensemble aggregation without requiring Bayesian inference."
+    },
+    "cache_key": "e280a25e5c22acf55b671e41f6919c03f1350813a6362206164c441ac5b76139",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Bayes' theorem and regression analysis are largely independent topics; neither is needed to learn the other in an introductory sequence."
+    },
+    "cache_key": "6a6491ff5b4acb96ba22d60d7ff1f5b9aab1a67930d6e896f8a4dcab0cd64f4f",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Bayes' theorem concerns conditional probability while a sample is a basic data-collection concept, and neither is needed to understand the other."
+    },
+    "cache_key": "1a01175c2c5ae7142c87dd03e08a317e46c9ec8d1f7aaff749eac3fd9751874f",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Bayes' theorem materially facilitates understanding probabilistic classifiers within statistical classification, though classification can be learned through non-probabilistic methods."
+    },
+    "cache_key": "0c6978f58cbfcabbfba8608afdf97005f959d915976c81bebd1bab75bc0a0181",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Statistical hypothesis testing is typically taught with frequentist concepts and does not require Bayes' theorem as a concrete learning prerequisite."
+    },
+    "cache_key": "69183c3fcc89608d38fd5efc3ddfe50f62d5b9636f387a44a04d63126fcaf7da",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Bayes' theorem concerns conditional probability updating, while a statistical population is a basic sampling frame with no concrete learning dependency between them."
+    },
+    "cache_key": "4f5cb85b7ffc6b4f8a5ba97ebe1e22e36396470807bec849b9fb293be9b2ce44",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-011",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Type I and II errors are defined directly through hypothesis testing and conditional probabilities, and Bayes' theorem is neither required nor a concrete stepping stone for grasping them."
+    },
+    "cache_key": "a972a1cffaacac686dac0220f994ff518e5cf0080b19b646fccecf16d99141ae",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-014",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Bayesian networks are probabilistic graphical models and boosting is an ensemble method; neither must be learned to understand the other."
+    },
+    "cache_key": "211fa5ec8669902da2ab585caa0d5eaf5b7e680d377d3551ecf711826202ef97",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-017",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Central tendency summarizes data location while Bayesian networks require probability and conditional independence, so neither is a concrete prerequisite for the other."
+    },
+    "cache_key": "9fe56f4fc54876544b9bfa4c489605d4ca0017dcfdac3ea0a67b5c85dbdcebb1",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-019",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Bayesian networks model probabilistic dependencies while cluster analysis groups unlabeled data, and neither is needed to learn the other."
+    },
+    "cache_key": "3ba596283a6a541e072fc1a8f6b51ae11037060740432f94f45816814cb7fb3a",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-021",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Conditional independence is the foundational concept that Bayesian networks encode and exploit through their graph structure and Markov assumptions."
+    },
+    "cache_key": "d2c5002d1072a71e9a13572c35453838d29ee79fa192c3affad0bf048603272f",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-022",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.98,
+      "explanation": "Understanding conditional probability is necessary to define and reason with the conditional probability tables that parameterize a Bayesian network."
+    },
+    "cache_key": "e0a55fa98ceb1bf0cbcac6f90d9e8faca3dda803b3e55852eb2a56fbcc13e244",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-023",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Un bayesian network è parametrizzato da distribuzioni di probabilità condizionata, quindi occorre comprendere queste ultime prima di costruire e interpretare la rete."
+    },
+    "cache_key": "71ba1eeb6a586866605646587c5327f7a5f4fffc4a637266eed404b6e6519416",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-024",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Bayesian networks are probabilistic graphical models while confidence intervals are frequentist estimation tools; neither must be learned before the other."
+    },
+    "cache_key": "a91c01df43635e0d8ca75cde5f5b453b1b658950eb7695f8a6c19163aeaabeb0",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-026",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.85,
+      "explanation": "Grundkonzepte von Abhängigkeit und Unabhängigkeit zwischen Variablen erleichtern das Verständnis der bedingten Abhängigkeitsstrukturen in Bayes'schen Netzen."
+    },
+    "cache_key": "4306b03e48ea032100182331efc1c32f938cc06f04bc258704d7e8364bc402d0",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-031",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Bayesian networks are one technique among many in data mining, and neither the broad field nor the specific model is a concrete learning prerequisite for the other."
+    },
+    "cache_key": "6f8f5f5c3484cbea224e2a4f416246dc90d44debf057a031afa3325ab9fef758",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-036",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Bayesian networks and decision trees are alternative probabilistic and symbolic models with no concrete learning dependency between them."
+    },
+    "cache_key": "5d528475f46c61ca158c1b23547b052f59aea72cd7b219b103c3e8b7833c7edc",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-037",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Bayesian networks and decision tree learning are alternative classification methods with no concrete learning dependency between them."
+    },
+    "cache_key": "cf60f974f70d0b1e2e1abcd25a8a67f6c4b4b1cde3bd9ad6c2b004a925de2e46",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-046",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Bayesian networks are probabilistic graphical models while F1 score is a simple classification metric derived from precision and recall, with no concrete learning dependency between them."
+    },
+    "cache_key": "12ab4cbbd7a12f57ab24b57da1c832b8a6c674cfeb0ca0e5cb0f703b137fb4fc",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-066",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Bayesian networks depend on probability and conditional independence, not on the classification of measurement scales."
+    },
+    "cache_key": "33f384d8331146cb215a17ee76756d3206afc92844c77bbe8749c931365096e5",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "The likelihood function is used when estimating conditional probability tables in a Bayesian network."
+    },
+    "cache_key": "dc8b4688d949103feba6401ec83611c4b4fa567916de4196ceec4ef5b6442a5d",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Bayesian networks are a specific probabilistic model within the broad umbrella of machine learning, but the general field is not a concrete learning prerequisite for the technique."
+    },
+    "cache_key": "5c49db2b9c4994f9497fa324188b394c4467400a2d298fc5da628be9618a6541",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Naive Bayes is a simple special case that can be learned independently of general Bayesian networks, so neither concept requires the other as a prerequisite."
+    },
+    "cache_key": "92dbde1d7fe64ef63795fcc0c40c8b4e22164c2ce202d47e95edc1542c6fe790",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Bayesian networks are probabilistic graphical models while precision and recall are classification evaluation metrics with no concrete learning dependency between them."
+    },
+    "cache_key": "d8b0f7f178e846d5a5026c436d0c4fdbd15055e30670ef504eed083385be3034",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Bayesian networks and random forests rest on distinct probabilistic and tree-ensemble foundations with no concrete learning dependency between them."
+    },
+    "cache_key": "b8fecdd4d48822ae0b7e9c1528ab7061986db375459c2c29b4efff04422e2b04",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Bayesian networks and regression analysis are distinct modeling tools with no concrete learning dependency between them."
+    },
+    "cache_key": "32857da8b94afbebb76313e8b82b8f0b9cf378d16ae15b5707f6b838b6176d90",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Bayesian networks are probabilistic graphical models while a statistical sample is a basic data concept; neither must be learned before the other to be understood."
+    },
+    "cache_key": "de6fbbde54a296a56e78b24e990d142ad138cb6e124230d282feb2ff387be65d",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Statistical classification is a broad task solvable by many methods, and Bayesian networks are one optional model among them, so neither must be learned before the other."
+    },
+    "cache_key": "cf265ac317adde185a0070ead1b4a57b033a12f100a35c89dc62027f3dc0ac8c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Bayesian networks and statistical hypothesis testing are distinct topics with no concrete learning dependency; neither is needed to understand the other."
+    },
+    "cache_key": "a7d1a4caea497ce8b011418068262157387d205cb059d8c9e2aebe4c62041566",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Bayesian networks build on probability and graph theory, while statistical population is an elementary statistics concept with no concrete learning dependency between them."
+    },
+    "cache_key": "5d72d885e5cb6871d0ae2c56317b9277f5374b10868d33390eb2d5629e1756f1",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-012",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Bayesian networks are probabilistic graphical models while type I/II errors belong to hypothesis testing, with no concrete learning dependency between them."
+    },
+    "cache_key": "0c1b4f99d7815638fdc246e1c6920201512814cb4052692a8afedbbf9b599fd3",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-017",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Boosting relies on ensemble and optimization concepts, while central tendency is a basic descriptive statistic with no concrete learning dependency between them."
+    },
+    "cache_key": "219dc0e3ebbb4303975d966f09e283679f79d5208ef64c0117379e6550832add",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-019",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Boosting is a supervised ensemble method while cluster analysis is an unsupervised grouping task, and neither is needed to understand the other."
+    },
+    "cache_key": "a646f0e600136e637089c30308f112d141da563f7e347fdbe9f51251f46665d0",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-021",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Boosting builds ensembles by sequentially reweighting weak learners, while conditional independence is a probabilistic concept neither required to understand nor illuminated by boosting."
+    },
+    "cache_key": "e3f55ff56d4bbe10f285657730c0f17b6ae0e8f9f8e10652cedab4dcb5ef6db7",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-022",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Boosting builds ensembles via reweighting and gradients without requiring conditional probability as a concrete learning dependency."
+    },
+    "cache_key": "f36e66f4fc7e1740799a04d1c302127fde37345bd92d19c8df10a8c956431ac0",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-023",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Conditional probability is a foundational statistics concept that materially facilitates understanding the weighting and confidence estimates in boosting, though boosting can be introduced without it."
+    },
+    "cache_key": "6349587f6d818e21adbe07c14af6f940f659f943e4475e8c090b4307a75c8e26",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-024",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Boosting is an ensemble learning technique while confidence intervals are a basic statistical inference tool; neither is needed to understand the other."
+    },
+    "cache_key": "a3d31c7a15f6add596407bdeb836f2f825d89b502bdf998f3a8078a40972d3e4",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-026",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Boosting builds ensembles via sequential weighted learners and gradients, while correlation measures linear association between variables; neither concept must be understood before the other."
+    },
+    "cache_key": "6cab59bc48c37ad48d717ae5e8e02c959ad864caaeb467383cf5b1cbd6dfd766",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-031",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Boosting is a specific machine learning technique that can be learned directly without first studying the broad field of data mining."
+    },
+    "cache_key": "8adccc965aef04a25fdcd86a637d1dbe22bfb1c26c125605374bc5705aac5c4e",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-036",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Boosting combines weak learners, and decision trees are the typical base learner whose structure makes the boosting intuition concrete."
+    },
+    "cache_key": "45e6454ba8450342f6c57278758e8e3fb1940dd5a176b48e29e36d59db2fb3b5",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-037",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Boosting iteratively combines weak learners, frequently decision trees, so knowing how trees are built materially aids understanding what boosting improves."
+    },
+    "cache_key": "1198092730b7c2940cd67eae3a8d2c83e21ea4d7b04c86d4236fff262d859d89",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-046",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "F1 score is a general classification evaluation metric independent of boosting, and boosting can be understood without prior knowledge of F1."
+    },
+    "cache_key": "7270b00ba4fa7fe47cd2e2313d02d7d148aafc4f531dff0b5d44b3a567ff21c7",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-066",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Boosting is an ensemble learning method while level of measurement is a foundational statistics concept; neither is needed to understand the other."
+    },
+    "cache_key": "18f98a337dc3089d5a2e40916f8480b7e5aa2f767f42208d606aa2c3f2922be4",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Boosting is an ensemble optimization method whose understanding does not concretely depend on the likelihood function, nor does boosting serve as a prerequisite for grasping likelihood."
+    },
+    "cache_key": "6ed4a6ebacd7d6922b9e8c7e2ae7fb4fd9e369b288953189b4da3e9299ba69f6",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.98,
+      "explanation": "Boosting is a specific ensemble technique within machine learning, so general machine learning concepts must be learned first."
+    },
+    "cache_key": "12713ae85ec2582ee4e5de3f804cd032915657634dde2bfcf7febd23a1d524ee",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Boosting is an ensemble method that may use any base learner, while Naive Bayes is a specific probabilistic classifier; neither is needed to understand the other."
+    },
+    "cache_key": "52c4e58f8afd916e91e505bd23cbf10bcda374b9a440d8dabf87a501f13f68f2",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Boosting is an ensemble training method while precision and recall are classification evaluation metrics; neither must be learned to understand the other."
+    },
+    "cache_key": "359c7a763ff9066f54abe09edfdcecf46a824f9e66db790eb7c465187394d7b7",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Boosting and random forests are parallel ensemble techniques built on decision trees; neither is needed to understand the other."
+    },
+    "cache_key": "638e5d23139eb0d7d801d4b1f5403f5f4febaabfa79513c9143cd3e14d082427",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.6,
+      "explanation": "Boosting can be learned through classification-focused examples like AdaBoost without requiring regression analysis concepts."
+    },
+    "cache_key": "f5bbbe919881cd3dfc87e94bb37efccb39e8eaf44fdafa8eae91850bdfc5b7f1",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.85,
+      "explanation": "Boosting trains weak learners on weighted training samples, so the statistical notion of a sample must be understood before grasping how boosting reweights and combines observations."
+    },
+    "cache_key": "0a5b5142ef5e37824db95e9675727752f26de3b93fa65b85e36797cb2ce6e17c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.92,
+      "explanation": "Boosting is an ensemble technique that builds on foundational statistical classification concepts like labels, features, and error rates."
+    },
+    "cache_key": "0df4b6123aebe59e817d7eb5a66e7625cc0ae140453a1e4173ba664f736f2f36",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Boosting builds ensembles of weak learners while hypothesis testing evaluates statistical claims, and neither concept must be understood before the other."
+    },
+    "cache_key": "10f42c68f2cb98266f017081b51054aa1f0e8f0013b275a0b9c09b26cd71fc14",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Boosting se explica con algoritmos de aprendizaje y datos de entrenamiento, mientras que población estadística es un concepto básico de estadística sin el cual no depende la comprensión del boosting."
+    },
+    "cache_key": "95a8767e746fe4d19feabe03041cdeac700bbea5b30f45e62b676ff6ac22e8de",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-014",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Boosting builds ensembles from weighted training errors, while type I/II errors belong to hypothesis testing; neither concept must be learned to understand the other."
+    },
+    "cache_key": "4c154e4983b81c1dbc0d20cac630d68b76b1a44c50eb4be3f79c610324abc0c7",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-019",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Central tendency introduces the mean, which underpins centroid-based clustering such as k-means."
+    },
+    "cache_key": "707dcd4e0aae12fb3b39c772427ae310b70383d2c912fd4269ef35712fd344c3",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-021",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Central tendency summarizes typical values of data, while conditional independence concerns probabilistic relationships; neither is needed to understand the other."
+    },
+    "cache_key": "b1231136fbb3bcf4e044fed61cbb863e4663780404b62716ade2cee78a85f1b9",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-022",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Central tendency summarizes data distributions while conditional probability concerns probability ratios; neither is needed to understand the other."
+    },
+    "cache_key": "219edccbfb1ddb87a59ba65181b85ac6e645ca2262e6d0751bed31ff8226ea51",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-023",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Central tendency describes typical data values, while conditional probability distribution describes probability under given conditions; neither must be learned before the other."
+    },
+    "cache_key": "ae75045a34dc1d6468057e1abcb41145e2aeedf3802f0b0801f54ec4952a031c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-024",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Understanding the center of a data distribution is necessary to construct and interpret the range estimating an unknown population parameter."
+    },
+    "cache_key": "eaf1005c2c8169f4f9632eb8e75ffd8543476d88d2cfb9246da64e11334c6c01",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-026",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.92,
+      "explanation": "Understanding measures of central tendency such as the mean is necessary to compute and interpret the statistical deviations that form the basis of correlation coefficients."
+    },
+    "cache_key": "4c07de16838623a74db8ca20226a5dddc6a89b073d9a9b822293b2dfcac8e88b",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-031",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Calculating measures like the mean or median provides the fundamental statistical foundation necessary to interpret the patterns and centroids discovered during data mining."
+    },
+    "cache_key": "01c76b3f61cf557420f8eae0e89a116b352b1e48e5e97fce00d666fa678111fc",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-036",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Central tendency is a basic descriptive statistic, while decision trees rely on splitting criteria like impurity or variance; no concrete learning dependency connects them."
+    },
+    "cache_key": "2e7418f91bd9977d19c838d9ff7b98129d63943e2435b18cac4c521f24df7a48",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-037",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Decision tree learning relies on concepts like impurity measures and recursive partitioning rather than requiring an understanding of central tendency."
+    },
+    "cache_key": "b7c13e264c5b9e826db56f7cdf188b3568a1414ee53bf8fb5bba0d099e2f816d",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-046",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.85,
+      "explanation": "Understanding the mean as a measure of central tendency materially facilitates grasping how the F1 score computes the harmonic mean of precision and recall."
+    },
+    "cache_key": "8b35c5dea608a199654a796b210fa57f95aa9706b8b6f6924eec62d0fa9e3225",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-066",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "Choosing among mean, median, and mode as measures of central tendency requires knowing the variable's level of measurement."
+    },
+    "cache_key": "9eb7b96fb6f9ea799984a8ca8fecc6d41e6642bd0331b3d569e92297558b2fa2",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Central tendency describes data location while a likelihood function measures plausibility of parameters given data, and neither concept must be learned before the other."
+    },
+    "cache_key": "780c256c21c5ef767f6c861a3544e06544598b39f79553c57dddbb33ddc7dbf3",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Understanding mean, median, and mode materially facilitates grasping ML concepts like loss functions, data preprocessing, and evaluation metrics."
+    },
+    "cache_key": "21b881221502fb059d8bf03b8a6338b95fac6c508e9170ee3833302d7390f4d3",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Central tendency (mean, median, mode) is a descriptive statistic not required to understand the probabilistic reasoning and Bayes' theorem underlying a Naive Bayes classifier."
+    },
+    "cache_key": "df491c4ed53e114744cd741f9eb8d818b2349da27c7cf228fd86288a0500ace6",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Central tendency (mean, median, mode) is a descriptive statistics concept with no concrete learning dependency on the confusion-matrix-based definitions of precision and recall."
+    },
+    "cache_key": "c729ba444a3102838606970f5c2c526c79980bba74842f57b0f59f321ade18fe",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "La tendencia central es un concepto estadístico básico que no es un prerrequisito concreto para comprender el funcionamiento interno del random forest."
+    },
+    "cache_key": "4ce61599ab452be48705c6eab4a5bbadaa049a69dae2840ba3ce43a6041429b6",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.85,
+      "explanation": "The mean as a measure of central tendency underlies the least-squares criterion and the interpretation of the regression intercept and residuals."
+    },
+    "cache_key": "df5918ca46244e1322c7099ce18500e800cf9c121ec0c4917256e5fc36650cbd",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Knowing what a sample is materially facilitates understanding how measures of central tendency are computed and interpreted on observed data."
+    },
+    "cache_key": "03bea6670874f4e9ccd4880d4e2e024eb4624dac42eeee4d76dfedc929e40f7c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Central tendency is a descriptive statistic, while statistical classification is a supervised learning task with no concrete learning dependency between them."
+    },
+    "cache_key": "97f5ae6718601da3a052937b55fe1f10976c1904be28a66bc7df25f1a5a04a83",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Grasping basic descriptive summaries like the mean is fundamentally necessary to interpret the population parameters and sample estimates evaluated during inferential procedures."
+    },
+    "cache_key": "d1a9904534ba06aadb741bc135c4dc5e1bdd98767a83cc28daa879e1de167128",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Comprendre la notion de population statistique facilite la compréhension de la tendance centrale comme propriété descriptive d'un ensemble de données."
+    },
+    "cache_key": "22b597d3044942b41162e8d362cef22cd6ff1e9ab38f9d33495772dbc93b33dc",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-017",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Type I and II errors rest on hypothesis testing logic and sampling distributions, not on measures of central tendency."
+    },
+    "cache_key": "0021f950b1968a51ec9090307b10a5899cc14e975ff43418a5fb4bab78f8aba9",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-021",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Cluster analysis groups data by similarity, while conditional independence is a probabilistic concept; neither is needed to learn the other."
+    },
+    "cache_key": "e102c728571692cae252e41526e0d8a1df6ab6cc779e11f13389f529c2baef1a",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-022",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Cluster analysis can be understood via distance-based methods without conditional probability, and neither concept concretely gates the other."
+    },
+    "cache_key": "9d00542fb60d51c56e6b0639d7c39e610a3d1b85b5718c4a573691b5cc997208",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-023",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Understanding conditional probability distributions materially facilitates grasping model-based clustering methods that assign points to clusters probabilistically."
+    },
+    "cache_key": "3b14106475e571250d577dbd6eee0a1c09e04980de2eb06f30dbe8e8910d1914",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-024",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Grouping unlabeled data points into clusters relies on distance metrics and optimization rather than the sampling distributions needed to bound population parameters."
+    },
+    "cache_key": "09df1fa662d6535fff4d6119e236b7bc3ec1f71ff0d89593bceeccfdb9feb66d",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-026",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Cluster analysis groups similar observations while correlation measures linear association between variables; neither is needed to understand the other."
+    },
+    "cache_key": "ee07d4dc15c35a85255e478d9d08d33ddf3a9029893dce936ba1b7d155ceeede",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-031",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Cluster analysis is a core technique within the data mining field, so an overview of data mining provides the context needed before studying its specific methods."
+    },
+    "cache_key": "92b6add0ca1055e845d0a16c4dc925c46e58976f13692572b199d431337ce100",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-036",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Cluster analysis and decision trees are distinct unsupervised and supervised techniques with no concrete learning dependency between them."
+    },
+    "cache_key": "77ef166f43f5dac026ac675473e5b6909ab795a18e13cbcff802c096ee2b4c4f",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-037",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Cluster analysis is unsupervised grouping while decision tree learning is supervised classification; neither is needed to understand the other."
+    },
+    "cache_key": "b635e7a8d816ac9ed909512c17156e0d1c5648329d6e2a578a973a8c9fcf4871",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-046",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Cluster analysis groups unlabeled data while F1 score evaluates classification predictions, so neither must be learned before the other."
+    },
+    "cache_key": "913035956f021f28618b4353029b3674701ded21da0f1984b5f78e5e60710cfa",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-066",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Understanding the level of measurement is necessary to select appropriate distance metrics and similarity functions for cluster analysis."
+    },
+    "cache_key": "65ffb62a7c81e125c8f718319b37e466bf68457171c3c345fba463d26f281371",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Cluster analysis can be learned through distance-based methods without the likelihood function, and the likelihood function is a general statistical concept independent of clustering."
+    },
+    "cache_key": "d3478eb1853fa65d7979bf21205a9185104cdd427cc419ffdc5d78de7e0d8edf",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Cluster analysis is a specific technique often taught within machine learning, but neither requires the other as a concrete learning dependency."
+    },
+    "cache_key": "7303f459a2b3184796961ea47bf6ca029428762ed3e2f26b9e2a57c44305d3ec",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Cluster analysis is an unsupervised grouping task while Naive Bayes is a supervised probabilistic classifier; neither concept must be learned before the other."
+    },
+    "cache_key": "5ab451c06579131443b878755838c012a974d48311290590999e2581061ba08c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Cluster analysis groups unlabeled data, while precision and recall evaluate supervised classification or retrieval; neither concept must be learned before the other."
+    },
+    "cache_key": "cb0dc8b1ac56abb1c2949ff683eda348deba441ea787723dde3856e46a8ca0d0",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Cluster analysis is unsupervised grouping while random forest is supervised ensemble learning; neither is needed to understand the other."
+    },
+    "cache_key": "528223c689448f0d5831c2351f3a94f75cedbbbcb4b4986a4ba5fcac629e3306",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Cluster analysis and regression analysis are independent techniques with no concrete learning dependency between them."
+    },
+    "cache_key": "3f8d77360f53f0e81aafbc2cd33168f92bfeef38b4d1122fead0c9433f97a71e",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.85,
+      "explanation": "Understanding how a subset of data represents a broader statistical population materially facilitates grasping the inputs and evaluation of unsupervised grouping algorithms."
+    },
+    "cache_key": "9eff9dfff42c25fffdf4aa4d17af55e0608de97db83785e7d4093b9a82aa4875",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Cluster analysis (unsupervised grouping) and statistical classification (supervised labeling) are distinct tasks with no concrete learning dependency between them."
+    },
+    "cache_key": "5c9b86737b309e81fa90a329254f439df9997a0140ee7622fda21f615a198777",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Cluster analysis and statistical hypothesis testing are distinct techniques with no concrete learning dependency; neither is needed to understand the other."
+    },
+    "cache_key": "650bf78296e5031c37bae3d50c98d55287dbfcf56a4853fa2c69df79ad390ab6",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Cluster analysis relies on similarity and distance concepts rather than the definition of a statistical population, and neither concept concretely gates understanding of the other."
+    },
+    "cache_key": "543a839dcdcf7df1782d7ea75bbc3086a5a4d60c42afa648d9363d62d01100b1",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-019",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Cluster analysis groups unlabeled data, while type I and II errors concern hypothesis testing and classification decisions, with no concrete learning dependency between them."
+    },
+    "cache_key": "66c9c7f3fae698f6e00d58281ae26cf4d550806112d5036c5ede8ca4372093be",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-022",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Conditional independence is defined through factorizations of conditional probabilities, so conditional probability must be understood first."
+    },
+    "cache_key": "80c2cb248ab8b588e543b6089633bf89a3dc5e41bbb214f10d502e74503d46a2",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-023",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Conditional independence is defined as a factorization or simplification of conditional probability distributions, so understanding conditional probability distributions is needed first."
+    },
+    "cache_key": "033cb9fcdb0efaf510bb18b4b766110dfea4c8ac484e80ebb357fd96ccb39733",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-024",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Conditional independence concerns probabilistic relationships among variables, while confidence intervals concern estimation uncertainty; neither is needed to learn the other."
+    },
+    "cache_key": "89554e18fbf3e6341021be681ee597eb3fd92ae18788cee19951527832a8fdef",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-026",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "Conditional independence presupposes an understanding of basic dependence and correlation, so correlation and dependence should be learned first."
+    },
+    "cache_key": "455f5e1a8e85c7cbe81c142731e51875b03796277b2ae7efc167d7e93cb3ff9f",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-031",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Conditional independence is a specific probabilistic concept used within some data mining methods, but it is not required to learn the broad field of data mining as a whole."
+    },
+    "cache_key": "9a12d9d0973ce2777fc6b36de22b8449e701e265ffca344b5356cee0ea31c455",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-036",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Decision trees are learned through splitting criteria like entropy or Gini without needing the formal notion of conditional independence."
+    },
+    "cache_key": "6a97d2fa150bb0fdcc51545f1bdc2838ccd6b3735402ee64df8e616c721adb50",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-037",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Decision tree learning can be understood through splitting criteria like entropy or Gini impurity without requiring conditional independence as a prerequisite."
+    },
+    "cache_key": "99fcc6ca0830f337a21bf917c1f38f94ac35e1ffea5a8e96d8571f0674d9d389",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-046",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Conditional independence is a probabilistic modeling concept while F1 score is a classification evaluation metric with no concrete learning dependency between them."
+    },
+    "cache_key": "bb81f5ef0ba548b864ade6b9f747dc78822320fd7e5b2e59c9c32185beb45e94",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-066",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Conditional independence is a probabilistic concept grounded in probability theory, while level of measurement concerns data classification scales; neither is needed to learn the other."
+    },
+    "cache_key": "22242c4de6d95fb5498a49d62b1ca968c60b2d4225af6b987cb17ea211628b27",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Conditional independence concerns factorization of joint distributions, while the likelihood function is defined directly from probability of data given parameters without requiring independence structure."
+    },
+    "cache_key": "b9baf10b615e99dd1a2b5d037ceedebf8ef94fa04b8579aa0536640a4b5e1f83",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Conditional independence is a narrow probabilistic concept applied inside some machine learning models, but it is not needed to learn machine learning as a whole."
+    },
+    "cache_key": "2fb537ca24db8e9904126a75ea7ee6e8cb02cad06ea54120b1ea475d51fcdf80",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Conditional independence is the core probabilistic assumption that defines and justifies the Naive Bayes classifier."
+    },
+    "cache_key": "d8956be73afb1617bb3afb64ec0c7949bf67d32d5b7b49177bfae57ace76166f",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Conditional independence is a probabilistic modeling concept, while precision and recall are classification evaluation metrics; neither is needed to learn the other."
+    },
+    "cache_key": "088308ebfcadb82283748fb8aa76391724c13affeb3730469d87d6e09ef7899b",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Random forests are understood through decision trees, bootstrapping, and feature subsampling, none of which requires the probabilistic notion of conditional independence."
+    },
+    "cache_key": "e10269828ab0d03e454e7f6254ca9ec9401cc407ec22f3f06251e421e8fd5f38",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Conditional independence is a general probability concept while regression analysis is a modeling technique; neither must be learned before the other."
+    },
+    "cache_key": "90ca7668f8a6855a6e0834f2248120a0f542b614d2ff92398343918fd20c09bc",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Conditional independence concerns probabilistic relationships among random variables, while a sample is a set of observed data drawn from a population; neither concept must be learned before the other."
+    },
+    "cache_key": "9cf7afc47fcff8ed9d52a476c135cb041fe32723f0eadd9b5cf6acbb215d7718",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.6,
+      "explanation": "Statistical classification spans many methods (trees, k-NN, SVMs) that do not require conditional independence, which only specific probabilistic classifiers like Naive Bayes invoke."
+    },
+    "cache_key": "32d48caf6d17dabc9ccdd3c83aad7defd12b6e37e1e2c6f6fc819446742134a9",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Conditional independence is a probabilistic notion about distributions, while statistical hypothesis testing evaluates evidence against a null model; neither must be learned before the other."
+    },
+    "cache_key": "c50cc84518b774de309d2efac4a5d1f418f5d8bbee10d00f9667bff6ec44359f",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Conditional independence concerns probabilistic relationships among variables, while a statistical population is a basic sampling frame; neither is needed to learn the other."
+    },
+    "cache_key": "a4a195b4682fe54b342ea62e0fb2d7e772cefccbf0c3183f0576c57b72965376",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-021",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Conditional independence concerns probabilistic relationships among variables, while Type I and Type II errors arise from hypothesis testing logic; neither is needed to learn the other."
+    },
+    "cache_key": "0c4a3c76852e0fc84687cec3fe4ad0cb2904068e4914fbdfe2db51e350d7f304",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-023",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.98,
+      "explanation": "Grasping the likelihood of a specific event given a condition is necessary before generalizing that concept to the full probability mass or density function of a random variable."
+    },
+    "cache_key": "9fc936ada8bd8bdfce8c826eff7242deb8ebc671bb9b57f1078eb68d4b5a1584",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-024",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Confidence intervals are built from sampling distributions and standard errors, which do not concretely require conditional probability as a learning step."
+    },
+    "cache_key": "f4b85c57ef1ba247226318b26a3a0746a6cf553ef4d294b2bad6414fbae9e02e",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-026",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Conditional probability underpins the formal definition of independence and dependence, though correlation itself can be introduced without it."
+    },
+    "cache_key": "27c26c58504a62fd5b787ed20b4c29123b2fefe45e79e17d6ce02600d7779ae9",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-031",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "Conditional probability provides the foundational mathematical framework necessary to understand probabilistic classification and pattern evaluation algorithms in data mining."
+    },
+    "cache_key": "bdc4f23961bf050691cdfe5bd6de4985882550cd29e0069fc5cbcb3618fe7b68",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-036",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.85,
+      "explanation": "Conditional probability materially facilitates understanding how a decision tree estimates the likelihood of target classes given the specific feature splits along its branches."
+    },
+    "cache_key": "2d86e21cbbb9f613cba5861062c5b9b2542ee81159e3adeb4973b13aaa21a576",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-037",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.85,
+      "explanation": "Decision tree learning uses splitting criteria like information gain and Gini impurity that depend on computing class distributions conditioned on feature values, so conditional probability is needed to understand how trees are built."
+    },
+    "cache_key": "87cc55bc62803b222e76b3cf8f98ba0aa34639e1e277cf76165e60bc5e1c27b2",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-046",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.75,
+      "explanation": "F1 score is defined directly from true/false positive and negative counts, so conditional probability is not needed to learn or compute it."
+    },
+    "cache_key": "35c2f2f34d0fe77986d096572e2377d9f86f64ca45ee4ed13b3c68b02dbd8981",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-066",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Conditional probability and level of measurement are distinct concepts with no concrete learning dependency between them."
+    },
+    "cache_key": "b2d4b3774f8c2791b7db6a53fc1477bac303cda245df3cb54deb83d5cff7429f",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.85,
+      "explanation": "Conditional probability is needed to interpret the probability of observed data given parameter values that defines the likelihood function."
+    },
+    "cache_key": "703ade364fd9f04fd7c8db6002f17d7730aea2daba5023b5d4491953982cf2c6",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.85,
+      "explanation": "Conditional probability underpins key machine learning ideas such as Bayesian classification and probabilistic modeling, so learning it first materially facilitates understanding ML."
+    },
+    "cache_key": "93d4922164deef698856e2ecd1ba2959fe1227d90ace76d4d3020234e742b41e",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.99,
+      "explanation": "Understanding conditional probability is strictly necessary to comprehend the posterior probability calculations underlying a Naive Bayes classifier."
+    },
+    "cache_key": "c53717aec9803f185285331d3b90662b5e4cd13d422853dc8ff0c2ac4177bb22",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.85,
+      "explanation": "Precision and recall are naturally expressed as conditional probabilities, so knowing conditional probability materially clarifies their meaning, though count-based definitions can stand alone."
+    },
+    "cache_key": "1cd435a119604abdd6f40624007d0462857066e9f78cf0c421a3c86e7245faa4",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Random forests are understood via decision trees, bootstrapping, and feature subsampling without requiring conditional probability as a concrete learning dependency."
+    },
+    "cache_key": "1bbe633c7b26bf4dbba4ce69e99fda1ca7a420be148bbc7e9c4ef2c18c225e82",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.85,
+      "explanation": "Understanding the likelihood of an outcome given specific predictor values materially facilitates grasping how regression models estimate relationships between variables."
+    },
+    "cache_key": "7c9faca94daeec77b88b015cb9783e822cca3e9cbca0c6d0adbf34aec511a914",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "A sample is a subset of observations drawn from a population to infer properties, while conditional probability measures the likelihood of an event given another event, making them parallel foundational concepts without a concrete learning dependency."
+    },
+    "cache_key": "07c8ebc1010bdc450e399190700e25c61541871b094523783f47789b7e86e273",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Understanding conditional probability is mathematically necessary to grasp how statistical classifiers compute posterior probabilities and assign categories."
+    },
+    "cache_key": "f5e648e4458b65eb9ae9727aaf8163b612ae78086994e052d4d25a89473886be",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Grasping the probability of observing sample data given that the null hypothesis is true fundamentally depends on understanding conditional probability."
+    },
+    "cache_key": "b0d72b7a1aeab2e5692271b56ca5a4e20bbdbb11e457264370662781098ef211",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Conditional probability is a general probability-theory concept definable without reference to a statistical population, and knowing what a population is does not concretely gate understanding it."
+    },
+    "cache_key": "08c2edf8f979b5ce112e45176e1a1297a7a3385a48b5eef318ceec62b87d9ec7",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-022",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Type I and type II error rates are probabilities defined conditionally on whether the null hypothesis is true, so conditional probability materially facilitates their understanding."
+    },
+    "cache_key": "314428cd9dc3074bc2d901c94c773fc0bd8736745b739ff0104b88ca24e09bd4",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-023",
+    "b": "AL-DM-024",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Confidence intervals are built from sampling distributions and standard errors, not from conditional probability distributions."
+    },
+    "cache_key": "94de42ac0e74404e446d739f69773b883643f3c625ce5dc8e2451c28daf2ed44",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-023",
+    "b": "AL-DM-026",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.85,
+      "explanation": "Conditional probability distributions define independence and dependence, so they must be understood before correlation and dependence can be meaningfully grasped."
+    },
+    "cache_key": "824f50d1a7307fa4c8fcd5c3130b655025876479c9118f9d10f12110a6bb3b52",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-023",
+    "b": "AL-DM-031",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Conditional probability distributions underpin probabilistic models and inference methods encountered in data mining."
+    },
+    "cache_key": "4be12cbb0c6260ea4dfe0fb1dda2ca1cb572adf776151a31c910bf7069cad607",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-023",
+    "b": "AL-DM-036",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Understanding conditional probability distributions helps interpret the class distributions at decision tree leaves as P(class | split conditions)."
+    },
+    "cache_key": "0d2128736dde614468685e553542bcd4cfeaf22446a0b61841126bab707c1907",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-023",
+    "b": "AL-DM-037",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.75,
+      "explanation": "Conditional probability distributions underlie the entropy and information-gain calculations used to select decision tree splits."
+    },
+    "cache_key": "2afd10115f40d8a9e9111b924a062a206c656b9796a0df510877c253d30afcf6",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-023",
+    "b": "AL-DM-046",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.75,
+      "explanation": "F1 score se calcula a partir de conteos de la matriz de confusión y no requiere comprender distribuciones de probabilidad condicional."
+    },
+    "cache_key": "bde8dc4fd42b9964fc7fa4ccfb3e4e840cec51d5f1b69fbc178a60202a892cd4",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-023",
+    "b": "AL-DM-066",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Conditional probability distributions concern probability theory, while levels of measurement concern data classification scales; neither is needed to learn the other."
+    },
+    "cache_key": "1103c64574ef9a0f734fe9f4df79b6480bd84a9cf8dfe98d6c579a8f814e3f81",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-023",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "The likelihood function is defined as the probability of the observed data given the parameters, so understanding conditional probability distributions is needed to grasp its definition and interpretation."
+    },
+    "cache_key": "c41d843758c4e8bc7030b0289cb4d4fdcfde75b4302dcbf2f0ee8ecdda7fc5b5",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-023",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Conditional probability distributions underpin probabilistic models and inference, materially facilitating understanding of many machine learning methods."
+    },
+    "cache_key": "72970502b3036d7f69510c53f8348b675ff6fb1a829ccfd78cf7a367dda43c3f",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-023",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Naive Bayes classifier is built from conditional probability distributions and Bayes' rule, so understanding conditional probability is needed to grasp the model."
+    },
+    "cache_key": "4508a7eec6974a0cd1f3925f37516079ffb85c096f7e98be2c328ff977dd38e7",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-023",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.65,
+      "explanation": "La distribución de probabilidad condicional permite interpretar formalmente la precisión y el recall como probabilidades condicionadas, aunque ambas métricas pueden definirse inicialmente solo con recuentos."
+    },
+    "cache_key": "608076d76f186fe591a8e9620d1e13fa2abcbda7d3794fba69562dfc07c526a0",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-023",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Conditional probability distributions underpin impurity measures and leaf probability estimates in decision trees, materially facilitating understanding of random forests, though the algorithm can be introduced without them."
+    },
+    "cache_key": "4c62ea8b8ed1e5ba2560637af99ba6c93fcc340e718a3c9e3cf9f88184ddda5a",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-023",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.75,
+      "explanation": "Regression analysis models the conditional expectation of a response given predictors, so understanding conditional probability distributions materially clarifies its statistical meaning."
+    },
+    "cache_key": "5bf3c978b31f9ee02ed274a16fc69d19ecff5f5744ddf06b3911368e266a248e",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-023",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Conditional probability distributions and statistical samples are distinct concepts with no concrete learning dependency."
+    },
+    "cache_key": "21e3fc2aebbd009eb6a7e0a1a5b669a3fc00a91a6d790097d2323ddc069a8354",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-023",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.85,
+      "explanation": "Understanding conditional probability distributions P(Y|X) is needed to grasp how classifiers assign labels based on feature evidence."
+    },
+    "cache_key": "ad597a89dc1ff807bc3b891991b57fb80fb15b6b808f92ebe1e44283d32256b9",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-023",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.75,
+      "explanation": "Understanding conditional probability distributions aids interpreting p-values and likelihoods computed under a null hypothesis, though hypothesis testing can be introduced with only basic probability."
+    },
+    "cache_key": "a9064630d5ab065d9b55ae1cfffdf16184d1d5e45d1905f570202310158c3d40",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-023",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "La distribución de probabilidad condicional es una construcción matemática de la teoría de la probabilidad, mientras que la población estadística es un concepto descriptivo básico; ninguno requiere comprender el otro para aprenderse."
+    },
+    "cache_key": "64386be797b725cb6e1a5f5d26712f0325da0d93f4aa400afc56961c1a17f431",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-023",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.85,
+      "explanation": "Type I and II error probabilities are defined as conditional probabilities given the null hypothesis is true or false, so conditional probability distributions are needed to formalize them."
+    },
+    "cache_key": "05d3b265e211c6ef662e66f414df4f7aa862fc1d37fb22c61e7b28188ed300b2",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-024",
+    "b": "AL-DM-026",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Interval estimation and dependence measurement are distinct topics; neither must be learned before the other."
+    },
+    "cache_key": "3617f8df49bb38db96f514f0283bfc45e9f5cba4dda76534b9d794116155fd1f",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-024",
+    "b": "AL-DM-031",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Confidence intervals are a statistical tool sometimes used in evaluating data mining results, but neither concept must be learned before the other."
+    },
+    "cache_key": "0a39fd3a4b4e9415e7e74545b153cd7cd077d65a534adfa2a4234ebd7a8c57a5",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-024",
+    "b": "AL-DM-036",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Confidence intervals belong to statistical estimation while decision trees are learned via splitting criteria and recursion, with no concrete learning dependency between them."
+    },
+    "cache_key": "7b529f049452ffa4b865ca777f494736c3fcf769351ffda811e71faea8e7c3e7",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-024",
+    "b": "AL-DM-037",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Confidence intervals and decision tree learning are largely independent topics; intervals may appear only peripherally in pessimistic pruning, not as a prerequisite."
+    },
+    "cache_key": "10d352a0c6d2a8befb95e2424700ec6567256b3e56e7cb66022347000c5289a1",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-024",
+    "b": "AL-DM-046",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Confidence intervals quantify estimation uncertainty while F1 score is a classification metric; neither is needed to understand the other."
+    },
+    "cache_key": "304beedbd6b578ebac61a89ad54c748613050a97197683b684af8b1e926e9c4b",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-024",
+    "b": "AL-DM-066",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Understanding levels of measurement clarifies which variables meaningfully support means and interval estimates such as confidence intervals."
+    },
+    "cache_key": "3ceca12a953b0d6688a4b2901482f06fe8ea9598a859fd17b01aef13a1152a6d",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-024",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Confidence intervals rest on sampling distributions while likelihood functions are a separate inferential foundation; neither is needed to learn the other."
+    },
+    "cache_key": "583bf35bdb6f23c085dd4654761abfa0ae3fe12d8827609feb609070b257cb68",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-024",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Confidence intervals are a statistics tool sometimes applied in ML evaluation, but neither concept must be learned before the other."
+    },
+    "cache_key": "c215283a1801c243610c2c36f20ed3038289ae88a125939686d897e8d0276250",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-024",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Confidence intervals concern parameter estimation uncertainty while Naive Bayes is a classification algorithm built on Bayes' theorem, and neither is needed to learn the other."
+    },
+    "cache_key": "44408cea7c05d60ecc8ddd80392ac9afafdb4b3dcd52dbf832bade49b2347e08",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-024",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Interval estimation for parameters and classification evaluation metrics address distinct ideas without a concrete learning dependency."
+    },
+    "cache_key": "b5bdf9a6bf18839a3846bbdddc8125d35005d1cea30c68834863f3318c41eb30",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-024",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Intervalos de confianza son conceptos de inferencia estadística que no son necesarios para comprender el algoritmo de bosque aleatorio ni viceversa."
+    },
+    "cache_key": "d527ef211d2e95b833c43e856678632255b8f8ddef02a95d4f12f44327010f79",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-024",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.8,
+      "explanation": "Understanding confidence intervals is needed to interpret standard errors, coefficient intervals, and hypothesis tests within regression analysis."
+    },
+    "cache_key": "943d654ae09ecb708f5df04f287980ac9581deb6e071520b79cf0af09faf5d07",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-024",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "A confidence interval is computed from sample data to estimate a population parameter, so understanding what a sample is must precede it."
+    },
+    "cache_key": "2a277f2ef5be21403a95843ab803af807325ff3b69a54f0f48edc5dbea145bbd",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-024",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Confidence intervals quantify estimation uncertainty while statistical classification assigns labels, and neither concept must be understood before the other."
+    },
+    "cache_key": "97f1d6cc2fde1ab240ff9c90ccbe4b6bdad1b3c256e9e32b213d52ee5eb79823",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-024",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Both rest on sampling distributions and standard errors, but neither confidence intervals nor hypothesis testing must be learned before the other."
+    },
+    "cache_key": "3dacc324bea4d9bce428fbbcb3d5d34a17f4f169560d2cedd4a10244b4341200",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-024",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.92,
+      "explanation": "Un intervallo di confidenza stima un parametro di una popolazione statistica, quindi la nozione di popolazione è necessaria per capire cosa si stima."
+    },
+    "cache_key": "2064da849f1aec66cd17dd4938c4303e95454ecdccee607f5c8b23597a54d32a",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-024",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Both are inferential statistics concepts but neither is concretely required to understand the other."
+    },
+    "cache_key": "19e3b26aa47c6e88dae223de17cc71b7c400fa84042b8d02dc1d3c6d433271d4",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-026",
+    "b": "AL-DM-031",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Correlation and dependence is a statistical concept applied within data mining, but neither is a concrete learning prerequisite for the other."
+    },
+    "cache_key": "1686a98bcc40fb7e2fcbf15bd13b7e7bf3eb42111aff687b331038a56aedd302",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-026",
+    "b": "AL-DM-036",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Correlation measures association between variables, while decision trees recursively partition the feature space by impurity reduction; neither concept must be learned before the other."
+    },
+    "cache_key": "9f94fdb430fc9fe3d9952eb1e296cfcfcfc56c58d42a433f72b22062c1c3b1c2",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-026",
+    "b": "AL-DM-037",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Decision tree learning relies on impurity measures like entropy or Gini rather than correlation coefficients to evaluate feature splits."
+    },
+    "cache_key": "e4abb8abe5e30fb040bc1a2eac389e075ae943738dd923b2a179ab34445aa1fb",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-026",
+    "b": "AL-DM-046",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Correlation measures linear association between variables, while F1 score evaluates classification predictions via precision and recall; neither is needed to learn the other."
+    },
+    "cache_key": "7ff26a0d248855cc63c7e1626736379cf2592bbea4a25d5771dc046de1af7de9",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-026",
+    "b": "AL-DM-066",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "Understanding levels of measurement is needed to know which correlation or dependence measure is appropriate for a given data type."
+    },
+    "cache_key": "82de63f389ea9f0372d2326d3f125a2bfcae11af1ed2ed9a82a3fe2104e51fe1",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-026",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Correlation measures linear association between variables, while a likelihood function evaluates parameters given a probability model; neither is needed to learn the other."
+    },
+    "cache_key": "4b5cbe7b51b4b538c545f50458b668914ab2b368bb2347be04c1317377af9313",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-026",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Correlation and dependence is a specific statistical measure, while machine learning is a broad field that does not concretely require it as a prerequisite."
+    },
+    "cache_key": "1eb096f00ee0a487dd7f179d07be2fe6552ac899105b2af6e7caa1a1c81b4740",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-026",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Understanding correlation and dependence helps learners grasp why the Naive Bayes independence assumption is 'naive' and what is lost when features are actually dependent."
+    },
+    "cache_key": "6aa3b63233ebc9c05fe4bbad1dec7e0d475761c34960851207974b35a94e9f53",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-026",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Correlation measures statistical association between variables, while precision and recall evaluate classifier performance; neither is needed to understand the other."
+    },
+    "cache_key": "419e5a141e506a15bbdbf0d09154254e4d7ab73021cd646e59f60f18dfc9fdb7",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-026",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Correlation and dependence is a general statistical concept that is not concretely needed to grasp how random forests build and combine decision trees."
+    },
+    "cache_key": "81e475fb12bf313e06652664922256214e7d56791314cf872882c3686de7152c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-026",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.85,
+      "explanation": "Correlation and dependence introduce the notion of linear relationship between variables that regression analysis models and quantifies more deeply."
+    },
+    "cache_key": "a16925e5093fb0a9c4fb8f003f23f72b4254219120c969de187faf0ad382fe2c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-026",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.75,
+      "explanation": "Grasping what a sample is materially facilitates understanding how correlation and dependence are measured from observed data."
+    },
+    "cache_key": "50e0d3f592777c04602fc4337aaf318c20eeae9127c8cdebd1e14bbdd430b324",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-026",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.6,
+      "explanation": "Correlation measures association between variables, while classification constructs predictive models; neither concept concretely requires the other to be learned first."
+    },
+    "cache_key": "be1ed0f265aa4ea905a78ae05abfe72fad2f96bcd5500df74411176bf0377d4c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-026",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Statistical hypothesis testing provides the framework for assessing whether an observed correlation reflects significant dependence rather than chance."
+    },
+    "cache_key": "862758683cc5af521364e6ca9bddeb961f3976690a1e97fbcd1521a8c8016c77",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-026",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.65,
+      "explanation": "Correlation is a descriptive measure between paired variables that can be learned directly from data, without needing the population framing as a prerequisite."
+    },
+    "cache_key": "afc095ac5d3c2baa23f0f49b52d63e4afb44b4463f7db7e5b08459a4447fc100",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-026",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Correlation and dependence describe association between variables, while Type I and type II errors arise in hypothesis testing decisions, and neither concept must be learned to understand the other."
+    },
+    "cache_key": "d986de5e68b5696181dc55ceb047cc9bf7c56cc94a2d11389549f3f1d5d64eec",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-031",
+    "b": "AL-DM-036",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Data mining establishes the classification tasks, training data, and evaluation settings that decision trees are designed to perform and assessed within."
+    },
+    "cache_key": "d8016954f861c490f1fa32ff24eeac4ceb115f103b48d0201ee43ab92cb20ba0",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-031",
+    "b": "AL-DM-037",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.85,
+      "explanation": "An overview of data mining tasks and goals provides the necessary context before introducing the specific decision tree learning algorithm."
+    },
+    "cache_key": "064acc208b793bfedf20c2700cf568878ea2b377599eda01c8387e8cbd6e12fc",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-031",
+    "b": "AL-DM-046",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "F1 score is a standalone evaluation metric that can be understood from precision and recall without first studying the broad field of data mining."
+    },
+    "cache_key": "4ab9f0c6304dcc8512d119cff575f4c72482da4b8d57459ae447665eec25a82c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-031",
+    "b": "AL-DM-066",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Understanding levels of measurement helps classify data types appropriately before applying data mining techniques."
+    },
+    "cache_key": "b477a136cf82a730c211d270580bbaeb0190a451bcc4a52d2def49ce09c50ff5",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-031",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "The likelihood function is a foundational statistics concept that materially facilitates understanding probabilistic models used in data mining, though data mining can be introduced without it."
+    },
+    "cache_key": "b960c0fb0ed65a2606392af8d9aa788fa338da9558c0e20e3c4a62568d789282",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-031",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "Machine learning algorithms underpin core data mining tasks like classification and clustering."
+    },
+    "cache_key": "2fb2889477b7df65048d6baa8c804d3e6a71de3024e6ea37252e12e6023ace2e",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-031",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Data mining is a broad field, while Naive Bayes depends on probability concepts, not on prior knowledge of data mining as a whole."
+    },
+    "cache_key": "483cd567722a9e799bd48626a26772db4b34d7515a9a94282e18b9e5921924b0",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-031",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Precision and recall are standalone evaluation metrics that do not require learning data mining as a field, nor does data mining require them as a prerequisite."
+    },
+    "cache_key": "ab097c834cbe8662d10f7f893aaf8e7c3437ca5ff694a696e6af8f6fde6627ef",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-031",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.85,
+      "explanation": "Data mining introduces the classification tasks, evaluation metrics, and ensemble concepts that random forest directly applies."
+    },
+    "cache_key": "83b5b1a700f3610ff62d2ce8f7ea40c20a0113b4e8788a08e2dd4341046b1e85",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-031",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Regression analysis is a core statistical technique often assumed before studying data mining methods like predictive modeling."
+    },
+    "cache_key": "0d28050a964ca72629879c21c4e4b6af95f28448658953bd6ad5a73707920931",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-031",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Grasping statistical samples materially facilitates understanding data mining practices such as training/test splits, holdout evaluation, and sampling-based algorithms."
+    },
+    "cache_key": "740096bdbe707ab0b8ad3453eb59934d01955ad0273e9a2f7da24e4fb58be2a0",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-031",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Statistical classification is a technique commonly covered within data mining, but neither concept concretely requires learning the other first."
+    },
+    "cache_key": "73a735234a4de7c4af116b273451de13c7d9de7c292a5b79d718fe0892b726fb",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-031",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Statistical hypothesis testing underpins evaluating mined patterns and comparing models, so learning it materially facilitates understanding data mining."
+    },
+    "cache_key": "0bade9f1d7eada7d0fdcc1b096ff8440289449d036841cd84ad9db97bedf516c",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-031",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "Statistical population is a foundational statistics concept underlying sampling, distributions, and inference that data mining techniques build upon."
+    },
+    "cache_key": "35d662e60b9584a4f6c919a96fd7d44d5f16121a385e1ebf13f670179cd54d64",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-031",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Understanding type I and type II errors from statistics materially facilitates grasping evaluation metrics like false positives and false negatives in data mining."
+    },
+    "cache_key": "27192fc081389ae334862ed9cfcea16832b9db380ebc108e624285503416cd7a",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-036",
+    "b": "AL-DM-037",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.96,
+      "explanation": "One must first understand what a decision tree is before learning the algorithms that construct it from data."
+    },
+    "cache_key": "cbe2ce067efd974bd9d2e9f6a54cde6a882a56cfe95527db15d8b8c39a35e23f",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-036",
+    "b": "AL-DM-046",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Decision trees are a classification model and F1 score is an evaluation metric; neither must be learned to understand the other."
+    },
+    "cache_key": "657fcf1577156fb8043ea010dc3028b4f93a8555dd0833b7268a1a6e145e293c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-036",
+    "b": "AL-DM-066",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Knowing levels of measurement clarifies which feature types decision trees split on and how, though trees can be introduced without it."
+    },
+    "cache_key": "87b53dba76288083b94a4bc60ed62c99e50e05d21b63d19f2633d38adad67424",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-036",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Decision trees are learned through impurity-based splitting criteria, whereas likelihood functions arise in probabilistic estimation, with no concrete learning dependency between them."
+    },
+    "cache_key": "11d827bed7ec012c1a8837fbec30b6dff8a7747f691f01d7effc8871f310e5da",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-036",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.95,
+      "explanation": "Understanding the foundational concepts of machine learning, such as supervised learning and model training, is necessary to contextualize how a decision tree algorithm learns patterns from data."
+    },
+    "cache_key": "0740991b4a5d15a4a480ddf7b623e84c874a654b035a1655446924446c9aa020",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-036",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Decision trees partition the feature space using splitting criteria like information gain, while Naive Bayes applies probabilistic inference under feature independence assumptions, so neither serves as a conceptual building block for the other."
+    },
+    "cache_key": "28d4f6bf047b266fa633489d43b188d0208cc836850468d8edf5658603b68923",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-036",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Decision trees are one possible classifier, while precision and recall are evaluation metrics that can be understood with any classification model, so neither requires the other as a prerequisite."
+    },
+    "cache_key": "39f3d8e821c8a694eef2e5cdcbcbabc0a497abc99aeef0f20ea9eafbbb8d3a0f",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-036",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.98,
+      "explanation": "Random forests aggregate many decision trees, so understanding how a single decision tree is built and split is necessary to grasp the ensemble."
+    },
+    "cache_key": "c2930deefe6973d60db030e173dbb8d14a0dff61e44ac36758e9dab0b72bd112",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-036",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Decision trees and regression analysis are alternative modeling techniques with no concrete learning dependency; neither must be learned before the other."
+    },
+    "cache_key": "99057f83c58fb6b56dce71cda459c0dcb64c799a4fd5c17d5ffed3b0fc210979",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-036",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Decision trees and statistical samples are distinct concepts with no concrete learning dependency; sampling may supply data for trees but is not required to understand them."
+    },
+    "cache_key": "97418b660b9074c35afafda5e762bb13105794eb28d5212a01c8b54939c9d10b",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-036",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.85,
+      "explanation": "Statistical classification introduces the supervised labeling task that decision trees are designed to perform, so understanding classification materially facilitates understanding decision trees."
+    },
+    "cache_key": "b56e2cdd48f217f1381897648ac64dc5608f3c59ecf840e38cb4329ffbccb2b2",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-036",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Decision trees and statistical hypothesis testing are distinct topics with no concrete learning dependency; each can be learned independently."
+    },
+    "cache_key": "868c532144fc0e8ed54093f37d46f8e4e044d1740ae8783a0a975a9949055583",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-036",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Decision trees split feature space based on training samples and impurity measures, and the notion of a statistical population is not concretely needed to understand or apply them."
+    },
+    "cache_key": "c42251a0fb97db08cd54a06d78140e484b916a8db0fd57038daeb1c0e1e05e2b",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-036",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Decision trees and type I/II errors are distinct topics; neither must be learned to understand the other."
+    },
+    "cache_key": "fff0a0d4b0510f7c24d920cb60e0ae20b1bbedf7a56cfe5b8dfd77749e26a146",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-037",
+    "b": "AL-DM-046",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "F1 score is a general classification evaluation metric that can be understood independently of any specific model such as decision tree learning."
+    },
+    "cache_key": "e2c96d792fd9a40bd3f70111de1d590920b68ce922f8d608837f8316f8bd0828",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-037",
+    "b": "AL-DM-066",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Understanding levels of measurement (nominal, ordinal, interval, ratio) helps learners grasp how decision trees treat and split categorical versus numerical features."
+    },
+    "cache_key": "879feefd49c4c38784473fcbfd45c6b20d9802d5343767e931d1d8517380d021",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-037",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Decision tree learning and the likelihood function come from separate modeling traditions with no concrete step-by-step learning dependency."
+    },
+    "cache_key": "0a96616706295d4b49fbd2c84e549cfe3c7400bc93d71b73bc311931d30654ef",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-037",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "Decision tree learning is a specific supervised learning method whose understanding requires general machine learning concepts such as induction, training data, and model evaluation."
+    },
+    "cache_key": "0fcbfa4ea9163d770ec525535b65464f3e8d0936d7844d6f450e09086a899bbb",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-037",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Decision trees and Naive Bayes are independent classification methods; neither must be learned before the other."
+    },
+    "cache_key": "078c820221bbd55ee49cdcc829131dd478f905acdfd8d517d293ab32b3cff434",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-037",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Decision tree learning and precision/recall are independent topics; neither must be understood before the other."
+    },
+    "cache_key": "02047195f794f1bd2b20659dd30a2eeb6d35d0d05eb5e33a5b9698206bb50d5f",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-037",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.98,
+      "explanation": "A random forest operates by aggregating the predictions of numerous individual decision trees, making the mechanics of single-tree splitting and prediction fundamentally necessary to understand the ensemble."
+    },
+    "cache_key": "1b36744eda47012e8da8f5c1d13eb7e366a9b87704a50a3ed2e30e75dc92c0e2",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-037",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Decision tree learning and regression analysis are distinct modeling approaches with no concrete step-by-step learning dependency between them."
+    },
+    "cache_key": "152a2e26bd6a23e233c761b86778d624c1c2883b533edf4ef62617c62420379a",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-037",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "Decision tree learning splits data into subsets, so understanding statistical samples as collections of observations is needed to grasp the training data."
+    },
+    "cache_key": "29c805b7b20c4b6f7629aca6728785e1c87a0635f55a1c9995febbda9ef02ab2",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-037",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "Statistical classification introduces the problem setup, labels, and evaluation that decision tree learning instantiates as one method."
+    },
+    "cache_key": "b63c1683e2134bfbf04ead5ffef25fc2967efbb9427e146c7e724d648cbcad93",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-037",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Decision tree learning and statistical hypothesis testing are largely independent topics, with neither being needed to understand the other."
+    },
+    "cache_key": "60c48486a2e87f57abe5549cbed938182f2eca60a4f3486a52ef137f342218cb",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-037",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.8,
+      "explanation": "Decision tree learning builds on data, splits, and impurity measures, none of which formally require the concept of a statistical population."
+    },
+    "cache_key": "7bc41232de1d0e63cbb525b1f036e78a725bc4915e9e5827e4524ba7b5da55bf",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-037",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Decision tree learning builds on impurity measures and recursive splitting, while type I and II errors arise from hypothesis testing; neither concept is needed to understand the other."
+    },
+    "cache_key": "895e68b4864582ea98e785fb35247f90935821733ca8889a0eaf6a0f937e4f04",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-046",
+    "b": "AL-DM-066",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "F1 score depends on precision and recall from confusion matrices, not on the theory of measurement scales; no concrete learning dependency exists."
+    },
+    "cache_key": "8551b84d45a8560cca45fe7feb99f616ee311028b4881eb14c45d19ebe06588c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-046",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "F1 score is a classification evaluation metric based on precision and recall, while the likelihood function is a statistical estimation concept; neither is needed to understand the other."
+    },
+    "cache_key": "de271c6241ce934512718d81d695b1085f4f861857d7f5a4246925c6d10cd175",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-046",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "F1 score é uma métrica de avaliação de modelos de classificação, exigindo compreensão prévia de conceitos básicos de aprendizado de máquina."
+    },
+    "cache_key": "3ed88687d21570444dd6f022de8e5b637f8f41b5d3f13e85dfa42aad07c0539b",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-046",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "F1 score is a general evaluation metric and Naive Bayes is a specific classifier; neither is needed to understand the other."
+    },
+    "cache_key": "d8b733f3353545bf0084cca147ad418a22c847e94526742f7045aed6d5c36e8c",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-046",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.98,
+      "explanation": "F1 score is defined as the harmonic mean of precision and recall, so precision and recall must be understood first."
+    },
+    "cache_key": "81eecdbeed6defcca2497d9b55714ab61ae728be4335bd5a2049c0ebd3bfd17a",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-046",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "F1 score is an evaluation metric and random forest is a learning algorithm; neither must be understood before the other, and their co-use in classification tasks does not create a concrete learning dependency."
+    },
+    "cache_key": "5b94c15eb115e6fd86c440f2958492df669b5338be66ea10f2686a5446241f93",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-046",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "F1 score is a classification evaluation metric while regression analysis models continuous outcomes, and neither is needed to learn the other."
+    },
+    "cache_key": "27e859aaf429c173ea95b368dad14a3256a05806e68510b1e7994bfd9d69c551",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-046",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Il punteggio F1 si calcola da precisione e richiamo su conteggi di classificazione, senza dipendere dalla teoria del campionamento statistico."
+    },
+    "cache_key": "9753353dcde62d74479c3543fed3e8c72c19ccdf248cbdb77d95414f13e70ebd",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-046",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Il punteggio F1 misura le prestazioni di un classificatore, quindi la classificazione statistica va compresa prima per definire veri positivi e falsi positivi."
+    },
+    "cache_key": "6e9a37a139088658bbed7414a9eff7b61e15f607b62fa4663dfb37d3058f1115",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-046",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "F1 score is a classification evaluation metric derived from precision and recall, while statistical hypothesis testing is a separate inferential framework; neither is needed to learn the other."
+    },
+    "cache_key": "ec77287253a30b58a6b94c7de3aaa5dd9fd741c1875719c614797db1dc2fe7cc",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-046",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "F1 score is a classification evaluation metric derived from precision and recall, while statistical population is a foundational sampling concept with no concrete learning dependency between them."
+    },
+    "cache_key": "aeda5e23f744735df46788edeb446f8947a7f7e1d44dce31c14dee823f1e5c09",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-046",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.85,
+      "explanation": "F1 score builds on precision and recall, which depend on distinguishing false positives (Type I) and false negatives (Type II) errors."
+    },
+    "cache_key": "3003d0571fa33022fbc5d1bf98246e6a002302aded537e4a19d7ac09279f6ee9",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-066",
+    "b": "AL-DM-067",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "The level of measurement classifies data types, while the likelihood function is defined over probability models and parameters, with no concrete learning dependency between them."
+    },
+    "cache_key": "a57b7c638fc608a627638100a195524cd0aaddac2c464a3854338251bf46a2c5",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-066",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Understanding levels of measurement materially facilitates choosing appropriate encodings, distance metrics, and algorithms in machine learning."
+    },
+    "cache_key": "f7636b49adadd5257129b9ba39a998712516c2978c9c277fc93025fb3871648e",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-066",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Understanding levels of measurement helps identify feature types (nominal, numeric) that guide choosing among Gaussian, multinomial, or Bernoulli Naive Bayes variants."
+    },
+    "cache_key": "16aed0d357bb074fcc14ad7874450ae383268ea53e8318c56be22fc3b4c8624a",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-066",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Level of measurement concerns data scale types, while precision and recall are classification evaluation metrics with no concrete learning dependency between them."
+    },
+    "cache_key": "28c1a349dcd3cef5872ccb5334891bdcbff582f42ca2fd73aa1276f066ab6fed",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-066",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Levels of measurement describe data types, while random forest is an ensemble algorithm whose understanding does not concretely depend on that statistical taxonomy."
+    },
+    "cache_key": "4208d7b2ef20d308c7bf7228a2007cbbe7b9c3fa44d39698ac64ab271097c372",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-066",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.85,
+      "explanation": "Understanding levels of measurement (nominal, ordinal, interval, ratio) is needed to correctly select and interpret variables in regression analysis."
+    },
+    "cache_key": "85afadf83351bebda7d006813d9081f038ac1e512f2afa84dfaa9460600c1ee2",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-066",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Levels of measurement classify data types, while a sample is a subset drawn from a population; understanding one does not concretely depend on the other."
+    },
+    "cache_key": "fcdaac5a1a9dd36b097d862f1017337aad56e5260eafb5d9acc486286a5f8c12",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-066",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Knowing levels of measurement clarifies which variables are categorical versus numeric, aiding understanding of classification tasks and suitable algorithms."
+    },
+    "cache_key": "0b34e427356976e43b6fe7bd11225ec5d50e1dcbd68493b2b997eb3c7a4e4f87",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-066",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.85,
+      "explanation": "Understanding levels of measurement is needed to select and interpret appropriate statistical hypothesis tests for different data types."
+    },
+    "cache_key": "b88572f9caecfcbebcb31597144bae2f551c961fadc550ea3ffc29d713d3028d",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-066",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Level of measurement classifies variable types while statistical population defines the set of entities under study; neither concept must be understood before the other."
+    },
+    "cache_key": "b20be07f21438dfd019155e018a820239ac33df1c58d75bbd1849c5720e65349",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-066",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Les niveaux de mesure concernent l'échelle des variables, tandis que les erreurs de type I et II relèvent du test d'hypothèses, sans dépendance d'apprentissage concrète entre eux."
+    },
+    "cache_key": "544d46245985047938a51b905a0debe6f39ced4abb6a7c5d24e8d18d68514cb3",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-067",
+    "b": "AL-DM-071",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "The likelihood function underpins maximum likelihood estimation and probabilistic modeling, materially facilitating understanding of key machine learning methods."
+    },
+    "cache_key": "c56f8b3b02530bad9203a8d708b566cde74b49cd1e09bd9ea8f760e8ba9db8f8",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-067",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.85,
+      "explanation": "The naive Bayes classifier multiplies conditional likelihoods P(x_i|y) and estimates them via maximum likelihood, so understanding the likelihood function is needed to grasp its probabilistic model and training."
+    },
+    "cache_key": "3c77556e26e95bab2387eff903d3773476b25e27b3fbba647f09a1bacc06ed98",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-067",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "La función de verosimilitud pertenece a la estimación estadística mientras que precisión y exhaustividad son métricas de evaluación de clasificación sin dependencia de aprendizaje concreta."
+    },
+    "cache_key": "9eea8c057ae66d418646dca441245c915f98c8a581edf93ea2270b993b123d49",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-067",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Random forests are built from decision trees using impurity-based splitting and aggregation, which do not require understanding the likelihood function as a concrete learning dependency."
+    },
+    "cache_key": "d714bb7db0e99b2f19e0b7a20b031743011c9435fcbf3dcea3b3ceb2db4d3f72",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-067",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Regression analysis can be learned via least squares without the likelihood function, and the likelihood function does not require regression analysis first."
+    },
+    "cache_key": "8878028b336777afdfff221e39d4f48b271a3510687bd47a9903368f2bebde37",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-067",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "A likelihood function evaluates the probability of observed sample data given parameter values, so understanding what a sample is must come first."
+    },
+    "cache_key": "565dcbecab713d0a2a6fec45e5ec021158872c0fe274b634c13331e782f0c780",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-067",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "The likelihood function underlies probabilistic classifiers such as naive Bayes, so learning it first materially aids understanding statistical classification."
+    },
+    "cache_key": "b03fe896ca664a25d5f114e84564d7a565d90f0a6b162744dc159898caf0e815",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-067",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Statistical hypothesis testing is typically built on sampling distributions and p-values, and the likelihood function is not required to understand its core concepts."
+    },
+    "cache_key": "66748ef84c7ce9f97e44b4716eaa653b73f0ff8ed9b5bb8d4b28f6124fc7c463",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-067",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Statistical population underlies the probability model whose parameters the likelihood function evaluates."
+    },
+    "cache_key": "661a1e31aa0249b2b995f207a56dee725a16482a2838ed5a6ec018f11b917536",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-067",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Likelihood functions belong to parameter estimation while Type I and II errors belong to hypothesis-testing decisions, so neither is required to understand the other."
+    },
+    "cache_key": "e9e481ea2d1fb930b25b2aa6eb1d9f75bf3b7e6e39ee42afa896e9a109031a68",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-071",
+    "b": "AL-DM-083",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "A Naive Bayes classifier is a specific probabilistic algorithm whose operational context and learning objectives are fundamentally established within the broader framework of machine learning."
+    },
+    "cache_key": "7647979554cbc628e0d3aed91ee5451ba2f3cccc2dc300a318aa45a01f8c81d1",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-071",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "Precision and recall presuppose familiarity with classification, predictions, and error types that are introduced in machine learning."
+    },
+    "cache_key": "a993aa743a4226896a85866655d19933bbd73696b10eacd167d052d1eb5e0061",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-071",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Grasping foundational machine learning concepts like supervised training and generalization is necessary to understand how random forests ensemble decision trees."
+    },
+    "cache_key": "a6d6d2a4222f9a95fbc59419f430aa5f561701f5b27964e2d486e5632e2c2c5e",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-071",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Regression analysis is a standalone statistical technique that predates and is often taught within machine learning, so neither is a concrete learning prerequisite for the other."
+    },
+    "cache_key": "520b4ad4a0864d0d1a6120fb9bb1c2654f3ad5a00a1101def817303fc7acb1ff",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-071",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Grasping the statistical notion of a sample materially facilitates understanding training data, test sets, and sampling procedures central to machine learning."
+    },
+    "cache_key": "7317f634137a30618382325ce073d974e88be7d95d63bd651dad6bd8c3dddf88",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-071",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Machine learning introduces supervised learning concepts that materially facilitate understanding statistical classification as a specific task."
+    },
+    "cache_key": "10de4032d7722ddd384043ff32a11d42c102d6d9c223fe211a2bb83c4ebe7a73",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-071",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.65,
+      "explanation": "Statistical hypothesis testing builds foundational inference skills that materially facilitate understanding model evaluation in machine learning."
+    },
+    "cache_key": "43c509db1f5ac3873aa4ef87826eb966bf002138732f1ddc5223a71915d383e3",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-071",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.65,
+      "explanation": "Statistical population is a foundational statistics concept that materially facilitates understanding sampling, training data, and generalization in machine learning."
+    },
+    "cache_key": "6f9d8058ed2710e752e9b8d8c1871569a071eac250f744b734022b39d46c9de6",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-071",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Type I and II errors stem from statistical hypothesis testing and can be learned without machine learning, while machine learning does not require them as a prerequisite."
+    },
+    "cache_key": "0197903c34a984b747b23d8ba99f28074b12ce27babaf77027021366d850cbd0",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-083",
+    "b": "AL-DM-092",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Precision and recall are classifier evaluation metrics independent of any specific model, so neither concept requires the other to be learned first."
+    },
+    "cache_key": "eac1ef0f66cd3a97a959116702af0330f44a25b167a413f9a356a6ca0ea41634",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-083",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Neither classifier requires understanding the other, as both build independently on basic classification and probability concepts."
+    },
+    "cache_key": "989f56e77d55e068c93684898722a9aae169e0e91c92438218df0d60fc05c157",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-083",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Naive Bayes relies on probability and Bayes' theorem, while regression analysis models relationships between variables; neither is a concrete learning prerequisite for the other."
+    },
+    "cache_key": "1a173cbdef5541f33bf898906db765e9f2acfc5b4fea3f2fa7c0914924396c87",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-083",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "A sample provides the observed data from which a Naive Bayes classifier estimates prior and conditional probabilities."
+    },
+    "cache_key": "79cebb3334beeba40179c2d18040b267f96f79a66a3bcfbef6e342192ddde208",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-083",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "Statistical classification defines the general task that the Naive Bayes classifier instantiates, so the broader concept must be understood first."
+    },
+    "cache_key": "f18964958d1bcf54f7d05b896dbeff9fa72294815bb848a050e3f21dfb74a1eb",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-083",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Both rely on probability foundations, but neither is a concrete learning prerequisite for the other."
+    },
+    "cache_key": "bbb1738f004f2e103acf997dbcd407e5f8f6d2449d109c54ce0d564349c70e75",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-083",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.6,
+      "explanation": "Naive Bayes se aprende con probabilidad condicional y datos de entrenamiento; la noción de población estadística no es un paso concreto necesario para entenderlo."
+    },
+    "cache_key": "31ba2519a3f6561cf134c735501e66353fe0e3d3647515d646a0b74d8908f14e",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-083",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Naive Bayes rests on Bayes' theorem and conditional independence, while type I and II errors are general evaluation concepts that neither underpin nor require that specific classifier."
+    },
+    "cache_key": "f558a502fc50defd20c4830db29791255d0a84190ec8e886678c25b282bcea5e",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-092",
+    "b": "AL-DM-099",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Precision and recall are evaluation metrics while random forest is a learning algorithm; neither is needed to understand the other."
+    },
+    "cache_key": "4b60dbaa42ef014aff5d933dbf22e44703689bf9ff61b5bc51b409cb18bbcdf9",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-092",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.95,
+      "explanation": "Precision and recall evaluate discrete classification outcomes via a confusion matrix while regression analysis models continuous target variables, requiring entirely distinct foundational knowledge."
+    },
+    "cache_key": "2706916deb7872377669251a08a5b293b0fd7771ca30406ce730f5b31f15f57f",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-092",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Precision and recall are classification evaluation metrics computed from prediction counts, while a statistical sample is a basic data-collection concept with no concrete learning dependency between them."
+    },
+    "cache_key": "92e53a89f396124ac6ee5b1ef77213d263fcbe3e45179e98d5d928c87b552623",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-092",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.92,
+      "explanation": "Precision and recall measure classification outcomes (true/false positives, negatives) that only exist within the framework of statistical classification."
+    },
+    "cache_key": "f8a7adb6578a7ed0d6ec4586b887a24cbcbb9c2ad6a6ba59390312b5419fe334",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-092",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.93,
+      "explanation": "Precision and recall are classification evaluation metrics while statistical hypothesis testing is a general inference procedure; neither is needed to learn the other."
+    },
+    "cache_key": "d04e3a85c6a9cb658c598642427ae44767935ae3d21f69711f3fb89382f6a877",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-092",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.9,
+      "explanation": "Precision and recall are classification evaluation metrics, while statistical population is a foundational sampling concept; neither is needed to understand the other."
+    },
+    "cache_key": "88887e7e9b05e7da6b94f695aef26c58a5e53dc22df00f810459f441da7ed1cf",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-092",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.9,
+      "explanation": "Type I and II errors (falsi positivi/negativi) sono la base della matrice di confusione da cui si ricavano precision e recall."
+    },
+    "cache_key": "0924ee2236a002974d41e9fd4122d00d80eb99aeec3014d7b2eeebebd8cda1a6",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-099",
+    "b": "AL-DM-101",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.85,
+      "explanation": "Random forest builds primarily on decision trees and ensembling, while regression analysis is a separate supervised-learning method neither required for nor dependent on it."
+    },
+    "cache_key": "9650134059c9d072a53959fef35d2675f70707cd28174c4cc5efa55fbd554f8d",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-099",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "Random forest builds each tree on a bootstrap sample, so the statistical notion of a sample is needed to understand its construction."
+    },
+    "cache_key": "2ff9e6157a9d77b6fb7b4858488329b4216bb8f42b8084856a042a9d7beaacb0",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-099",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "Random forest is an algorithm for the task of statistical classification, so the general concept of classification must be understood before studying this specific method."
+    },
+    "cache_key": "aebae22ab40cd05455bb65cf460491abb358f6c9b1e8af67a9be329550ac776d",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-099",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Random forests build on decision trees and ensemble aggregation, while hypothesis testing rests on sampling distributions and p-values, with no concrete learning dependency between them."
+    },
+    "cache_key": "26a698972b57a2b33ba985e664e0dd0106971f593a761ee571c73356b8ff649d",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-099",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Statistical population underpins the sampling intuition behind bootstrap aggregation used in random forests."
+    },
+    "cache_key": "54184ded397065f0a3214e3cb479999eb4a861e1e5fe09079368c2b9da6a43e0",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-099",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.92,
+      "explanation": "Random forests are an ensemble learning method, while type I and type II errors are hypothesis-testing concepts; neither must be learned before the other."
+    },
+    "cache_key": "7d4774410ac6cf7d36ed0ad6328162524fec047ff522ba23b76d9eee57f83a75",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-101",
+    "b": "AL-DM-102",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Understanding what a sample is materially facilitates grasping how regression models are fitted to observed data and generalized to a population."
+    },
+    "cache_key": "42d33c888477cc19a9ea5385e61c93cc5a36f09b5e5729d03c8a94eed87f1c84",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-101",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.6,
+      "explanation": "Regression analysis introduces model fitting, loss functions, and parameter estimation that materially facilitate understanding linear and probabilistic classifiers within statistical classification."
+    },
+    "cache_key": "c96c2e52221be1bdacfd37de9b0abdb82eb6916aab408b048030802daa02f11d",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-101",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Statistical hypothesis testing provides the inference framework used to assess regression coefficient significance."
+    },
+    "cache_key": "5189b36218b0df0161e368a133796e0e5bd1f6f67ae9288afbefee1af132b9b0",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-101",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.85,
+      "explanation": "Understanding the statistical population is necessary to grasp sampling, estimation, and inference that give regression analysis its meaning and validity."
+    },
+    "cache_key": "227012c2cfac6f3a40c7f8c96a8c932db7a43149543a0a3eb05416852caecf1a",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-101",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.75,
+      "explanation": "Type I and II errors are core to hypothesis testing, which is used to interpret regression coefficients and model significance."
+    },
+    "cache_key": "77d7241ce2aeb91cad630173f0910254b27b2a341f2f2b93be729345a6fbf136",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-102",
+    "b": "AL-DM-110",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Statistical classification trains and evaluates models on samples of labeled data, so understanding what a sample is materially frames the data setup even though sampling theory itself is not strictly required."
+    },
+    "cache_key": "97872267eeb9c9cfaa652e7c05e5f51e8966e8cf9aaa3de84b073b26f14c43c7",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-102",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "Statistical hypothesis testing builds directly on the concepts of samples, sampling variability, and sampling distributions, so understanding samples is necessary to comprehend how tests are formulated and interpreted."
+    },
+    "cache_key": "6c7e84ece625d864997aad8aa6688cf4e4b30d882b8c6115d080bce5f9b88ed6",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-102",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.95,
+      "explanation": "A sample is defined as a subset drawn from a statistical population, so the population concept must be understood first."
+    },
+    "cache_key": "3c417a7e63265f1eb67a42349b57e0bdc01bc217f02fe30d3da784ea2b79acb0",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-102",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.8,
+      "explanation": "Type I and II errors arise from decisions made on sample data, so understanding what a sample is and how it relates to the population is needed to grasp hypothesis testing errors."
+    },
+    "cache_key": "2e4e24e4834f123823b39070a379b331cae86b4851e16776e4325d1e80b9598d",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-110",
+    "b": "AL-DM-112",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.8,
+      "explanation": "Classification builds on decision rules and loss functions while hypothesis testing concerns evidence against null models; neither is needed to learn the other."
+    },
+    "cache_key": "f994589c4d83c5fb75e986d965130117bd8939ab5434189027661fc40201e73e",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-110",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "helpful",
+      "confidence": 0.7,
+      "explanation": "Understanding the statistical population from which training and test samples are drawn materially facilitates grasping generalization and evaluation in statistical classification."
+    },
+    "cache_key": "b14a3d5bb88c7f43ee866596c62fab1b20cb85ea267f62565aef497f8e288ecd",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-110",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "NONE",
+      "strength": null,
+      "confidence": 0.7,
+      "explanation": "Statistical classification can be understood through decision boundaries and algorithms without type I/II errors, and those errors stem from hypothesis testing independently."
+    },
+    "cache_key": "f04081546692ae4e414a62af9326a11abde76a5039c1dd7e1cced1074d5d5b03",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-112",
+    "b": "AL-DM-114",
+    "result": {
+      "relation": "B_TO_A",
+      "strength": "required",
+      "confidence": 0.9,
+      "explanation": "Hypothesis testing makes claims about parameters of a statistical population, so understanding what a population is is needed to grasp the purpose and logic of the tests."
+    },
+    "cache_key": "ac1b568d23b3faa1eb9f0c12220cd59a5686cb034df317455ead64036c9ec679",
+    "source": "p6_1b"
+  },
+  {
+    "a": "AL-DM-112",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.98,
+      "explanation": "Type I and type II errors are defined within the framework of statistical hypothesis testing, so testing must be learned first."
+    },
+    "cache_key": "ad24cbdf93b8642fca9009173fe7da6e27d33a43fbb3bbc2c4266d823e2733a3",
+    "source": "p6_1a"
+  },
+  {
+    "a": "AL-DM-114",
+    "b": "AL-DM-119",
+    "result": {
+      "relation": "A_TO_B",
+      "strength": "required",
+      "confidence": 0.85,
+      "explanation": "Type I and II errors arise in hypothesis testing about population parameters, so understanding what a statistical population is is needed to grasp what the errors refer to."
+    },
+    "cache_key": "7bffff524948558484a35e1977e267d614445f1b280a5bf3101b1cdbb69dce0f",
+    "source": "p6_1b"
+  }
+]

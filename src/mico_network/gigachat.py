@@ -1,4 +1,4 @@
-"""Cloud.ru P6.1a only. Count every transmission, including model checks."""
+"""Cloud.ru GigaChat. Count every transmission, including model checks."""
 
 import json
 import uuid
@@ -11,12 +11,15 @@ LIMIT = 300
 
 
 class AttemptLedger(UsageLedger):
+    attempt_limit: int | None = None
+
     def reserve(self, maximum, **fields):
         with self._locked() as (fp, spent):
             self._check(spent, maximum)
             fp.seek(0)
-            if sum(json.loads(line)["state"] == "reserved" for line in fp) >= LIMIT:
-                raise BudgetExceeded("P6.1a attempt limit reached")
+            limit = LIMIT if self.attempt_limit is None else self.attempt_limit
+            if sum(json.loads(line)["state"] == "reserved" for line in fp) >= limit:
+                raise BudgetExceeded("GigaChat attempt limit reached")
             request_id = uuid.uuid4().hex
             self._append(fp, dict(fields, request_id=request_id, state="reserved", cost_rub=maximum))
             return request_id

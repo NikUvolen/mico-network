@@ -1,0 +1,140 @@
+{
+  "concepts": [
+    {
+      "id": "AL-DM-005",
+      "name": "Anomaly detection"
+    },
+    {
+      "id": "AL-DM-007",
+      "name": "Arithmetic mean"
+    },
+    {
+      "id": "AL-DM-008",
+      "name": "Artificial neural network"
+    },
+    {
+      "id": "AL-DM-009",
+      "name": "Association rule learning"
+    },
+    {
+      "id": "AL-DM-011",
+      "name": "Bayes' theorem"
+    },
+    {
+      "id": "AL-DM-012",
+      "name": "Bayesian network"
+    },
+    {
+      "id": "AL-DM-014",
+      "name": "Boosting (machine learning)"
+    },
+    {
+      "id": "AL-DM-017",
+      "name": "Central tendency"
+    },
+    {
+      "id": "AL-DM-019",
+      "name": "Cluster analysis"
+    },
+    {
+      "id": "AL-DM-021",
+      "name": "Conditional independence"
+    },
+    {
+      "id": "AL-DM-022",
+      "name": "Conditional probability"
+    },
+    {
+      "id": "AL-DM-023",
+      "name": "Conditional probability distribution"
+    },
+    {
+      "id": "AL-DM-024",
+      "name": "Confidence interval"
+    },
+    {
+      "id": "AL-DM-026",
+      "name": "Correlation and dependence"
+    },
+    {
+      "id": "AL-DM-031",
+      "name": "Data mining"
+    },
+    {
+      "id": "AL-DM-036",
+      "name": "Decision tree"
+    },
+    {
+      "id": "AL-DM-037",
+      "name": "Decision tree learning"
+    },
+    {
+      "id": "AL-DM-046",
+      "name": "F1 score"
+    },
+    {
+      "id": "AL-DM-066",
+      "name": "Level of measurement"
+    },
+    {
+      "id": "AL-DM-067",
+      "name": "Likelihood function"
+    },
+    {
+      "id": "AL-DM-071",
+      "name": "Machine learning"
+    },
+    {
+      "id": "AL-DM-083",
+      "name": "Naive Bayes classifier"
+    },
+    {
+      "id": "AL-DM-092",
+      "name": "Precision and recall"
+    },
+    {
+      "id": "AL-DM-099",
+      "name": "Random forest"
+    },
+    {
+      "id": "AL-DM-101",
+      "name": "Regression analysis"
+    },
+    {
+      "id": "AL-DM-102",
+      "name": "Sample (statistics)"
+    },
+    {
+      "id": "AL-DM-110",
+      "name": "Statistical classification"
+    },
+    {
+      "id": "AL-DM-112",
+      "name": "Statistical hypothesis testing"
+    },
+    {
+      "id": "AL-DM-114",
+      "name": "Statistical population"
+    },
+    {
+      "id": "AL-DM-119",
+      "name": "Type I and type II errors"
+    }
+  ],
+  "reference_dag": "outputs/graphs/p5/alcpl_reference_dag.gexf",
+  "semantic_graph": "outputs/graphs/p5/alcpl_semantic_graph.gexf",
+  "predicted_dag": "outputs/p6_1b/gigachat_full.gexf",
+  "strict_dag": "outputs/p6_1b/gigachat_strict.gexf",
+  "sha256": {
+    "outputs/p6_1b/gigachat_full.gexf": "25185be41b52c8444a9b7ab7cc2c35a76d9af370c1c2da5e22c0c3abea5de0c0",
+    "outputs/p6_1b/gigachat_strict.gexf": "779b0dffa80096c616721e4c87ecde2882567284246c2284e23ecd7de4643933",
+    "outputs/graphs/p5/alcpl_reference_dag.gexf": "4f06a2dd3dd18013c9c38b6f6bb4fc006c8228bcaabaaf24e583d5b68add194f",
+    "outputs/graphs/p5/alcpl_semantic_graph.gexf": "fff7ea1143938918c83c64a632eb26c89c0c547c8a536c43455501fecbb7fd35",
+    "outputs/p6_1a/responses.json.gz": "5de31e9c8a63235db4c6059b8a30e7a3f8519278efbbf7bd33ede67d5eda4d5b",
+    "outputs/p6_1b/predictions.json": "4cefbd4abeb91b237bf8451d305a0654acf243d3225c4a60630cf137d76c55ae",
+    "experiments/p6_1a/config.json": "17f074694965dbfd51840916796bdf2228af2d7b72174e216cf8f2f133edb26e",
+    "experiments/p5/config.json": "35db87efac312c1a729a19aa69fbccb978bb8b88a2f78127c460c1f077ba5913",
+    "experiments/p5/selection.json": "5025c41c00962bb9a9ec5114c84feeab1e5e20518044284f4092e74cde5e05a3",
+    "data/processed/al_cpl/prerequisites.csv": "5911ec716f44a2f8a4a41b85c2bd5a8605bf9861920516a3438b642e7e59be6d"
+  }
+}
