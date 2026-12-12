@@ -1,4 +1,5 @@
 """Offline P6. Prepare, verify frozen inputs, then run into a new directory."""
+
 import argparse
 import csv
 import io
@@ -25,9 +26,11 @@ def main():
     writer.writeheader()
     writer.writerows(c.record() for c in cases)
     hashes["experiments/p6/config.json"] = sha256_file(SPEC / "config.json")
-    frozen = {"scenarios.csv": buffer.getvalue(),
-              "inputs.json": json.dumps(hashes, indent=2, sort_keys=True)+"\n",
-              "qwen3.csv": matrix.to_csv()}
+    frozen = {
+        "scenarios.csv": buffer.getvalue(),
+        "inputs.json": json.dumps(hashes, indent=2, sort_keys=True) + "\n",
+        "qwen3.csv": matrix.to_csv(),
+    }
     if args.stage == "prepare":
         args.out.mkdir(parents=True, exist_ok=False)
         for name, value in frozen.items():
@@ -35,9 +38,12 @@ def main():
         print(f"Prepared {len(cases)} scenarios")
         return
     for name, value in frozen.items():
-        require((ROOT_DIR / "outputs/p6/design" / name).read_bytes() == value.encode(),
-                f"Design drift: {name}")
+        require(
+            (ROOT_DIR / "outputs/p6/design" / name).read_bytes() == value.encode(),
+            f"Design drift: {name}",
+        )
     from mico_network.p6.experiment import run
+
     args.out.mkdir(parents=True, exist_ok=False)
     run(args.out, config, cases, full, strict, semantic, matrix)
 

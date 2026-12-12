@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+    "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" >
+<svg contentScriptType="text/ecmascript" width="725.5945"
+     xmlns:xlink="http://www.w3.org/1999/xlink" zoomAndPan="magnify"
+     contentStyleType="text/css"
+     viewBox="-44.474541 -13.000000 725.594482 305.000000" height="305.0"
+     preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"
+     version="1.1">
+    <g id="edges">
+        <path fill="none" stroke-width="5.0"
+              d="M 22.000000,135.000000 L 152.000000,135.000000"
+              class="id_AL-DM-012 id_AL-DM-011" stroke-opacity="0.8980392"
+              stroke="#8391a5"/>
+        <path fill="none" stroke-width="5.0"
+              d="M 243.000000,135.000000 L 373.000000,135.000000"
+              class="id_AL-DM-011 id_AL-DM-022" stroke-opacity="0.8980392"
+              stroke="#8391a5"/>
+        <path fill="none" stroke-width="5.0"
+              d="M 442.000000,135.000000 L 583.000000,135.000000"
+              class="id_AL-DM-022 id_AL-DM-023" stroke-opacity="0.8980392"
+              stroke="#8391a5"/>
+        <path fill="none" stroke-width="5.0"
+              d="M 630.000000,157.000000 L 630.000000,223.000000"
+              class="id_AL-DM-023 id_AL-DM-026" stroke-opacity="0.8980392"
+              stroke="#8391a5"/>
+        <path fill="none" stroke-width="5.0"
+              d="M 188.000000,270.000000 L 47.000000,270.000000"
+              class="id_AL-DM-066 id_AL-DM-024" stroke-opacity="0.8980392"
+              stroke="#8391a5"/>
+        <path fill="none" stroke-width="5.0"
+              d="M 398.000000,270.000000 L 257.000000,270.000000"
+              class="id_AL-DM-009 id_AL-DM-066" stroke-opacity="0.8980392"
+              stroke="#8391a5"/>
+        <path fill="none" stroke-width="5.0"
+              d="M 608.000000,270.000000 L 467.000000,270.000000"
+              class="id_AL-DM-026 id_AL-DM-009" stroke-opacity="0.8980392"
+              stroke="#8391a5"/>
+    </g>
+    <g id="arrows">
+        <polyline fill="#8391a5" fill-opacity="0.8980392"
+                  class="id_AL-DM-012 id_AL-DM-011"
+                  points="177.000000,135.000000 152.000000,147.500000 152.000000,122.500000"
+                  stroke="none"/>
+        <polyline fill="#8391a5" fill-opacity="0.8980392"
+                  class="id_AL-DM-011 id_AL-DM-022"
+                  points="398.000000,135.000000 373.000000,147.500000 373.000000,122.500000"
+                  stroke="none"/>
+        <polyline fill="#8391a5" fill-opacity="0.8980392"
+                  class="id_AL-DM-022 id_AL-DM-023"
+                  points="608.000000,135.000000 583.000000,147.500000 583.000000,122.500000"
+                  stroke="none"/>
+        <polyline fill="#8391a5" fill-opacity="0.8980392"
+                  class="id_AL-DM-023 id_AL-DM-026"
+                  points="630.000000,248.000000 617.500000,223.000000 642.500000,223.000000"
+                  stroke="none"/>
+        <polyline fill="#8391a5" fill-opacity="0.8980392"
+                  class="id_AL-DM-066 id_AL-DM-024"
+                  points="22.000000,270.000000 47.000000,257.500000 47.000000,282.500000"
+                  stroke="none"/>
+        <polyline fill="#8391a5" fill-opacity="0.8980392"
+                  class="id_AL-DM-009 id_AL-DM-066"
+                  points="232.000000,270.000000 257.000000,257.500000 257.000000,282.500000"
+                  stroke="none"/>
+        <polyline fill="#8391a5" fill-opacity="0.8980392"
+                  class="id_AL-DM-026 id_AL-DM-009"
+                  points="442.000000,270.000000 467.000000,257.500000 467.000000,282.500000"
+                  stroke="none"/>
+    </g>
+    <g id="nodes">
+        <circle fill-opacity="1.0" fill="#774cc3" r="30.36" cx="210.0"
+                class="id_AL-DM-011" cy="135.0" stroke="#3b2661"
+                stroke-opacity="1.0" stroke-width="5.2799997"/>
+        <circle fill-opacity="1.0" fill="#ef763b" r="20.24" cx="0.0"
+                class="id_AL-DM-012" cy="135.0" stroke="#773b1d"
+                stroke-opacity="1.0" stroke-width="3.52"/>
+        <circle fill-opacity="1.0" fill="#20a497" r="20.24" cx="420.0"
+                class="id_AL-DM-022" cy="135.0" stroke="#10524b"
+                stroke-opacity="1.0" stroke-width="3.52"/>
+        <circle fill-opacity="1.0" fill="#20a497" r="20.24" cx="630.0"
+                class="id_AL-DM-023" cy="135.0" stroke="#10524b"
+                stroke-opacity="1.0" stroke-width="3.52"/>
+        <circle fill-opacity="1.0" fill="#20a497" r="20.24" cx="0.0"
+                class="id_AL-DM-024" cy="270.0" stroke="#10524b"
+                stroke-opacity="1.0" stroke-width="3.52"/>
+        <circle fill-opacity="1.0" fill="#20a497" r="20.24" cx="210.0"
+                class="id_AL-DM-066" cy="270.0" stroke="#10524b"
+                stroke-opacity="1.0" stroke-width="3.52"/>
+        <circle fill-opacity="1.0" fill="#20a497" r="20.24" cx="420.0"
+                class="id_AL-DM-009" cy="270.0" stroke="#10524b"
+                stroke-opacity="1.0" stroke-width="3.52"/>
+        <circle fill-opacity="1.0" fill="#20a497" r="20.24" cx="630.0"
+                class="id_AL-DM-026" cy="270.0" stroke="#10524b"
+                stroke-opacity="1.0" stroke-width="3.52"/>
+        <circle fill-opacity="1.0" fill="#bcc6d3" r="11.96" cx="0.0"
+                class="id_AL-DM-114" cy="-0.0" stroke="#5e6369"
+                stroke-opacity="1.0" stroke-width="2.08"/>
+        <circle fill-opacity="1.0" fill="#774cc3" r="11.96" cx="210.0"
+                class="id_AL-DM-021" cy="-0.0" stroke="#3b2661"
+                stroke-opacity="1.0" stroke-width="2.08"/>
+        <circle fill-opacity="1.0" fill="#bcc6d3" r="11.96" cx="420.0"
+                class="id_AL-DM-017" cy="-0.0" stroke="#5e6369"
+                stroke-opacity="1.0" stroke-width="2.08"/>
+        <circle fill-opacity="1.0" fill="#bcc6d3" r="11.96" cx="630.0"
+                class="id_AL-DM-067" cy="-0.0" stroke="#5e6369"
+                stroke-opacity="1.0" stroke-width="2.08"/>
+    </g>
+    <g id="node-labels-outline">
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.9490196"
+              fill="none" font-weight="bold" stroke-width="2.0"
+              font-family="Arial" class="id_AL-DM-011" x="210.0"
+              stroke-linejoin="round" y="140.28584" font-size="16">
+            2 Bayes
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.9490196"
+              fill="none" font-weight="bold" stroke-width="2.0"
+              font-family="Arial" class="id_AL-DM-012" x="0.0"
+              stroke-linejoin="round" y="140.28584" font-size="16">
+            1 Bayes net
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.9490196"
+              fill="none" font-weight="bold" stroke-width="2.0"
+              font-family="Arial" class="id_AL-DM-022" x="420.0"
+              stroke-linejoin="round" y="140.28584" font-size="16">
+            3 Cond. prob.
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.9490196"
+              fill="none" font-weight="bold" stroke-width="2.0"
+              font-family="Arial" class="id_AL-DM-023" x="630.0"
+              stroke-linejoin="round" y="140.28584" font-size="16">
+            4 Cond. distr.
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.9490196"
+              fill="none" font-weight="bold" stroke-width="2.0"
+              font-family="Arial" class="id_AL-DM-024" x="0.0"
+              stroke-linejoin="round" y="275.28583" font-size="16">
+            8 Interval
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.9490196"
+              fill="none" font-weight="bold" stroke-width="2.0"
+              font-family="Arial" class="id_AL-DM-066" x="210.0"
+              stroke-linejoin="round" y="275.28583" font-size="16">
+            7 Scale
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.9490196"
+              fill="none" font-weight="bold" stroke-width="2.0"
+              font-family="Arial" class="id_AL-DM-009" x="420.0"
+              stroke-linejoin="round" y="275.28583" font-size="16">
+            6 Rules
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.9490196"
+              fill="none" font-weight="bold" stroke-width="2.0"
+              font-family="Arial" class="id_AL-DM-026" x="630.0"
+              stroke-linejoin="round" y="275.28583" font-size="16">
+            5 Correlation
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.9490196"
+              fill="none" font-weight="bold" stroke-width="2.0"
+              font-family="Arial" class="id_AL-DM-114" x="0.0"
+              stroke-linejoin="round" y="5.285843" font-size="16">
+            Population
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.9490196"
+              fill="none" font-weight="bold" stroke-width="2.0"
+              font-family="Arial" class="id_AL-DM-021" x="210.0"
+              stroke-linejoin="round" y="5.285843" font-size="16">
+            Cond. indep.
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.9490196"
+              fill="none" font-weight="bold" stroke-width="2.0"
+              font-family="Arial" class="id_AL-DM-017" x="420.0"
+              stroke-linejoin="round" y="5.285843" font-size="16">
+            Centr. tend.
+        </text>
+        <text stroke="#ffffff" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="0.9490196"
+              fill="none" font-weight="bold" stroke-width="2.0"
+              font-family="Arial" class="id_AL-DM-067" x="630.0"
+              stroke-linejoin="round" y="5.285843" font-size="16">
+            Likelihood
+        </text>
+    </g>
+    <g id="node-labels">
+        <text font-size="16" x="210.0" y="140.28584" fill-opacity="1.0"
+              fill="#142239" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-011" font-weight="bold">
+            2 Bayes
+        </text>
+        <text font-size="16" x="0.0" y="140.28584" fill-opacity="1.0"
+              fill="#142239" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-012" font-weight="bold">
+            1 Bayes net
+        </text>
+        <text font-size="16" x="420.0" y="140.28584" fill-opacity="1.0"
+              fill="#142239" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-022" font-weight="bold">
+            3 Cond. prob.
+        </text>
+        <text font-size="16" x="630.0" y="140.28584" fill-opacity="1.0"
+              fill="#142239" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-023" font-weight="bold">
+            4 Cond. distr.
+        </text>
+        <text font-size="16" x="0.0" y="275.28583" fill-opacity="1.0"
+              fill="#142239" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-024" font-weight="bold">
+            8 Interval
+        </text>
+        <text font-size="16" x="210.0" y="275.28583" fill-opacity="1.0"
+              fill="#142239" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-066" font-weight="bold">
+            7 Scale
+        </text>
+        <text font-size="16" x="420.0" y="275.28583" fill-opacity="1.0"
+              fill="#142239" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-009" font-weight="bold">
+            6 Rules
+        </text>
+        <text font-size="16" x="630.0" y="275.28583" fill-opacity="1.0"
+              fill="#142239" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-026" font-weight="bold">
+            5 Correlation
+        </text>
+        <text font-size="16" x="0.0" y="5.285843" fill-opacity="1.0"
+              fill="#142239" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-114" font-weight="bold">
+            Population
+        </text>
+        <text font-size="16" x="210.0" y="5.285843" fill-opacity="1.0"
+              fill="#142239" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-021" font-weight="bold">
+            Cond. indep.
+        </text>
+        <text font-size="16" x="420.0" y="5.285843" fill-opacity="1.0"
+              fill="#142239" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-017" font-weight="bold">
+            Centr. tend.
+        </text>
+        <text font-size="16" x="630.0" y="5.285843" fill-opacity="1.0"
+              fill="#142239" font-family="Arial" style="text-anchor: middle;"
+              class="id_AL-DM-067" font-weight="bold">
+            Likelihood
+        </text>
+    </g>
+</svg>

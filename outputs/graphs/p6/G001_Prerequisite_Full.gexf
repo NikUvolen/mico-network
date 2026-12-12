@@ -1,0 +1,238 @@
+<gexf xmlns:viz="http://www.gexf.net/1.2draft/viz" xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta>
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="concept" type="string" />
+      <attribute id="1" title="scenario" type="string" />
+      <attribute id="2" title="strategy" type="string" />
+      <attribute id="3" title="step" type="long" />
+      <attribute id="4" title="answer" type="string" />
+      <attribute id="5" title="random_step" type="boolean" />
+      <attribute id="6" title="true_root" type="boolean" />
+      <attribute id="7" title="hypothesis" type="boolean" />
+    </attributes>
+    <nodes>
+      <node id="AL-DM-022" label="2 Cond. prob.">
+        <viz:color r="32" g="164" b="151" a="1.0" />
+        <viz:size value="22.0" />
+        <viz:position x="0.0" y="0.0" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Conditional probability" />
+          <attvalue for="1" value="G001" />
+          <attvalue for="2" value="Prerequisite Full" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="correct" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="false" />
+          <attvalue for="7" value="false" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-023" label="3 Cond. distr.">
+        <viz:color r="32" g="164" b="151" a="1.0" />
+        <viz:size value="22.0" />
+        <viz:position x="210.0" y="0.0" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Conditional probability distribution" />
+          <attvalue for="1" value="G001" />
+          <attvalue for="2" value="Prerequisite Full" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="correct" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="false" />
+          <attvalue for="7" value="false" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-066" label="4 Scale">
+        <viz:color r="32" g="164" b="151" a="1.0" />
+        <viz:size value="22.0" />
+        <viz:position x="420.0" y="0.0" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Level of measurement" />
+          <attvalue for="1" value="G001" />
+          <attvalue for="2" value="Prerequisite Full" />
+          <attvalue for="3" value="4" />
+          <attvalue for="4" value="correct" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="false" />
+          <attvalue for="7" value="false" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-101" label="5 Regression">
+        <viz:color r="32" g="164" b="151" a="1.0" />
+        <viz:size value="22.0" />
+        <viz:position x="630.0" y="0.0" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Regression analysis" />
+          <attvalue for="1" value="G001" />
+          <attvalue for="2" value="Prerequisite Full" />
+          <attvalue for="3" value="5" />
+          <attvalue for="4" value="correct" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="false" />
+          <attvalue for="7" value="false" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-102" label="6 Sample">
+        <viz:color r="32" g="164" b="151" a="1.0" />
+        <viz:size value="22.0" />
+        <viz:position x="840.0" y="0.0" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Sample (statistics)" />
+          <attvalue for="1" value="G001" />
+          <attvalue for="2" value="Prerequisite Full" />
+          <attvalue for="3" value="6" />
+          <attvalue for="4" value="correct" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="false" />
+          <attvalue for="7" value="false" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-031" label="1 Mining">
+        <viz:color r="239" g="118" b="59" a="1.0" />
+        <viz:size value="33.0" />
+        <viz:position x="0.0" y="-135.0" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Data mining" />
+          <attvalue for="1" value="G001" />
+          <attvalue for="2" value="Prerequisite Full" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="wrong" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="false" />
+          <attvalue for="7" value="true" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-009" label="Rules">
+        <viz:color r="188" g="198" b="211" a="1.0" />
+        <viz:size value="13.0" />
+        <viz:position x="210.0" y="-135.0" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Association rule learning" />
+          <attvalue for="1" value="G001" />
+          <attvalue for="2" value="Prerequisite Full" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="idle" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="false" />
+          <attvalue for="7" value="false" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-005" label="Anomaly">
+        <viz:color r="119" g="76" b="195" a="1.0" />
+        <viz:size value="13.0" />
+        <viz:position x="420.0" y="-135.0" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Anomaly detection" />
+          <attvalue for="1" value="G001" />
+          <attvalue for="2" value="Prerequisite Full" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="idle" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="true" />
+          <attvalue for="7" value="false" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-110" label="7 Classif.">
+        <viz:color r="32" g="164" b="151" a="1.0" />
+        <viz:size value="22.0" />
+        <viz:position x="840.0" y="-135.0" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Statistical classification" />
+          <attvalue for="1" value="G001" />
+          <attvalue for="2" value="Prerequisite Full" />
+          <attvalue for="3" value="7" />
+          <attvalue for="4" value="correct" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="false" />
+          <attvalue for="7" value="false" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-008" label="Neural net">
+        <viz:color r="188" g="198" b="211" a="1.0" />
+        <viz:size value="13.0" />
+        <viz:position x="0.0" y="-270.0" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Artificial neural network" />
+          <attvalue for="1" value="G001" />
+          <attvalue for="2" value="Prerequisite Full" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="idle" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="false" />
+          <attvalue for="7" value="false" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-083" label="Naive Bayes">
+        <viz:color r="188" g="198" b="211" a="1.0" />
+        <viz:size value="13.0" />
+        <viz:position x="210.0" y="-270.0" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Naive Bayes classifier" />
+          <attvalue for="1" value="G001" />
+          <attvalue for="2" value="Prerequisite Full" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="idle" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="false" />
+          <attvalue for="7" value="false" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-019" label="Clusters">
+        <viz:color r="188" g="198" b="211" a="1.0" />
+        <viz:size value="13.0" />
+        <viz:position x="420.0" y="-270.0" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Cluster analysis" />
+          <attvalue for="1" value="G001" />
+          <attvalue for="2" value="Prerequisite Full" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="idle" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="false" />
+          <attvalue for="7" value="false" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-099" label="Forest">
+        <viz:color r="188" g="198" b="211" a="1.0" />
+        <viz:size value="13.0" />
+        <viz:position x="630.0" y="-270.0" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Random forest" />
+          <attvalue for="1" value="G001" />
+          <attvalue for="2" value="Prerequisite Full" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="idle" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="false" />
+          <attvalue for="7" value="false" />
+        </attvalues>
+      </node>
+      <node id="AL-DM-112" label="8 Testing">
+        <viz:color r="32" g="164" b="151" a="1.0" />
+        <viz:size value="22.0" />
+        <viz:position x="840.0" y="-270.0" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Statistical hypothesis testing" />
+          <attvalue for="1" value="G001" />
+          <attvalue for="2" value="Prerequisite Full" />
+          <attvalue for="3" value="8" />
+          <attvalue for="4" value="correct" />
+          <attvalue for="5" value="false" />
+          <attvalue for="6" value="false" />
+          <attvalue for="7" value="false" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="AL-DM-022" target="AL-DM-023" id="0" />
+      <edge source="AL-DM-023" target="AL-DM-066" id="1" />
+      <edge source="AL-DM-066" target="AL-DM-101" id="2" />
+      <edge source="AL-DM-101" target="AL-DM-102" id="3" />
+      <edge source="AL-DM-102" target="AL-DM-110" id="4" />
+      <edge source="AL-DM-031" target="AL-DM-022" id="5" />
+      <edge source="AL-DM-110" target="AL-DM-112" id="6" />
+    </edges>
+  </graph>
+</gexf>
