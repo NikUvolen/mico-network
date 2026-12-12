@@ -35,6 +35,7 @@ uv run pytest
 
 ## Документация
 
+- [P6. Результаты симуляции диагностики пробелов](docs/research/p6-report.md) · [Офлайн-воспроизведение](outputs/p6/README.md)
 - [План исследования](docs/research/research-plan.md)
 - [Текущий статус и передача контекста (STATUS.md)](docs/research/STATUS.md)
 - [Правила для AI-агентов (AGENTS.md)](AGENTS.md)
