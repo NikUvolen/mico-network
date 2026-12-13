@@ -1,0 +1,35 @@
+AL-CPL Dataset · Data Mining
+
+Источник — Chen Liang и соавторы, AL-CPL Dataset
+https://github.com/harrylclc/AL-CPL-dataset
+Ревизия 11397eaa3ea01c5e06fefcfc1c02a84f21164081
+
+Данные и включённые в работу производные материалы AL-CPL в папках
+02_AL_CPL, 03_Prerequisites, 05_Routes и соответствующие иллюстрации
+распространяются на условиях Creative Commons Attribution-NonCommercial-
+ShareAlike 4.0 International (CC BY-NC-SA 4.0).
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Текст лицензии — https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+При распространении необходимо сохранить атрибуцию и ссылку на лицензию,
+указать изменения и использовать ту же лицензию для производных материалов.
+Разрешено некоммерческое использование в соответствии с условиями лицензии.
+
+Преобразования в исследовании Зинкова М. Е. (mico-network)
+Направление приведено от предпосылки ко второму, зависимому понятию
+(из второго столбца исходной пары в первый). Выделено подмножество
+30 понятий. Выполнена транзитивная редукция эталонов. Для выбранных
+понятий получены семантическая сеть, прогнозы связей и иллюстративные
+маршруты симуляции. Подготовлены таблицы, графы и визуализации.
+Прогнозы и синтетические ответы не входят в исходную разметку AL-CPL.
+
+Публикации
+1. Liang C., Ye J., Wang S., Pursel B., Giles C. L. Investigating Active
+Learning for Concept Prerequisite Learning. AAAI, 2018.
+https://doi.org/10.1609/aaai.v32i1.11396
+2. Liang C., Ye J., Zhao H., Pursel B., Giles C. L. Active Learning of
+Strict Partial Orders: A Case Study on Concept Prerequisite Relations. 2018.
+https://arxiv.org/abs/1801.06481
+3. Wang S., Ororbia A. G., Wu Z., Williams K., Liang C., Pursel B.,
+Giles C. L. Using Prerequisites to Extract Concept Maps from Textbooks.
+CIKM, 2016, pp. 317–326. https://doi.org/10.1145/2983323.2983725

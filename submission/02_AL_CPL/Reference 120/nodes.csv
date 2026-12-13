@@ -1,0 +1,121 @@
+Id,Label,concept_key,has_positive_edges,pagerank,betweenness,in_degree,out_degree,total_degree
+AL-DM-001,Accuracy and precision,Accuracy_and_precision,False,0.005537266566344244,0.0,0,0,0
+AL-DM-002,Active learning (machine learning),Active_learning_(machine_learning),False,0.005537266566344244,0.0,0,0,0
+AL-DM-003,AdaBoost,AdaBoost,True,0.0132900222057349,0.0,1,0,1
+AL-DM-004,Alpha–beta pruning,Alpha–beta_pruning,False,0.005537266566344244,0.0,0,0,0
+AL-DM-005,Anomaly detection,Anomaly_detection,True,0.011143945683334697,0.0002848597065945022,2,1,3
+AL-DM-006,Apriori algorithm,Apriori_algorithm,True,0.008390844865003383,0.0,1,0,1
+AL-DM-007,Arithmetic mean,Arithmetic_mean,True,0.005537266566344244,0.0,0,3,3
+AL-DM-008,Artificial neural network,Artificial_neural_network,True,0.007290381289131676,0.0005697194131890044,2,2,4
+AL-DM-009,Association rule learning,Association_rule_learning,True,0.0067140015039122035,0.0001424298532972511,1,2,3
+AL-DM-010,Backpropagation,Backpropagation,True,0.008635697949447895,0.0,1,0,1
+AL-DM-011,Bayes' theorem,Bayes'_theorem,True,0.007297461331355961,0.0001602335849594075,1,2,3
+AL-DM-012,Bayesian network,Bayesian_network,True,0.03170800200444902,0.0,6,0,6
+AL-DM-013,Biclustering,Biclustering,True,0.006437005933062859,0.0,1,0,1
+AL-DM-014,Boosting (machine learning),Boosting_(machine_learning),True,0.009120857858681837,0.0002848597065945022,2,1,3
+AL-DM-015,Bootstrap aggregating,Bootstrap_aggregating,True,0.005537266566344244,0.0,0,1,1
+AL-DM-016,Bootstrapping (statistics),Bootstrapping_(statistics),True,0.005537266566344244,0.0,0,1,1
+AL-DM-017,Central tendency,Central_tendency,True,0.014166656108509278,0.00021364477994587663,3,1,4
+AL-DM-018,Classification rule,Classification_rule,False,0.005537266566344244,0.0,0,0,0
+AL-DM-019,Cluster analysis,Cluster_analysis,True,0.012702267875192418,0.0035607463324312774,2,12,14
+AL-DM-020,Clustering high-dimensional data,Clustering_high-dimensional_data,True,0.006437005933062859,0.0,1,0,1
+AL-DM-021,Conditional independence,Conditional_independence,True,0.007297461331355961,0.0001602335849594075,1,2,3
+AL-DM-022,Conditional probability,Conditional_probability,True,0.005537266566344244,0.0,0,4,4
+AL-DM-023,Conditional probability distribution,Conditional_probability_distribution,True,0.008282981420669482,0.001240326639130228,2,4,6
+AL-DM-024,Confidence interval,Confidence_interval,True,0.013813619927466242,0.0014955134596211365,2,1,3
+AL-DM-025,Confusion matrix,Confusion_matrix,False,0.005537266566344244,0.0,0,0,0
+AL-DM-026,Correlation and dependence,Correlation_and_dependence,True,0.008675226399858802,0.0021364477994587666,2,3,5
+AL-DM-027,Cross-validation (statistics),Cross-validation_(statistics),False,0.005537266566344244,0.0,0,0,0
+AL-DM-028,DBSCAN,DBSCAN,True,0.006437005933062859,0.0,1,0,1
+AL-DM-029,Data analysis,Data_analysis,True,0.005537266566344244,0.0,0,1,1
+AL-DM-030,Data matrix (multivariate statistics),Data_matrix_(multivariate_statistics),False,0.005537266566344244,0.0,0,0,0
+AL-DM-031,Data mining,Data_mining,True,0.02426571238690843,0.0,5,0,5
+AL-DM-032,Data modeling,Data_modeling,False,0.005537266566344244,0.0,0,0,0
+AL-DM-033,Data processing,Data_processing,False,0.005537266566344244,0.0,0,0,0
+AL-DM-034,Data reduction,Data_reduction,False,0.005537266566344244,0.0,0,0,0
+AL-DM-035,Data type,Data_type,False,0.005537266566344244,0.0,0,0,0
+AL-DM-036,Decision tree,Decision_tree,True,0.007236994809497963,0.0005697194131890044,2,2,4
+AL-DM-037,Decision tree learning,Decision_tree_learning,True,0.00984323669265982,0.0008545791197835065,2,2,4
+AL-DM-038,Decision tree model,Decision_tree_model,True,0.008613115275458149,0.0,1,0,1
+AL-DM-039,Descriptive statistics,Descriptive_statistics,True,0.005537266566344244,0.0,0,1,1
+AL-DM-040,Dimensionality reduction,Dimensionality_reduction,True,0.005537266566344244,0.0,0,2,2
+AL-DM-041,Discretization,Discretization,False,0.005537266566344244,0.0,0,0,0
+AL-DM-042,Ensemble learning,Ensemble_learning,True,0.005537266566344244,0.0,0,2,2
+AL-DM-043,Expectation–maximization algorithm,Expectation–maximization_algorithm,True,0.009208716623085197,0.0001424298532972511,1,1,2
+AL-DM-044,Expert system,Expert_system,False,0.005537266566344244,0.0,0,0,0
+AL-DM-045,F-test,F-test,False,0.005537266566344244,0.0,0,0,0
+AL-DM-046,F1 score,F1_score,True,0.022065058641988055,0.0,1,0,1
+AL-DM-047,False positives and false negatives,False_positives_and_false_negatives,True,0.005537266566344244,0.0,0,2,2
+AL-DM-048,Feedforward neural network,Feedforward_neural_network,True,0.008635697949447895,0.0,1,0,1
+AL-DM-049,Fitness function,Fitness_function,True,0.009891170135573047,0.0,1,0,1
+AL-DM-050,Fuzzy clustering,Fuzzy_clustering,True,0.006437005933062859,0.0,1,0,1
+AL-DM-051,Gain (information retrieval),Gain_(information_retrieval),False,0.005537266566344244,0.0,0,0,0
+AL-DM-052,Genetic algorithm,Genetic_algorithm,True,0.01024420631661608,0.0001424298532972511,1,2,3
+AL-DM-053,Gradient descent,Gradient_descent,True,0.01024420631661608,0.0,1,0,1
+AL-DM-054,Hierarchical clustering,Hierarchical_clustering,True,0.006437005933062859,0.0,1,0,1
+AL-DM-055,Hill climbing,Hill_climbing,False,0.005537266566344244,0.0,0,0,0
+AL-DM-056,Histogram,Histogram,False,0.005537266566344244,0.0,0,0,0
+AL-DM-057,Hyperplane,Hyperplane,True,0.005537266566344244,0.0,0,1,1
+AL-DM-058,Hyperplane separation theorem,Hyperplane_separation_theorem,False,0.005537266566344244,0.0,0,0,0
+AL-DM-059,Information retrieval,Information_retrieval,True,0.005537266566344244,0.0,0,1,1
+AL-DM-060,Interquartile range,Interquartile_range,True,0.019658085817159755,0.0,4,0,4
+AL-DM-061,Joint probability distribution,Joint_probability_distribution,True,0.007106246483101523,0.0008961211603285381,1,1,2
+AL-DM-062,K-means clustering,K-means_clustering,True,0.007667127350264532,0.0,2,0,2
+AL-DM-063,K-medoids,K-medoids,True,0.006437005933062859,0.0,1,0,1
+AL-DM-064,Knowledge base,Knowledge_base,False,0.005537266566344244,0.0,0,0,0
+AL-DM-065,Least squares,Least_squares,True,0.00674537900894433,0.0,1,0,1
+AL-DM-066,Level of measurement,Level_of_measurement,True,0.021501579653516522,0.0,3,0,3
+AL-DM-067,Likelihood function,Likelihood_function,True,0.007297461331355961,0.00064093433983763,1,2,3
+AL-DM-068,Linear regression,Linear_regression,True,0.00674537900894433,0.0,1,0,1
+AL-DM-069,Linear separability,Linear_separability,True,0.01024420631661608,7.121492664862555e-05,1,1,2
+AL-DM-070,Local optimum,Local_optimum,False,0.005537266566344244,0.0,0,0,0
+AL-DM-071,Machine learning,Machine_learning,True,0.01157782877934467,0.0017507002801120449,1,8,9
+AL-DM-072,Maxima and minima,Maxima_and_minima,True,0.005537266566344244,0.0,0,1,1
+AL-DM-073,Maximum likelihood,Maximum_likelihood,True,0.00863872453356871,0.00042728955989175326,1,2,3
+AL-DM-074,Median,Median,True,0.005537266566344244,0.0,0,2,2
+AL-DM-075,Minimum description length,Minimum_description_length,False,0.005537266566344244,0.0,0,0,0
+AL-DM-076,Minkowski distance,Minkowski_distance,False,0.005537266566344244,0.0,0,0,0
+AL-DM-077,Missing data,Missing_data,False,0.005537266566344244,0.0,0,0,0
+AL-DM-078,Mixture model,Mixture_model,True,0.009182720787388098,0.0,3,0,3
+AL-DM-079,Mode (statistics),Mode_(statistics),True,0.005537266566344244,0.0,0,1,1
+AL-DM-080,Model selection,Model_selection,False,0.005537266566344244,0.0,0,0,0
+AL-DM-081,Multiclass classification,Multiclass_classification,True,0.007290381289131676,0.0,2,0,2
+AL-DM-082,Mutation (genetic algorithm),Mutation_(genetic_algorithm),True,0.009891170135573047,0.0,1,0,1
+AL-DM-083,Naive Bayes classifier,Naive_Bayes_classifier,True,0.0196228088388979,0.0,6,0,6
+AL-DM-084,Natural selection,Natural_selection,True,0.005537266566344244,0.0,0,1,1
+AL-DM-085,Nonlinear system,Nonlinear_system,False,0.005537266566344244,0.0,0,0,0
+AL-DM-086,Null hypothesis,Null_hypothesis,True,0.005537266566344244,0.0,0,1,1
+AL-DM-087,OPTICS algorithm,OPTICS_algorithm,True,0.006437005933062859,0.0,1,0,1
+AL-DM-088,Outlier,Outlier,True,0.005537266566344244,0.0,0,1,1
+AL-DM-089,Poisson regression,Poisson_regression,True,0.009846836976168793,0.0,2,0,2
+AL-DM-090,Positive and negative predictive values,Positive_and_negative_predictive_values,True,0.007890736441480164,0.0,1,0,1
+AL-DM-091,Posterior probability,Posterior_probability,True,0.007297461331355961,6.528034942790675e-05,1,1,2
+AL-DM-092,Precision and recall,Precision_and_recall,True,0.019445680136600967,0.00064093433983763,3,1,4
+AL-DM-093,Principal component analysis,Principal_component_analysis,True,0.0103487980000565,0.0,2,0,2
+AL-DM-094,Prior probability,Prior_probability,True,0.005537266566344244,0.0,0,1,1
+AL-DM-095,Probability density function,Probability_density_function,True,0.005537266566344244,0.0,0,3,3
+AL-DM-096,Pruning (decision trees),Pruning_(decision_trees),True,0.009720543023310928,0.0,1,0,1
+AL-DM-097,Quartile,Quartile,True,0.005537266566344244,0.0,0,1,1
+AL-DM-098,Query language,Query_language,False,0.005537266566344244,0.0,0,0,0
+AL-DM-099,Random forest,Random_forest,True,0.021487892398990523,0.0,4,0,4
+AL-DM-100,Receiver operating characteristic,Receiver_operating_characteristic,True,0.006060259871930004,0.0,1,0,1
+AL-DM-101,Regression analysis,Regression_analysis,True,0.007106246483101523,0.00035607463324312775,1,5,6
+AL-DM-102,Sample (statistics),Sample_(statistics),True,0.007890736441480164,0.0005697194131890044,1,1,2
+AL-DM-103,Sampling (statistics),Sampling_(statistics),True,0.007890736441480164,0.0,1,0,1
+AL-DM-104,Semi-supervised learning,Semi-supervised_learning,False,0.005537266566344244,0.0,0,0,0
+AL-DM-105,Sensitivity and specificity,Sensitivity_and_specificity,True,0.008413729747065921,0.0,2,0,2
+AL-DM-106,Signal-to-noise ratio,Signal-to-noise_ratio,False,0.005537266566344244,0.0,0,0,0
+AL-DM-107,Single-linkage clustering,Single-linkage_clustering,True,0.006437005933062859,0.0,1,0,1
+AL-DM-108,Spectral clustering,Spectral_clustering,True,0.008790475808198778,0.0,2,0,2
+AL-DM-109,Standard deviation,Standard_deviation,True,0.005537266566344244,0.0,0,3,3
+AL-DM-110,Statistical classification,Statistical_classification,True,0.005537266566344244,0.0,0,9,9
+AL-DM-111,Statistical dispersion,Statistical_dispersion,True,0.005537266566344244,0.0,0,2,2
+AL-DM-112,Statistical hypothesis testing,Statistical_hypothesis_testing,True,0.021985382216535943,0.0021364477994587666,2,4,6
+AL-DM-113,Statistical model,Statistical_model,False,0.005537266566344244,0.0,0,0,0
+AL-DM-114,Statistical population,Statistical_population,True,0.005537266566344244,0.0,0,2,2
+AL-DM-115,Statistical significance,Statistical_significance,True,0.010208610987618754,0.0,1,0,1
+AL-DM-116,Stepwise regression,Stepwise_regression,True,0.00674537900894433,0.0,1,0,1
+AL-DM-117,Student's t-test,Student's_t-test,True,0.010208610987618754,0.0,1,0,1
+AL-DM-118,Support vector machine,Support_vector_machine,True,0.01599818842758928,0.0,3,0,3
+AL-DM-119,Type I and type II errors,Type_I_and_type_II_errors,True,0.010208610987618754,0.0008545791197835065,1,1,2
+AL-DM-120,Web search engine,Web_search_engine,False,0.005537266566344244,0.0,0,0,0

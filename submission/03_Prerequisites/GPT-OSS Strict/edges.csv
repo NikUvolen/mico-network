@@ -1,0 +1,109 @@
+Source,Target,Type,Weight,Id,strength,confidence,explanation
+AL-DM-007,AL-DM-024,Directed,1,0,required,0.97,Understanding confidence intervals relies on knowing how the arithmetic mean is used as a point estimate.
+AL-DM-007,AL-DM-026,Directed,1,1,required,0.95,Understanding correlation and dependence relies on knowing how to compute and interpret the arithmetic mean of variables.
+AL-DM-011,AL-DM-012,Directed,1,2,required,0.97,Bayes' theorem provides the probabilistic foundation needed to understand Bayesian networks.
+AL-DM-011,AL-DM-083,Directed,1,3,required,0.99,Understanding Bayes' theorem is necessary to grasp how the Naive Bayes classifier computes class probabilities.
+AL-DM-017,AL-DM-005,Directed,1,4,required,0.97,Understanding central tendency is needed to identify deviations that constitute anomalies.
+AL-DM-017,AL-DM-071,Directed,1,5,required,0.97,Understanding central tendency is a fundamental statistical prerequisite for grasping machine learning concepts.
+AL-DM-021,AL-DM-012,Directed,1,6,required,0.97,Understanding conditional independence is essential before learning Bayesian networks.
+AL-DM-021,AL-DM-071,Directed,1,7,required,0.9,Understanding conditional independence is needed to grasp many probabilistic machine learning models.
+AL-DM-021,AL-DM-083,Directed,1,8,required,0.95,Naive Bayes relies on the assumption that features are conditionally independent given the class.
+AL-DM-022,AL-DM-009,Directed,1,9,required,0.97,Understanding conditional probability is needed to grasp the confidence metric in association rule learning.
+AL-DM-022,AL-DM-011,Directed,1,10,required,0.98,Understanding conditional probability is necessary to derive and apply Bayes' theorem.
+AL-DM-022,AL-DM-012,Directed,1,11,required,0.97,Understanding conditional probability is essential before learning Bayesian networks.
+AL-DM-022,AL-DM-021,Directed,1,12,required,0.97,Understanding conditional probability is needed to grasp conditional independence.
+AL-DM-022,AL-DM-023,Directed,1,13,required,0.95,Understanding conditional probability is needed to grasp conditional probability distributions.
+AL-DM-022,AL-DM-037,Directed,1,14,required,0.8,"Decision tree learning uses information gain, which relies on conditional probability to compute entropy."
+AL-DM-022,AL-DM-071,Directed,1,15,required,0.95,Understanding conditional probability is essential for grasping probabilistic models and learning algorithms in machine learning.
+AL-DM-022,AL-DM-083,Directed,1,16,required,0.98,Understanding conditional probability is needed to derive and apply the Bayes rule used in the Naive Bayes classifier.
+AL-DM-022,AL-DM-110,Directed,1,17,required,0.9,Statistical classification methods often rely on conditional probability to model class likelihoods.
+AL-DM-022,AL-DM-112,Directed,1,18,required,0.95,Understanding conditional probability is needed to grasp the concepts of statistical hypothesis testing.
+AL-DM-022,AL-DM-119,Directed,1,19,required,0.95,Understanding Type I and Type II errors relies on conditional probability to compute error rates.
+AL-DM-023,AL-DM-005,Directed,1,20,required,0.93,Anomaly detection often relies on modeling conditional probability distributions to identify outliers.
+AL-DM-023,AL-DM-009,Directed,1,21,required,0.97,Understanding conditional probability distributions is needed to grasp the confidence and lift measures used in association rule learning.
+AL-DM-023,AL-DM-011,Directed,1,22,required,0.97,Understanding conditional probability distributions is needed to apply Bayes' theorem.
+AL-DM-023,AL-DM-012,Directed,1,23,required,0.97,Understanding conditional probability distributions is needed to define the local probability tables in a Bayesian network.
+AL-DM-023,AL-DM-021,Directed,1,24,required,0.97,Understanding conditional probability distributions is needed to grasp conditional independence.
+AL-DM-023,AL-DM-067,Directed,1,25,required,0.96,Para entender la función de verosimilitud se necesita conocer primero la distribución de probabilidad condicional.
+AL-DM-023,AL-DM-071,Directed,1,26,required,0.95,Understanding conditional probability distributions is essential for grasping the probabilistic foundations of machine learning.
+AL-DM-023,AL-DM-083,Directed,1,27,required,0.95,Understanding conditional probability distributions is needed to grasp how Naive Bayes computes class probabilities.
+AL-DM-023,AL-DM-110,Directed,1,28,required,0.9,Statistical classification often relies on conditional probability distributions to model class‑conditional likelihoods.
+AL-DM-023,AL-DM-119,Directed,1,29,required,0.85,理解 I 类和 II 类错误需要掌握条件概率分布的概念。
+AL-DM-026,AL-DM-005,Directed,1,30,required,0.93,Understanding correlation and dependence is needed to grasp how anomalies deviate from expected relationships.
+AL-DM-026,AL-DM-009,Directed,1,31,required,0.97,Understanding correlation and dependence is needed to grasp the concepts behind association rule learning.
+AL-DM-026,AL-DM-012,Directed,1,32,required,0.97,Understanding correlation and dependence is needed to grasp conditional independence in Bayesian networks.
+AL-DM-026,AL-DM-021,Directed,1,33,required,0.97,Understanding correlation and dependence is needed before grasping conditional independence.
+AL-DM-026,AL-DM-101,Directed,1,34,required,0.93,理解相关性和依赖性是进行回归分析的基本前提。
+AL-DM-031,AL-DM-005,Directed,1,35,required,0.97,Anomaly detection is a specific technique that builds on general data mining concepts.
+AL-DM-031,AL-DM-009,Directed,1,36,required,0.97,Data mining provides the foundational concepts and framework needed to understand association rule learning.
+AL-DM-031,AL-DM-019,Directed,1,37,required,0.9,Data mining provides the overall framework in which cluster analysis is applied.
+AL-DM-031,AL-DM-036,Directed,1,38,required,0.97,Data mining provides the foundational concepts and context needed to understand decision tree algorithms.
+AL-DM-031,AL-DM-046,Directed,1,39,required,0.9,了解数据挖掘的分类模型和评估方法是理解F1分数的前提。
+AL-DM-031,AL-DM-099,Directed,1,40,required,0.97,Data mining provides the foundational concepts and workflow needed to understand and apply the Random forest algorithm.
+AL-DM-036,AL-DM-037,Directed,1,41,required,0.97,Understanding the structure of a decision tree is needed before learning how to train (learn) decision trees.
+AL-DM-036,AL-DM-099,Directed,1,42,required,0.97,Understanding decision trees is needed to grasp how random forests combine multiple trees.
+AL-DM-037,AL-DM-014,Directed,1,43,required,0.93,Understanding decision tree learning is needed to grasp how boosting combines weak learners such as decision trees.
+AL-DM-037,AL-DM-099,Directed,1,44,required,0.95,Understanding decision tree learning is needed to grasp how random forests combine multiple trees.
+AL-DM-046,AL-DM-005,Directed,1,45,required,0.9,Understanding the F1 score is needed to evaluate the performance of anomaly detection.
+AL-DM-066,AL-DM-007,Directed,1,46,required,0.9,Understanding level of measurement is needed before learning arithmetic mean.
+AL-DM-066,AL-DM-017,Directed,1,47,required,0.95,Understanding the level of measurement is needed to select appropriate measures of central tendency.
+AL-DM-066,AL-DM-019,Directed,1,48,required,0.93,Understanding levels of measurement is needed to choose appropriate similarity measures and clustering methods.
+AL-DM-066,AL-DM-026,Directed,1,49,required,0.95,Understanding the level of measurement is needed to know when correlation and dependence can be meaningfully applied.
+AL-DM-066,AL-DM-031,Directed,1,50,required,0.93,Understanding levels of measurement is needed to correctly interpret and preprocess data before applying data mining techniques.
+AL-DM-066,AL-DM-037,Directed,1,51,required,0.93,了解测量水平有助于在决策树学习中正确处理属性类型。
+AL-DM-066,AL-DM-112,Directed,1,52,required,0.9,Understanding levels of measurement is needed to select appropriate statistical hypothesis tests.
+AL-DM-067,AL-DM-005,Directed,1,53,required,0.93,了解似然函数是理解异常检测中基于概率模型的方法的前提。
+AL-DM-067,AL-DM-011,Directed,1,54,required,0.95,Understanding the likelihood function is needed to apply Bayes' theorem.
+AL-DM-067,AL-DM-071,Directed,1,55,required,0.93,Understanding the likelihood function is essential for grasping probabilistic models and parameter estimation in machine learning.
+AL-DM-067,AL-DM-083,Directed,1,56,required,0.95,Understanding the likelihood function is needed to formulate the Naive Bayes classifier.
+AL-DM-067,AL-DM-112,Directed,1,57,required,0.93,"Understanding the likelihood function is needed to formulate and evaluate statistical hypothesis tests, especially likelihood‑ratio tests."
+AL-DM-071,AL-DM-005,Directed,1,58,required,0.97,Understanding machine learning fundamentals is needed before learning anomaly detection techniques.
+AL-DM-071,AL-DM-008,Directed,1,59,required,0.97,了解机器学习的基本概念和方法是学习人工神经网络的前提。
+AL-DM-071,AL-DM-014,Directed,1,60,required,0.97,Boosting is an advanced machine‑learning technique that assumes prior knowledge of general machine‑learning concepts.
+AL-DM-071,AL-DM-036,Directed,1,61,required,0.97,了解机器学习的基本概念后才能学习决策树模型。
+AL-DM-071,AL-DM-037,Directed,1,62,required,0.97,Understanding general machine learning concepts is needed before learning decision tree algorithms.
+AL-DM-071,AL-DM-092,Directed,1,63,required,0.85,Understanding precision and recall requires prior knowledge of machine learning prediction tasks.
+AL-DM-071,AL-DM-099,Directed,1,64,required,0.97,了解机器学习的基本概念是理解随机森林算法的前提。
+AL-DM-071,AL-DM-110,Directed,1,65,required,0.92,"Statistical classification is a specific machine learning task, so understanding general machine learning concepts precedes learning classification."
+AL-DM-092,AL-DM-046,Directed,1,66,required,0.97,Precision and recall must be understood first to compute and interpret the F1 score.
+AL-DM-101,AL-DM-008,Directed,1,67,required,0.95,Understanding regression analysis provides essential concepts of supervised learning and loss functions needed for artificial neural networks.
+AL-DM-101,AL-DM-071,Directed,1,68,required,0.97,Understanding regression analysis provides essential statistical foundations for machine learning algorithms.
+AL-DM-102,AL-DM-007,Directed,1,69,required,0.93,了解样本的概念是计算和解释算术平均数的前提。
+AL-DM-102,AL-DM-009,Directed,1,70,required,0.93,了解统计抽样概念对于理解关联规则学习中的支持度和置信度是必要的。
+AL-DM-102,AL-DM-019,Directed,1,71,required,0.9,Understanding statistical samples is needed before applying cluster analysis.
+AL-DM-102,AL-DM-024,Directed,1,72,required,0.97,Para comprender intervalos de confianza es necesario entender primero qué es una muestra.
+AL-DM-102,AL-DM-026,Directed,1,73,required,0.9,Correlation and dependence are defined and estimated using a statistical sample.
+AL-DM-102,AL-DM-036,Directed,1,74,required,0.9,A sample is needed to build and evaluate a decision tree.
+AL-DM-102,AL-DM-037,Directed,1,75,required,0.93,了解统计抽样的概念对于理解决策树学习中使用的训练样本是必要的。
+AL-DM-102,AL-DM-067,Directed,1,76,required,0.97,Understanding a sample is needed before defining a likelihood function.
+AL-DM-102,AL-DM-071,Directed,1,77,required,0.95,Understanding statistical sampling is needed to grasp how machine learning models are trained on data.
+AL-DM-102,AL-DM-083,Directed,1,78,required,0.9,Understanding statistical samples is required to grasp the Naive Bayes classifier.
+AL-DM-102,AL-DM-099,Directed,1,79,required,0.97,Understanding statistical sampling is needed to grasp how random forests use bootstrap samples.
+AL-DM-102,AL-DM-101,Directed,1,80,required,0.9,Regression analysis requires understanding of statistical samples.
+AL-DM-102,AL-DM-110,Directed,1,81,required,0.97,Understanding what a sample is essential before learning how to build and evaluate statistical classification models.
+AL-DM-102,AL-DM-112,Directed,1,82,required,0.95,Understanding what a sample is essential before performing statistical hypothesis testing.
+AL-DM-102,AL-DM-119,Directed,1,83,required,0.9,Understanding Type I and Type II errors relies on knowledge of samples and sampling variability.
+AL-DM-110,AL-DM-014,Directed,1,84,required,0.97,Statistical classification provides the fundamental concepts of class labels and error metrics that are needed to understand boosting algorithms.
+AL-DM-110,AL-DM-031,Directed,1,85,required,0.85,Statistical classification is a fundamental technique needed to perform data mining tasks.
+AL-DM-110,AL-DM-036,Directed,1,86,required,0.97,Understanding the principles of statistical classification is needed before learning decision tree methods.
+AL-DM-110,AL-DM-037,Directed,1,87,required,0.97,Statistical classification concepts must be understood before learning decision tree learning.
+AL-DM-110,AL-DM-099,Directed,1,88,required,0.97,Statistical classification concepts must be understood before learning the Random forest algorithm.
+AL-DM-112,AL-DM-005,Directed,1,89,required,0.93,Statistical hypothesis testing provides the fundamental framework for detecting anomalies.
+AL-DM-112,AL-DM-031,Directed,1,90,required,0.93,Statistical hypothesis testing provides essential concepts for evaluating patterns discovered in data mining.
+AL-DM-112,AL-DM-101,Directed,1,91,required,0.97,Statistical hypothesis testing is needed to evaluate the significance of regression coefficients.
+AL-DM-112,AL-DM-119,Directed,1,92,required,0.97,Understanding statistical hypothesis testing is needed to define and interpret Type I and Type II errors.
+AL-DM-114,AL-DM-005,Directed,1,93,required,0.93,Understanding a statistical population is needed to define normal behavior before detecting anomalies.
+AL-DM-114,AL-DM-007,Directed,1,94,required,0.97,Understanding a statistical population is needed before defining its arithmetic mean.
+AL-DM-114,AL-DM-017,Directed,1,95,required,0.97,了解统计总体是理解集中趋势度量（如均值、中位数）的前提。
+AL-DM-114,AL-DM-021,Directed,1,96,required,0.93,了解统计总体是理解条件独立所需的概率分布概念的前提。
+AL-DM-114,AL-DM-024,Directed,1,97,required,0.95,Understanding a statistical population is needed to define and interpret confidence intervals.
+AL-DM-114,AL-DM-026,Directed,1,98,required,0.93,Understanding correlation and dependence requires first knowing what a statistical population is.
+AL-DM-114,AL-DM-071,Directed,1,99,required,0.9,"Understanding statistical populations is needed to grasp sampling, generalization, and evaluation in machine learning."
+AL-DM-114,AL-DM-101,Directed,1,100,required,0.97,Understanding the concept of a statistical population is needed to grasp regression analysis assumptions and interpretation.
+AL-DM-114,AL-DM-102,Directed,1,101,required,0.95,了解总体是理解抽样的前提
+AL-DM-114,AL-DM-112,Directed,1,102,required,0.97,Understanding a statistical population is required before performing statistical hypothesis testing.
+AL-DM-114,AL-DM-119,Directed,1,103,required,0.97,"Understanding a statistical population is needed to define null and alternative hypotheses, which underlie Type I and Type II error concepts."
+AL-DM-119,AL-DM-046,Directed,1,104,required,0.97,了解 I 类和 II 类错误是理解精确率、召回率及其调和平均数 F1 分数的前提。
+AL-DM-119,AL-DM-083,Directed,1,105,required,0.97,了解第一类和第二类错误是评估朴素贝叶斯分类器性能的前提。
+AL-DM-119,AL-DM-101,Directed,1,106,required,0.95,理解 I 类和 II 类错误是进行回归分析中显著性检验的前提。
+AL-DM-119,AL-DM-110,Directed,1,107,required,0.93,了解第一类和第二类错误是统计分类中评估误分类率的基础。

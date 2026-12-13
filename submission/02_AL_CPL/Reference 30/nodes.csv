@@ -1,0 +1,31 @@
+Id,Label
+AL-DM-005,Anomaly detection
+AL-DM-007,Arithmetic mean
+AL-DM-008,Artificial neural network
+AL-DM-009,Association rule learning
+AL-DM-011,Bayes' theorem
+AL-DM-012,Bayesian network
+AL-DM-014,Boosting (machine learning)
+AL-DM-017,Central tendency
+AL-DM-019,Cluster analysis
+AL-DM-021,Conditional independence
+AL-DM-022,Conditional probability
+AL-DM-023,Conditional probability distribution
+AL-DM-024,Confidence interval
+AL-DM-026,Correlation and dependence
+AL-DM-031,Data mining
+AL-DM-036,Decision tree
+AL-DM-037,Decision tree learning
+AL-DM-046,F1 score
+AL-DM-066,Level of measurement
+AL-DM-067,Likelihood function
+AL-DM-071,Machine learning
+AL-DM-083,Naive Bayes classifier
+AL-DM-092,Precision and recall
+AL-DM-099,Random forest
+AL-DM-101,Regression analysis
+AL-DM-102,Sample (statistics)
+AL-DM-110,Statistical classification
+AL-DM-112,Statistical hypothesis testing
+AL-DM-114,Statistical population
+AL-DM-119,Type I and type II errors

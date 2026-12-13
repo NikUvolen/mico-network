@@ -1,0 +1,15 @@
+Id,Label,concept,scenario,strategy,step,answer,random_step,true_root,hypothesis
+AL-DM-011,2 Bayes,Bayes' theorem,G016,Prerequisite Full,2,correct,False,False,False
+AL-DM-017,3 Centr. tend.,Central tendency,G016,Prerequisite Full,3,correct,False,False,False
+AL-DM-021,4 Cond. indep.,Conditional independence,G016,Prerequisite Full,4,wrong,False,True,True
+AL-DM-023,6 Cond. distr.,Conditional probability distribution,G016,Prerequisite Full,6,correct,False,False,False
+AL-DM-026,7 Correlation,Correlation and dependence,G016,Prerequisite Full,7,correct,False,False,False
+AL-DM-012,1 Bayes net,Bayesian network,G016,Prerequisite Full,1,wrong,False,False,False
+AL-DM-022,5 Cond. prob.,Conditional probability,G016,Prerequisite Full,5,correct,False,False,False
+AL-DM-114,8 Population,Statistical population,G016,Prerequisite Full,8,correct,False,False,False
+AL-DM-019,Clusters,Cluster analysis,G016,Prerequisite Full,0,idle,False,False,False
+AL-DM-071,ML,Machine learning,G016,Prerequisite Full,0,idle,False,False,False
+AL-DM-024,Interval,Confidence interval,G016,Prerequisite Full,0,idle,False,False,False
+AL-DM-005,Anomaly,Anomaly detection,G016,Prerequisite Full,0,idle,False,False,False
+AL-DM-110,Classif.,Statistical classification,G016,Prerequisite Full,0,idle,False,False,False
+AL-DM-083,Naive Bayes,Naive Bayes classifier,G016,Prerequisite Full,0,idle,False,False,False

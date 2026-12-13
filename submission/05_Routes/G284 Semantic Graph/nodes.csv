@@ -1,0 +1,13 @@
+Id,Label,concept,scenario,strategy,step,answer,random_step,true_root,hypothesis
+AL-DM-114,Population,Statistical population,G284,Semantic Graph,0,idle,False,False,False
+AL-DM-021,Cond. indep.,Conditional independence,G284,Semantic Graph,0,idle,False,True,False
+AL-DM-017,Centr. tend.,Central tendency,G284,Semantic Graph,0,idle,False,False,False
+AL-DM-067,Likelihood,Likelihood function,G284,Semantic Graph,0,idle,False,False,False
+AL-DM-012,1 Bayes net,Bayesian network,G284,Semantic Graph,1,wrong,False,False,False
+AL-DM-011,2 Bayes,Bayes' theorem,G284,Semantic Graph,2,wrong,False,True,True
+AL-DM-022,3 Cond. prob.,Conditional probability,G284,Semantic Graph,3,correct,False,False,False
+AL-DM-023,4 Cond. distr.,Conditional probability distribution,G284,Semantic Graph,4,correct,False,False,False
+AL-DM-024,8 Interval,Confidence interval,G284,Semantic Graph,8,correct,True,False,False
+AL-DM-066,7 Scale,Level of measurement,G284,Semantic Graph,7,correct,True,False,False
+AL-DM-009,6 Rules,Association rule learning,G284,Semantic Graph,6,correct,True,False,False
+AL-DM-026,5 Correlation,Correlation and dependence,G284,Semantic Graph,5,correct,True,False,False

@@ -1,0 +1,13 @@
+Id,Label,concept,scenario,strategy,step,answer,random_step,true_root,hypothesis
+AL-DM-114,8 Population,Statistical population,G284,Prerequisite Full,8,correct,False,False,False
+AL-DM-021,7 Cond. indep.,Conditional independence,G284,Prerequisite Full,7,wrong,False,True,True
+AL-DM-017,6 Centr. tend.,Central tendency,G284,Prerequisite Full,6,correct,False,False,False
+AL-DM-067,5 Likelihood,Likelihood function,G284,Prerequisite Full,5,correct,False,False,False
+AL-DM-012,1 Bayes net,Bayesian network,G284,Prerequisite Full,1,wrong,False,False,False
+AL-DM-011,2 Bayes,Bayes' theorem,G284,Prerequisite Full,2,wrong,False,True,True
+AL-DM-022,3 Cond. prob.,Conditional probability,G284,Prerequisite Full,3,correct,False,False,False
+AL-DM-023,4 Cond. distr.,Conditional probability distribution,G284,Prerequisite Full,4,correct,False,False,False
+AL-DM-024,Interval,Confidence interval,G284,Prerequisite Full,0,idle,False,False,False
+AL-DM-066,Scale,Level of measurement,G284,Prerequisite Full,0,idle,False,False,False
+AL-DM-009,Rules,Association rule learning,G284,Prerequisite Full,0,idle,False,False,False
+AL-DM-026,Correlation,Correlation and dependence,G284,Prerequisite Full,0,idle,False,False,False

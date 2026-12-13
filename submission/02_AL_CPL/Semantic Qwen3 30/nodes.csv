@@ -1,0 +1,31 @@
+Id,Label,concept_key
+AL-DM-005,Anomaly detection,Anomaly_detection
+AL-DM-007,Arithmetic mean,Arithmetic_mean
+AL-DM-008,Artificial neural network,Artificial_neural_network
+AL-DM-009,Association rule learning,Association_rule_learning
+AL-DM-011,Bayes' theorem,Bayes'_theorem
+AL-DM-012,Bayesian network,Bayesian_network
+AL-DM-014,Boosting (machine learning),Boosting_(machine_learning)
+AL-DM-017,Central tendency,Central_tendency
+AL-DM-019,Cluster analysis,Cluster_analysis
+AL-DM-021,Conditional independence,Conditional_independence
+AL-DM-022,Conditional probability,Conditional_probability
+AL-DM-023,Conditional probability distribution,Conditional_probability_distribution
+AL-DM-024,Confidence interval,Confidence_interval
+AL-DM-026,Correlation and dependence,Correlation_and_dependence
+AL-DM-031,Data mining,Data_mining
+AL-DM-036,Decision tree,Decision_tree
+AL-DM-037,Decision tree learning,Decision_tree_learning
+AL-DM-046,F1 score,F1_score
+AL-DM-066,Level of measurement,Level_of_measurement
+AL-DM-067,Likelihood function,Likelihood_function
+AL-DM-071,Machine learning,Machine_learning
+AL-DM-083,Naive Bayes classifier,Naive_Bayes_classifier
+AL-DM-092,Precision and recall,Precision_and_recall
+AL-DM-099,Random forest,Random_forest
+AL-DM-101,Regression analysis,Regression_analysis
+AL-DM-102,Sample (statistics),Sample_(statistics)
+AL-DM-110,Statistical classification,Statistical_classification
+AL-DM-112,Statistical hypothesis testing,Statistical_hypothesis_testing
+AL-DM-114,Statistical population,Statistical_population
+AL-DM-119,Type I and type II errors,Type_I_and_type_II_errors

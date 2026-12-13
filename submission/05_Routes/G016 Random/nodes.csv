@@ -1,0 +1,15 @@
+Id,Label,concept,scenario,strategy,step,answer,random_step,true_root,hypothesis
+AL-DM-011,Bayes,Bayes' theorem,G016,Random,0,idle,False,False,False
+AL-DM-017,Centr. tend.,Central tendency,G016,Random,0,idle,False,False,False
+AL-DM-021,Cond. indep.,Conditional independence,G016,Random,0,idle,False,True,False
+AL-DM-023,Cond. distr.,Conditional probability distribution,G016,Random,0,idle,False,False,False
+AL-DM-026,Correlation,Correlation and dependence,G016,Random,0,idle,False,False,False
+AL-DM-012,1 Bayes net,Bayesian network,G016,Random,1,wrong,False,False,True
+AL-DM-022,2 Cond. prob.,Conditional probability,G016,Random,2,correct,True,False,False
+AL-DM-114,Population,Statistical population,G016,Random,0,idle,False,False,False
+AL-DM-019,6 Clusters,Cluster analysis,G016,Random,6,correct,True,False,False
+AL-DM-071,5 ML,Machine learning,G016,Random,5,correct,True,False,False
+AL-DM-024,4 Interval,Confidence interval,G016,Random,4,correct,True,False,False
+AL-DM-005,3 Anomaly,Anomaly detection,G016,Random,3,correct,True,False,False
+AL-DM-110,7 Classif.,Statistical classification,G016,Random,7,correct,True,False,False
+AL-DM-083,8 Naive Bayes,Naive Bayes classifier,G016,Random,8,wrong,True,False,True

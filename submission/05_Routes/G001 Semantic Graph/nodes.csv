@@ -1,0 +1,15 @@
+Id,Label,concept,scenario,strategy,step,answer,random_step,true_root,hypothesis
+AL-DM-022,Cond. prob.,Conditional probability,G001,Semantic Graph,0,idle,False,False,False
+AL-DM-023,Cond. distr.,Conditional probability distribution,G001,Semantic Graph,0,idle,False,False,False
+AL-DM-066,Scale,Level of measurement,G001,Semantic Graph,0,idle,False,False,False
+AL-DM-101,Regression,Regression analysis,G001,Semantic Graph,0,idle,False,False,False
+AL-DM-102,Sample,Sample (statistics),G001,Semantic Graph,0,idle,False,False,False
+AL-DM-031,1 Mining,Data mining,G001,Semantic Graph,1,wrong,False,False,True
+AL-DM-009,2 Rules,Association rule learning,G001,Semantic Graph,2,correct,False,False,False
+AL-DM-005,3 Anomaly,Anomaly detection,G001,Semantic Graph,3,wrong,False,True,False
+AL-DM-110,4 Classif.,Statistical classification,G001,Semantic Graph,4,correct,False,False,False
+AL-DM-008,8 Neural net,Artificial neural network,G001,Semantic Graph,8,correct,True,False,False
+AL-DM-083,7 Naive Bayes,Naive Bayes classifier,G001,Semantic Graph,7,correct,True,False,False
+AL-DM-019,6 Clusters,Cluster analysis,G001,Semantic Graph,6,correct,True,False,False
+AL-DM-099,5 Forest,Random forest,G001,Semantic Graph,5,correct,True,False,False
+AL-DM-112,Testing,Statistical hypothesis testing,G001,Semantic Graph,0,idle,False,False,False

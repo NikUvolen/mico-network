@@ -1,0 +1,15 @@
+Id,Label,concept,scenario,strategy,step,answer,random_step,true_root,hypothesis
+AL-DM-022,2 Cond. prob.,Conditional probability,G001,Prerequisite Full,2,correct,False,False,False
+AL-DM-023,3 Cond. distr.,Conditional probability distribution,G001,Prerequisite Full,3,correct,False,False,False
+AL-DM-066,4 Scale,Level of measurement,G001,Prerequisite Full,4,correct,False,False,False
+AL-DM-101,5 Regression,Regression analysis,G001,Prerequisite Full,5,correct,False,False,False
+AL-DM-102,6 Sample,Sample (statistics),G001,Prerequisite Full,6,correct,False,False,False
+AL-DM-031,1 Mining,Data mining,G001,Prerequisite Full,1,wrong,False,False,True
+AL-DM-009,Rules,Association rule learning,G001,Prerequisite Full,0,idle,False,False,False
+AL-DM-005,Anomaly,Anomaly detection,G001,Prerequisite Full,0,idle,False,True,False
+AL-DM-110,7 Classif.,Statistical classification,G001,Prerequisite Full,7,correct,False,False,False
+AL-DM-008,Neural net,Artificial neural network,G001,Prerequisite Full,0,idle,False,False,False
+AL-DM-083,Naive Bayes,Naive Bayes classifier,G001,Prerequisite Full,0,idle,False,False,False
+AL-DM-019,Clusters,Cluster analysis,G001,Prerequisite Full,0,idle,False,False,False
+AL-DM-099,Forest,Random forest,G001,Prerequisite Full,0,idle,False,False,False
+AL-DM-112,8 Testing,Statistical hypothesis testing,G001,Prerequisite Full,8,correct,False,False,False
