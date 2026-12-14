@@ -28,3 +28,17 @@ outputs/cache/
 *.bin
 *.safetensors
 *.onnx
+
+*.zip
+
+# Local archives, working copies and Office locks
+/backup/
+/report.docx
+/report.pdf
+/report-*.docx
+/report-*.pdf
+~$*
+.~lock.*#
+.ruff_cache/
+.coverage
+htmlcov/
